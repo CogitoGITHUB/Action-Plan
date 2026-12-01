@@ -203,3 +203,13 @@ Test the complete configuration with progressively increasing loads. Walk, bend,
 Manufacturer: https://www.savotta.fi/
 
 Product specifications and bundle contents should be checked against the current manufacturer pages before purchasing.
+
+## Packing and organisation accessories
+
+- [Mesh roll-top packing sack](BACKPACKS/mesh-roll-top-packing-sack.md) — breathable modular storage for clothing, wet equipment and general backpack organisation.
+
+## Detachable packs
+
+### Roll-top detachable pack
+
+- [Savotta Hatka 12L](BACKPACKS/DETACHABLE-PACKS/detachable-12l-roll-top-pack.md) — compact 12-litre pack that can attach to the Jääkäri XL and other compatible larger backpacks.
