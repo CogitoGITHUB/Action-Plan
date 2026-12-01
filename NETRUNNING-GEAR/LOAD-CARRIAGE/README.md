@@ -213,3 +213,7 @@ Product specifications and bundle contents should be checked against the current
 ### Roll-top detachable pack
 
 - [Savotta Hatka 12L](BACKPACKS/DETACHABLE-PACKS/detachable-12l-roll-top-pack.md) — compact 12-litre pack that can attach to the Jääkäri XL and other compatible larger backpacks.
+
+## Backpack side pouches
+
+- [Savotta Side Pouch 12L](BACKPACKS/SIDE-POUCHES/side-pouch-12l.md) — 12-litre external pouch, manufacturer-recommended for the Jääkäri XL.
