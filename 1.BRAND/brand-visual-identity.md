@@ -92,7 +92,35 @@ It should be recognizable across its different projects, interfaces, publication
 
 Individual applications may adapt their layouts and visual presentation to their specific requirements, but the underlying principles of boxes, nesting, hierarchy and connections remain consistent.
 
-## 9. Visual Adaptability
+## 9. Analog and Physical Documentation
+
+SUBNET's visual identity may extend beyond digital interfaces and into physical forms of documentation and visual storytelling.
+
+One possible expression is **Analog Field Documentation**.
+
+This approach uses physical materials as tools for recording, organizing, presenting and communicating information.
+
+It may incorporate:
+
+- Physical notebooks and journals.
+- Instant photography and printed photographs.
+- Handwritten notes and annotations.
+- Calligraphy and specialized writing instruments.
+- Labels, stamps and archival elements.
+- Photographic logs and field documentation.
+- Physical collections and organized reference materials.
+
+Physical notebooks may serve as more than storage for written information. Their pages can become visual compositions, storytelling environments and presentation surfaces.
+
+They may be incorporated directly into photography, videography, documentaries, educational content and other forms of media.
+
+Digital and physical documentation can coexist, with each providing different ways to capture, organize, explore and communicate information.
+
+This expression should preserve the fundamental SUBNET principles of structure, meaningful organization, connections and expandable information.
+
+Analog aesthetics are a specialized creative expression, not a mandatory appearance for every SUBNET application.
+
+## 10. Visual Adaptability
 
 A consistent visual foundation does not require every application to look identical.
 
