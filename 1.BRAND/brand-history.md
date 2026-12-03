@@ -158,7 +158,50 @@ The foundational documents established the following subjects:
 
 This modular organization allows individual parts of the identity to evolve without requiring the entire documentation structure to be rewritten.
 
-## 9. Continuing Evolution
+## 9. Expansion of Visual and Physical Applications
+
+On 2026-12-02, the brand's documented visual applications were expanded to include analog documentation and physical forms of information presentation.
+
+This development recognizes that SUBNET's principles can be expressed through physical materials as well as digital environments.
+
+The expanded applications include:
+
+- Physical notebooks and journals.
+- Field documentation.
+- Printed and instant photography.
+- Handwritten notes and annotations.
+- Calligraphy and specialized writing instruments.
+- Labels, stamps and archival materials.
+- Printed diagrams and reference pages.
+- Physical and digital documentation workflows.
+
+Physical notebooks and related materials may function as working documents, reference systems, creative compositions and elements of visual storytelling.
+
+These applications extend the existing identity rather than establish a separate brand foundation.
+
+## 10. Expansion of Digital Presentation
+
+On 2026-12-02, optional monochrome and tactile digital presentation configurations were incorporated into the documented visual direction.
+
+These configurations include:
+
+- Monochrome and grayscale reading environments.
+- Paper-inspired digital backgrounds.
+- Subtle surface textures.
+- Raised or embossed visual elements.
+- Printed-document-inspired presentation.
+- Reduced visual distractions.
+- Reading-focused environments.
+
+These additions do not replace the foundational white, black and red palette.
+
+They also do not replace the established modern calligraphic typographic direction or its reading configurations.
+
+Readability remains a fundamental requirement across all presentation modes.
+
+The additions establish further ways to apply the existing visual identity across different environments and purposes.
+
+## 11. Continuing Evolution
 
 SUBNET is not considered a finished identity.
 
@@ -170,7 +213,7 @@ Existing decisions may be revised when there is a meaningful reason to do so.
 
 Future developments should be recorded here so that the evolution of SUBNET remains understandable rather than becoming a collection of disconnected changes.
 
-## 10. Historical Recordkeeping
+## 12. Historical Recordkeeping
 
 Future historical entries should distinguish between:
 
@@ -190,6 +233,6 @@ Whenever possible, historical entries should include:
 
 Historical entries should preserve what actually happened. Dates, motivations and decisions must not be reconstructed from assumptions.
 
-## 11. Core Historical Principle
+## 13. Core Historical Principle
 
 **Preserve the origins. Document the decisions. Understand the changes. Keep reshaping what comes next.**

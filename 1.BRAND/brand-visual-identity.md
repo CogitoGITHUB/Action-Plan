@@ -94,7 +94,7 @@ Individual applications may adapt their layouts and visual presentation to their
 
 ## 9. Analog and Physical Documentation
 
-SUBNET's visual identity may extend beyond digital interfaces and into physical forms of documentation and visual storytelling.
+SUBNET's visual identity may extend beyond digital interfaces and into physical forms of documentation, organization and visual storytelling.
 
 One possible expression is **Analog Field Documentation**.
 
@@ -109,10 +109,13 @@ It may incorporate:
 - Labels, stamps and archival elements.
 - Photographic logs and field documentation.
 - Physical collections and organized reference materials.
+- Printed diagrams, maps and structured reference pages.
 
-Physical notebooks may serve as more than storage for written information. Their pages can become visual compositions, storytelling environments and presentation surfaces.
+Physical notebooks may serve as more than storage for written information. Their pages can become visual compositions, storytelling environments, working documents and presentation surfaces.
 
 They may be incorporated directly into photography, videography, documentaries, educational content and other forms of media.
+
+Physical documentation can also function independently as a practical method of recording observations, developing ideas and maintaining organized reference material.
 
 Digital and physical documentation can coexist, with each providing different ways to capture, organize, explore and communicate information.
 
@@ -120,7 +123,72 @@ This expression should preserve the fundamental SUBNET principles of structure, 
 
 Analog aesthetics are a specialized creative expression, not a mandatory appearance for every SUBNET application.
 
-## 10. Visual Adaptability
+## 10. Monochrome and Tactile Digital Presentation
+
+SUBNET may use monochrome and material-inspired visual treatments as optional presentation configurations.
+
+These configurations provide an alternative way to experience digital information without replacing the foundational visual identity.
+
+### 10.1 Monochrome Presentation
+
+Monochrome presentation may use:
+
+- Black and white.
+- Grayscale tonal variations.
+- High-contrast reading environments.
+- Minimal or absent decorative color.
+- Clear distinctions through typography, spacing and structure.
+
+Color must not be the only way to communicate meaning or distinguish important information.
+
+Information should remain understandable through structure, labels, typography, contrast and other visual cues.
+
+Monochrome presentation does not replace SUBNET's foundational white, black and red palette. It is an optional visual mode that may be appropriate for reading, documentation, focused work and particular creative applications.
+
+### 10.2 Tactile and Material-Inspired Qualities
+
+Digital environments may incorporate visual qualities inspired by physical materials.
+
+Examples include:
+
+- Paper-like backgrounds.
+- Subtle surface grain and texture.
+- Raised or embossed visual elements.
+- Material-inspired interface treatments.
+- Printed and archival aesthetics.
+- Subtle depth and surface differentiation.
+
+These qualities may create a visual relationship between digital environments and physical documentation.
+
+They should support the presentation and organization of information rather than become unnecessary decoration.
+
+### 10.3 Reading-Focused Environments
+
+SUBNET may provide specialized environments designed around reading and information consumption.
+
+Such environments may prioritize:
+
+- Comfortable typography.
+- Appropriate contrast.
+- Clear typographic hierarchy.
+- Consistent spacing.
+- Reduced visual distractions.
+- Paper-inspired presentation.
+- Adaptable reading configurations.
+
+These environments must preserve the established typographic identity and available reading-assistance techniques.
+
+### 10.4 Digital and Physical Continuity
+
+Digital documentation may adopt visual characteristics inspired by printed pages, notebooks and archival materials.
+
+Physical documentation may use the same structural principles found in SUBNET's digital environments.
+
+The two forms can complement one another without requiring identical execution.
+
+These configurations should adapt to their purpose, medium, accessibility requirements and practical environment.
+
+## 11. Visual Adaptability
 
 A consistent visual foundation does not require every application to look identical.
 

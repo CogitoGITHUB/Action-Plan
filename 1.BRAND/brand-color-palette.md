@@ -81,7 +81,28 @@ These variations should preserve the underlying principles of contrast, readabil
 
 The existence of multiple themes does not require the foundational palette to change.
 
-## 7. Color Specifications
+## 7. Monochrome Presentation
+
+SUBNET may provide optional monochrome presentation configurations.
+
+These configurations may use:
+
+- Black and white.
+- Grayscale tonal variations.
+- High-contrast monochrome combinations.
+- Minimal or absent decorative color.
+
+Monochrome presentation is particularly suitable for reading environments, focused work, technical documentation and paper-inspired digital interfaces.
+
+It is an optional presentation mode rather than a replacement for the foundational palette.
+
+The foundational colors remain white, black and red.
+
+Monochrome presentation should preserve distinctions through typography, spacing, labels, symbols, borders and other structural elements.
+
+Color must not be the only means of communicating essential information.
+
+## 8. Color Specifications
 
 Exact color values remain open for further definition.
 
@@ -93,9 +114,10 @@ Future decisions include:
 - Light and dark theme specifications.
 - Accessibility and contrast requirements.
 - Rules for secondary and specialized palettes.
+- Monochrome tonal specifications.
 
 These specifications should be documented as the visual system develops.
 
-## 8. Core Color Principle
+## 9. Core Color Principle
 
 **White provides the space. Black defines the structure. Red draws attention. Color exists to communicate meaning.**

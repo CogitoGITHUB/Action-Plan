@@ -8,6 +8,8 @@ SUBNET's typography is based on a modern interpretation of calligraphy.
 
 It should combine distinctive letterforms with a clean, contemporary appearance. Typography must have character without sacrificing readability or becoming unnecessarily decorative.
 
+Readability is a fundamental requirement across all SUBNET applications and presentation modes.
+
 ## 1. Calligraphic Foundation
 
 SUBNET's primary typographic direction is inspired by calligraphy.
@@ -30,8 +32,12 @@ Typography must remain clear and comfortable to read across different types of c
 - Technical documentation.
 - Interfaces and applications.
 - Short-form information and labels.
+- Printed materials.
+- Physical documentation.
 
 Calligraphic characteristics must never interfere with the recognition of letters or the understanding of information.
+
+Textures, monochrome presentation, visual effects and alternative reading environments must preserve the same readability requirements.
 
 ## 3. Spacing and Proportions
 
@@ -83,6 +89,8 @@ SUBNET may incorporate similar color-guided reading techniques as an optional pr
 
 The color transitions should remain controlled, preserve sufficient contrast and avoid interfering with the underlying content or visual identity.
 
+When using monochrome presentation, this mode may be disabled or replaced with another form of visual guidance.
+
 ### 5.3 Adaptable Reading Modes
 
 Reading techniques should be configurable according to the reader's preferences and the type of content.
@@ -93,9 +101,12 @@ Possible configurations include:
 - Bionic Reading-style emphasis.
 - BeeLine Reader-style color transitions.
 - Combined emphasis and color guidance.
+- Monochrome reading.
 - Other reading-assistance techniques developed or incorporated in the future.
 
 The purpose is to make information more comfortable to navigate and read without permanently changing the original content.
+
+These configurations are optional presentation methods. They do not replace the underlying text or the established typographic identity.
 
 ## 6. Typography Across Different Applications
 
@@ -107,7 +118,29 @@ Technical interfaces, programming environments, diagrams, publications and creat
 
 Such variations should complement rather than unnecessarily conflict with SUBNET's broader typographic identity.
 
-## 7. Adaptability
+## 7. Physical Writing and Calligraphy
+
+SUBNET's relationship with calligraphy may extend beyond digital typefaces into physical writing and documentation.
+
+Physical applications may incorporate:
+
+- Handwritten notes and annotations.
+- Calligraphy and lettering.
+- Specialized writing instruments.
+- Handwritten headings and titles.
+- Decorative or expressive lettering.
+- Structured notebook layouts.
+- Printed and handwritten combinations.
+
+These applications provide opportunities for creative expression, visual documentation and continued development of writing skills.
+
+Physical handwriting does not need to imitate the digital typeface.
+
+It should complement the broader typographic direction while remaining appropriate to its medium and purpose.
+
+Handwritten content intended for extended reading must remain sufficiently clear and legible.
+
+## 8. Adaptability
 
 Typography must adapt to different screen sizes, resolutions, viewing distances and output formats.
 
@@ -117,7 +150,9 @@ Different themes and layouts may adjust typography to their environments while p
 
 Reading modes should also adapt to the available display and content format.
 
-## 8. Typeface Specifications
+Monochrome and paper-inspired environments must preserve the established typographic foundation.
+
+## 9. Typeface Specifications
 
 The exact typeface and typographic specifications remain open for further development.
 
@@ -133,7 +168,10 @@ Future decisions include:
 - Implementation of Bionic Reading-style formatting.
 - Implementation of BeeLine Reader-style color transitions.
 - Additional reading and accessibility configurations.
+- Guidance for physical and handwritten applications.
 
-## 9. Core Typography Principle
+These specifications should be documented as the visual system develops.
+
+## 10. Core Typography Principle
 
 **Distinctive like calligraphy. Modern in appearance. Clear in structure. Comfortable to read. Adaptable to the reader.**
