@@ -2,11 +2,11 @@
 
 ## 1. Purpose
 
-This directory defines and organizes the digital presence of the News & Media shape.
+This directory defines and organizes the owned digital presence of the News & Media shape.
 
-It covers the websites, domains, digital infrastructure and online properties used to establish its presence, provide access to its publications and make its work discoverable.
+It covers the domains, websites, web infrastructure and online properties used to establish its presence, provide access to its publications and make its work discoverable.
 
-The objective is to build a recognizable and accessible digital presence under SUBNET.
+The objective is to build a recognizable, accessible and sustainable digital presence under SUBNET.
 
 ## 2. Domains and Naming
 
@@ -24,9 +24,9 @@ This may include:
 
 Domain naming should maintain a recognizable relationship with SUBNET and its publications.
 
-## 3. Websites
+## 3. Websites and Owned Publication Properties
 
-Establish the websites and web properties required by the shape and its projects.
+Establish the websites and owned web properties required by the shape and its projects.
 
 These may include:
 
@@ -40,6 +40,8 @@ These may include:
 - Other specialized web properties.
 
 Each website should have a defined purpose and relationship with the wider SUBNET ecosystem.
+
+Newsletters, RSS feeds and other publication channels should be documented according to their actual implementation: owned web properties and feeds belong here, while third-party accounts and audience communication belong to `2.COMMUNICATION/`.
 
 ## 4. Web Infrastructure
 
@@ -72,7 +74,7 @@ This may include:
 - Robots directives.
 - Publication metadata.
 - Search visibility monitoring.
-- Analytics and performance measurement.
+- Website analytics and performance measurement.
 
 The objective is to make published information accessible through relevant search and discovery systems.
 
@@ -89,7 +91,7 @@ This includes:
 - Publication presentation.
 - Responsive design.
 - Accessibility.
-- Consistency across digital properties.
+- Consistency across owned digital properties.
 
 Individual publications may develop specialized presentations while remaining recognizable as part of SUBNET.
 
@@ -116,7 +118,7 @@ This may include:
 
 - Website traffic.
 - Search performance.
-- Audience behavior.
+- Audience behavior on owned properties.
 - Referral sources.
 - Content performance.
 - Technical performance.
@@ -132,12 +134,18 @@ Prioritize clear ownership, access control, data portability and the ability to 
 
 Avoid unnecessary dependence on a single external service when it creates significant operational risk.
 
-## 10. Continuous Development
+## 10. Responsibility Boundary
+
+This directory owns domains, websites, web infrastructure, owned publication properties and their discoverability.
+
+Third-party social, community, video and communication accounts, as well as outreach and audience relationships, belong to `2.COMMUNICATION/`.
+
+## 11. Continuous Development
 
 The digital presence may expand as new publications, websites, technologies and requirements emerge.
 
 Existing properties and infrastructure may be improved, replaced or reorganized as necessary.
 
-## 11. Core Principle
+## 12. Core Principle
 
 **Establish an accessible, recognizable and sustainable digital presence under SUBNET, connecting its publications and making their information discoverable.**

@@ -45,14 +45,33 @@ SUBNET NEWS serves as the initial news publication under this shape.
 
 Additional publications and specialized channels may be developed as the shape expands.
 
-## 5. Development
+## 5. Organization
+
+The shape is organized into four areas:
+
+- `1.IDENTITY/README.md` — The identity of News & Media and its relationship with SUBNET.
+- `2.COMMUNICATION/README.md` — Accounts, platforms, outreach and external communication.
+- `3.DIGITAL-PRESENCE/README.md` — Domains, websites, web infrastructure and online discoverability.
+- `4.WORKFLOWS/README.md` — Monitoring, research, verification and content development.
+
+These areas describe the shape's responsibilities and operational requirements. They do not replace SUBNET's shared production systems.
+
+## 6. Relationship With SUBNET Production
+
+News & Media develops and prepares information for production and publication.
+
+The specialized production systems and shared standards are documented under `1.BRAND/`.
+
+News & Media uses those systems rather than duplicating their general production infrastructure. Its research, editorial and information workflows remain specific to the shape.
+
+## 7. Development
 
 News & Media should remain adaptable to changing events, technologies, platforms and audience interests.
 
-Its publishing methods, research workflows, production systems and distribution strategies may evolve as necessary.
+Its research workflows, communication infrastructure, digital presence and distribution strategies may evolve as necessary.
 
 Different projects may develop specialized approaches while remaining part of the same shape.
 
-## 6. Core Principle
+## 8. Core Principle
 
 **Discover what is happening. Understand what matters. Make information accessible. Publish and distribute it.**

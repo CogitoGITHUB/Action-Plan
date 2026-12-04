@@ -78,7 +78,8 @@ Individual projects may require different steps, specialized workflows or additi
 The numbered directories establish the initial order and responsibilities of the repository.
 
 - `0.AGENTS/` — AI agent introductions, instructions and repository rules.
-- `1.BRAND/` — Foundational brand documentation.
+- `1.BRAND/` — Foundational SUBNET brand documentation and shared production systems.
+- `2.SHAPES/` — Specialized identities, disciplines and areas of activity developed under SUBNET.
 - `NETRUNNING-GEAR/` — Equipment and resources related to computing, technology and netrunning.
 - `SURVIVAL-GEAR/` — Equipment and resources related to survival.
 

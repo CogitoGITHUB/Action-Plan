@@ -2,9 +2,9 @@
 
 ## 1. Purpose
 
-This directory defines and organizes the communication infrastructure of the News & Media shape.
+This directory defines and organizes the external communication infrastructure of the News & Media shape.
 
-It covers the platforms, accounts, channels and external communication systems used to represent the shape, distribute its publications, reach audiences and maintain relationships with people and organizations.
+It covers the accounts, platforms, channels and relationships used to represent the shape, distribute its publications, reach audiences and communicate with people and organizations.
 
 The objective is to establish a connected communication ecosystem under SUBNET.
 
@@ -33,9 +33,9 @@ They may be used for:
 
 Additional addresses may be introduced when specific responsibilities require them.
 
-## 4. Social Platforms
+## 4. Social and Community Platforms
 
-This area covers social networks used to establish a public presence, distribute content, reach audiences and interact with other accounts.
+This area covers third-party platforms used to establish a public presence, distribute content, reach audiences and interact with people.
 
 Potential platforms include:
 
@@ -46,57 +46,30 @@ Potential platforms include:
 - Bluesky.
 - LinkedIn.
 - Reddit.
-- Other relevant social networks.
+- Discord.
+- Telegram.
+- Other relevant social and community platforms.
 
 Each platform may have dedicated accounts for the shape or its individual publications.
 
 The platform selection should remain adaptable to changing opportunities, audience behavior and platform developments.
 
-## 5. Video Platforms
+## 5. Video and Streaming Platforms
 
-This area covers platforms dedicated to video publishing, distribution and audience development.
+This area covers third-party platforms dedicated to video publishing, streaming, distribution and audience interaction.
 
 Potential platforms include:
 
 - YouTube.
 - TikTok.
 - Twitch.
-- Other relevant video platforms.
+- Other relevant video and streaming platforms.
 
 Different accounts, channels and formats may be established according to the requirements of individual publications.
 
-## 6. Community Platforms
+## 6. Audience and External Relationships
 
-This area covers platforms used to establish and maintain communities around the shape and its publications.
-
-Potential platforms include:
-
-- Discord.
-- Telegram.
-- Reddit.
-- Other relevant community platforms.
-
-These channels may support discussions, audience interaction, feedback, announcements and direct community participation.
-
-## 7. Websites and Publication Channels
-
-This area covers owned digital properties and publication channels.
-
-It may include:
-
-- Main websites.
-- Individual publication websites.
-- Landing pages.
-- Newsletters.
-- RSS feeds.
-- Public archives.
-- Other owned distribution channels.
-
-These properties provide a degree of independence from third-party platforms and can serve as central points connecting the wider communication ecosystem.
-
-## 8. Contact and Outreach
-
-This area establishes how News & Media communicates with external people and organizations.
+This area establishes how News & Media communicates with audiences and external people or organizations.
 
 It may cover:
 
@@ -111,7 +84,7 @@ It may cover:
 
 Different communication methods may be established according to the nature of each relationship.
 
-## 9. Account Management
+## 7. Account Management
 
 All communication accounts and platforms must be organized and managed as part of the wider SUBNET ecosystem.
 
@@ -128,7 +101,7 @@ Account management should consider:
 
 Credentials, recovery codes and other sensitive information must be stored securely rather than directly in public documentation.
 
-## 10. Cross-Platform Organization
+## 8. Cross-Platform Organization
 
 The communication ecosystem should operate as a connected network rather than a collection of unrelated accounts.
 
@@ -138,7 +111,15 @@ Accounts should remain identifiable as part of their respective publications and
 
 The infrastructure should support coordinated presence across platforms while allowing each platform and account to serve its own purpose.
 
-## 11. Continuous Development
+## 9. Responsibility Boundary
+
+This directory owns communication accounts, third-party platforms, outreach and external relationships.
+
+Domains, websites, hosting, web infrastructure, search indexing and website discoverability belong to `3.DIGITAL-PRESENCE/`.
+
+The distinction keeps communication channels separate from the owned digital properties and infrastructure they may direct audiences toward.
+
+## 10. Continuous Development
 
 The communication infrastructure is not restricted to the platforms listed in this document.
 
@@ -146,6 +127,6 @@ New platforms, services, accounts and communication methods may be introduced wh
 
 Existing platforms and accounts may be reorganized, replaced or discontinued as requirements change.
 
-## 12. Core Principle
+## 11. Core Principle
 
-**One connected communication ecosystem under SUBNET, with specialized identities and accounts across every relevant platform and channel.**
+**One connected communication ecosystem under SUBNET, with specialized identities and accounts across relevant platforms and channels.**

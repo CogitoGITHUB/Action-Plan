@@ -10,23 +10,27 @@ The purpose of this directory is to define, organize and maintain these shapes.
 
 Each shape has its own subdirectory containing its documentation, projects and related materials.
 
-## 2. Shape Creation
+## 2. Shape Index
+
+- `1.NEWS-AND-MEDIA/README.md` — Defines the News & Media shape, its identity, scope, activities and initial publication.
+
+## 3. Shape Creation
 
 Every new shape should be established using the following process.
 
-### 2.1 Identify the Subject
+### 3.1 Identify the Subject
 
 Determine what the shape represents.
 
 Define its general field, discipline, activity or purpose.
 
-### 2.2 Establish Its Identity
+### 3.2 Establish Its Identity
 
 Define the shape's identity and what distinguishes it.
 
 Determine its characteristics, mentality, principles and general approach.
 
-### 2.3 Define Its Scope
+### 3.3 Define Its Scope
 
 Establish what belongs to the shape.
 
@@ -34,13 +38,13 @@ Identify its main areas of activity, subjects, responsibilities and possible spe
 
 The scope should be sufficiently clear to provide direction without unnecessarily restricting future development.
 
-### 2.4 Establish Its Approach
+### 3.4 Establish Its Approach
 
 Determine how the shape operates within its subject.
 
 Consider its methods, knowledge requirements, working principles and preferred approaches.
 
-### 2.5 Organize Its Projects
+### 3.5 Organize Its Projects
 
 Identify the projects, publications, activities and other developments that belong to the shape.
 
@@ -54,7 +58,7 @@ For example:
 - **Project:** SUBNET NEWS
 - **Activities:** Research, reporting, production and publishing.
 
-### 2.6 Create Its Directory
+### 3.6 Create Its Directory
 
 Create a dedicated subdirectory for the shape.
 
@@ -62,7 +66,7 @@ Include a README describing its identity, purpose, scope and organization.
 
 Additional documents should only be introduced when they serve a clear purpose.
 
-## 3. Relationship Between Shapes and Projects
+## 4. Relationship Between Shapes and Projects
 
 A shape represents the specialized identity and approach.
 
@@ -70,7 +74,7 @@ A project represents something developed or operated under that shape.
 
 One shape may contain multiple projects, publications and activities.
 
-## 4. Continuous Development
+## 5. Continuous Development
 
 Shapes are not permanently fixed.
 
@@ -80,6 +84,6 @@ New projects and specializations may be introduced, and existing structures may 
 
 A shape should remain specialized without becoming unnecessarily restrictive.
 
-## 5. Core Principle
+## 6. Core Principle
 
 **One subject. One specialized identity. One dedicated structure. Unlimited possibilities for development.**
