@@ -18,6 +18,7 @@ The objective is to establish a repeatable, traceable and adaptable information-
 | `research-and-investigation.md` | Defines the investigation process, research methods, evidence gathering and source discovery. |
 | `verification-and-fact-checking.md` | Defines how claims, evidence, sources and context are verified. |
 | `editorial-development.md` | Defines how verified information becomes an editorial concept, angle, narrative and structured content brief. |
+| `editorial-ethics-and-responsibility.md` | Defines ethical responsibilities, editorial independence, fairness, privacy, harm minimization and accountability. |
 | `editorial-records-and-source-management.md` | Defines traceability, research records, source references, evidence organization and information provenance. |
 | `corrections-and-editorial-updates.md` | Defines how new information, corrections, retractions and post-publication developments are handled. |
 
@@ -31,6 +32,7 @@ This directory owns:
 - Source discovery and evaluation.
 - Claim verification and fact-checking.
 - Editorial judgment and development.
+- Editorial ethics and responsibility.
 - Research records and traceability.
 - Corrections and editorial updates.
 
@@ -49,10 +51,11 @@ Other responsibilities remain separate:
 3. Preserve the distinction between information processing, editorial development and media production.
 4. Maintain traceability between claims, evidence and sources.
 5. Distinguish verified information from allegations, estimates, interpretations and uncertainty.
-6. Do not treat automated output as verified information.
-7. Do not invent sources, evidence or editorial decisions.
-8. Keep this documentation aligned with the centralized SUBNET production architecture.
-9. Update this README whenever the documentation structure changes.
+6. Apply the editorial ethics and responsibility framework.
+7. Do not treat automated output as verified information.
+8. Do not invent sources, evidence or editorial decisions.
+9. Keep this documentation aligned with the centralized SUBNET production architecture.
+10. Update this README whenever the documentation structure changes.
 
 ## 5. Documentation Principles
 
@@ -62,5 +65,6 @@ Other responsibilities remain separate:
 - Record uncertainty rather than concealing it.
 - Keep editorial decisions explainable.
 - Maintain traceability throughout the workflow.
+- Respect privacy, source protection and editorial independence.
 - Adapt monitoring and research methods to the subject.
 - Avoid duplicating production and distribution systems.
