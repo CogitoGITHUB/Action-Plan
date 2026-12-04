@@ -1,21 +1,22 @@
-# Stage 2 — Laptop and Phone Environment
+# Stage 2 — Handheld, Laptop and Phone Environment
 
 ## 1. Purpose
 
-Expand the existing phone-based working environment into a portable workstation built around a laptop and the existing smartphone.
+Expand the existing phone-based working environment into a portable computing environment built around a handheld device, a laptop and the existing smartphone.
 
 The objective is to establish the computing infrastructure required for more advanced development, research, documentation, production, automation and AI-assisted workflows.
 
 Stage 2 builds upon Stage 1. It does not replace the phone or make professional camera equipment a prerequisite.
 
-The laptop becomes the primary workstation. The phone remains an integrated mobile device.
+The Steam Deck provides the first dedicated computing capability in this stage. The laptop becomes the primary workstation when acquired. The phone remains an integrated mobile device.
 
 ## 2. Starting Environment
 
 Stage 2 consists of:
 
 - The existing smartphone from Stage 1.
-- A Linux laptop.
+- A Steam Deck OLED 1TB as the first dedicated computing device.
+- A Linux laptop as the later primary workstation.
 - Internet connectivity.
 - The existing Action Plan repository.
 - The software and development environment established during this stage.
@@ -23,6 +24,15 @@ Stage 2 consists of:
 The laptop joins the existing working environment rather than replacing it.
 
 ## 3. Computing Hardware
+
+### Steam Deck
+
+The first dedicated computing device introduced during Stage 2 is the Steam Deck OLED 1TB. Its equipment configuration and protective accessories are documented in:
+
+`../NETRUNNING-GEAR/COMPUTING-HARDWARE/steam-deck.md`
+
+The Steam Deck provides an affordable and immediately usable portable computing and gaming platform before acquisition of the primary laptop. It is an independent handheld device, not a replacement for the laptop.
+
 
 ### Primary Laptop
 
@@ -67,7 +77,7 @@ These peripherals expand the workstation but are not prerequisites for beginning
 
 The planned laptop power-bank configuration is documented separately:
 
-`../NETRUNNING-GEAR/COMPUTING-HARDWARE/POWER-SYSTEMS/laptop-power-bank.md`
+`../NETRUNNING-GEAR/COMPUTING-HARDWARE/laptop-power-bank.md`
 
 External power equipment should be introduced according to actual mobility and runtime requirements.
 
@@ -298,18 +308,20 @@ Security research and laboratory activities must remain appropriately separated 
 
 ## 13. Development Priorities
 
-1. Acquire and validate the selected laptop configuration.
-2. Establish the Linux operating environment.
-3. Build the initial ShapelessOS configuration.
-4. Establish the command-line environment.
-5. Configure Emacs and the documentation environment.
-6. Establish Git and repository workflows.
-7. Integrate the existing phone with the laptop.
-8. Establish reliable file transfer and backup procedures.
-9. Introduce AI-assisted development and research workflows.
-10. Expand media editing and production capabilities.
-11. Test the complete working environment through actual projects.
-12. Document remaining limitations and requirements.
+1. Acquire and configure the Steam Deck OLED 1TB with its protective accessories.
+2. Configure the Steam Deck for immediate portable use.
+3. Acquire and validate the selected ASUS laptop configuration.
+4. Establish the Linux operating environment.
+5. Build the initial ShapelessOS configuration.
+6. Establish the command-line environment.
+7. Configure Emacs and the documentation environment.
+8. Establish Git and repository workflows.
+9. Integrate the existing phone with the laptop.
+10. Establish reliable file transfer and backup procedures.
+11. Introduce AI-assisted development and research workflows.
+12. Expand media editing and production capabilities.
+13. Test the complete working environment through actual projects.
+14. Document remaining limitations and requirements.
 
 These priorities should be adjusted according to dependencies and actual hardware availability.
 
@@ -330,6 +342,8 @@ The laptop should expand practical capabilities without becoming another reason 
 
 ## 15. Completion Criteria
 
+- [ ] The Steam Deck OLED 1TB has been acquired and configured.
+- [ ] Its protective accessories have been installed and validated.
 - [ ] The selected laptop configuration has been acquired and validated.
 - [ ] A functional Linux environment is established.
 - [ ] The initial ShapelessOS configuration is documented and operational.
@@ -342,7 +356,7 @@ The laptop should expand practical capabilities without becoming another reason 
 - [ ] AI-assisted development and research workflows are operational.
 - [ ] The environment supports actual software development and technical work.
 - [ ] Media can be organized and processed using the expanded environment.
-- [ ] Actual projects have been completed using the laptop.
+- [ ] Actual projects have been completed using the expanded environment.
 - [ ] Remaining limitations and Stage 3 requirements are documented.
 
 Completion is determined by demonstrated capability, not by installing a particular number of applications or producing documentation alone.
@@ -365,4 +379,4 @@ Stage 3 should build upon the research, development, file-management and product
 
 ## 17. Core Principle
 
-**Keep the phone. Introduce the laptop as the primary workstation. Build the computing, development and AI environment around actual projects. Expand production capabilities without making future equipment a prerequisite for current work.**
+**Introduce the Steam Deck as the first dedicated computing device. Add the laptop as the primary workstation. Keep the existing phone integrated into the environment. Build the computing, development and AI environment around actual projects. Expand production capabilities without making future equipment a prerequisite for current work.**
