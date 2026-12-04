@@ -48,6 +48,14 @@ Documents the rules, applications and historical development of the brand.
 - `4.BRAND-MANAGEMENT/brand-applications.md` — Applications across media, products and environments.
 - `4.BRAND-MANAGEMENT/brand-history.md` — Important developments and changes in the brand.
 
+### Shapes
+
+`SHAPES/README.md` — Specialized identities, disciplines and areas of activity developed under the SUBNET ideology.
+
+Each shape has its own identity, scope, documentation and projects.
+
+- `SHAPES/1.NEWS-AND-MEDIA/README.md` — News & Media shape.
+
 ### 5. Text Content
 
 `5.TEXT-CONTENT/README.md` — Independent production of written content, including articles, guides, scripts and other written forms.
