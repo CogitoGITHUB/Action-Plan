@@ -2,131 +2,59 @@
 
 ## 1. Purpose
 
-This directory defines and organizes the external communication infrastructure of the News & Media shape.
+This directory defines the external communication system of the News & Media shape.
 
-It covers the accounts, platforms, channels and relationships used to represent the shape, distribute its publications, reach audiences and communicate with people and organizations.
+It documents how communication identities, accounts, platforms, channels and external relationships are organized and managed.
 
-The objective is to establish a connected communication ecosystem under SUBNET.
+The system operates within the broader SUBNET ecosystem while allowing individual projects and publications to maintain specialized communication presences.
 
-## 2. Communication Identity
+## 2. Documentation Index
 
-News & Media operates under the SUBNET umbrella and maintains its own dedicated communication identity.
+| File | Purpose |
+| --- | --- |
+| `communication-system.md` | Defines the overall communication architecture, its responsibilities and its relationship with the SUBNET ecosystem. |
+| `account-architecture-and-ownership.md` | Defines account hierarchy, ownership, separation, registration and responsibility. |
+| `platform-and-channel-management.md` | Defines how third-party platforms and communication channels are selected, organized and maintained. |
+| `communication-security-and-continuity.md` | Defines account protection, authentication, recovery, access management and operational continuity. |
+| `external-relationships-and-outreach.md` | Defines communication with audiences, sources, contributors, organizations and potential partners. |
 
-Its communication infrastructure must distinguish the shape from personal accounts and from the communication identities of other shapes.
+## 3. Responsibility Boundaries
 
-Individual projects and publications may maintain their own public-facing identities and accounts while remaining connected to SUBNET.
+This directory owns:
 
-For example, SUBNET NEWS may operate specialized accounts across multiple platforms as its initial publication.
+- Communication architecture and identities.
+- Email and communication accounts.
+- Third-party platforms and channels.
+- Account ownership and management.
+- External communication and outreach.
+- Audience and professional relationships.
+- Communication security and continuity.
 
-## 3. Email Infrastructure
+Other responsibilities remain separate:
 
-Dedicated email accounts and aliases provide the foundation for formal and administrative communication.
+- **SUBNET Brand:** The overarching brand identity and shared principles belong to `1.BRAND/`.
+- **News & Media Identity:** The identity of the shape belongs to `1.IDENTITY/`.
+- **Digital Presence:** Domains, websites, hosting and web infrastructure belong to `3.DIGITAL-PRESENCE/`.
+- **Workflows:** Research, monitoring, verification and content development belong to `4.WORKFLOWS/`.
+- **Individual Publications:** Publication-specific identities and requirements belong in their respective project documentation.
 
-They may be used for:
+## 4. Instructions for AI Assistants
 
-- General inquiries.
-- Professional correspondence.
-- Contact with sources and organizations.
-- Platform registrations and account administration.
-- Partnerships and collaborations.
-- Project management and operational communication.
+1. Read this README before working on communication-related tasks.
+2. Read the document responsible for the subject being discussed.
+3. Preserve the distinction between SUBNET, shapes, projects and publications.
+4. Do not treat every platform or account as necessary.
+5. Do not create accounts or prescribe services without a defined operational reason.
+6. Keep credentials, recovery codes and sensitive account information out of ordinary project documentation.
+7. Distinguish established decisions from proposals and future requirements.
+8. Update this README whenever the documentation structure changes.
 
-Additional addresses may be introduced when specific responsibilities require them.
+## 5. Documentation Principles
 
-## 4. Social and Community Platforms
-
-This area covers third-party platforms used to establish a public presence, distribute content, reach audiences and interact with people.
-
-Potential platforms include:
-
-- Facebook.
-- Instagram.
-- Threads.
-- X.
-- Bluesky.
-- LinkedIn.
-- Reddit.
-- Discord.
-- Telegram.
-- Other relevant social and community platforms.
-
-Each platform may have dedicated accounts for the shape or its individual publications.
-
-The platform selection should remain adaptable to changing opportunities, audience behavior and platform developments.
-
-## 5. Video and Streaming Platforms
-
-This area covers third-party platforms dedicated to video publishing, streaming, distribution and audience interaction.
-
-Potential platforms include:
-
-- YouTube.
-- TikTok.
-- Twitch.
-- Other relevant video and streaming platforms.
-
-Different accounts, channels and formats may be established according to the requirements of individual publications.
-
-## 6. Audience and External Relationships
-
-This area establishes how News & Media communicates with audiences and external people or organizations.
-
-It may cover:
-
-- News sources and contributors.
-- Journalists and media organizations.
-- Public institutions.
-- Companies and organizations.
-- Potential collaborators.
-- Partnerships and sponsorships.
-- Audience inquiries.
-- Press and professional contacts.
-
-Different communication methods may be established according to the nature of each relationship.
-
-## 7. Account Management
-
-All communication accounts and platforms must be organized and managed as part of the wider SUBNET ecosystem.
-
-Account management should consider:
-
-- Account ownership.
-- Authentication and security.
-- Recovery methods.
-- Access permissions.
-- Account separation between shapes and projects.
-- Consistent public identification.
-- Documentation of registered accounts.
-- Continuity when responsibilities or team members change.
-
-Credentials, recovery codes and other sensitive information must be stored securely rather than directly in public documentation.
-
-## 8. Cross-Platform Organization
-
-The communication ecosystem should operate as a connected network rather than a collection of unrelated accounts.
-
-Each project may maintain multiple specialized accounts across different platforms.
-
-Accounts should remain identifiable as part of their respective publications and connected to the broader SUBNET identity.
-
-The infrastructure should support coordinated presence across platforms while allowing each platform and account to serve its own purpose.
-
-## 9. Responsibility Boundary
-
-This directory owns communication accounts, third-party platforms, outreach and external relationships.
-
-Domains, websites, hosting, web infrastructure, search indexing and website discoverability belong to `3.DIGITAL-PRESENCE/`.
-
-The distinction keeps communication channels separate from the owned digital properties and infrastructure they may direct audiences toward.
-
-## 10. Continuous Development
-
-The communication infrastructure is not restricted to the platforms listed in this document.
-
-New platforms, services, accounts and communication methods may be introduced whenever they provide relevant opportunities.
-
-Existing platforms and accounts may be reorganized, replaced or discontinued as requirements change.
-
-## 11. Core Principle
-
-**One connected communication ecosystem under SUBNET, with specialized identities and accounts across relevant platforms and channels.**
+- One document, one primary responsibility.
+- Organize accounts around ownership and purpose.
+- Keep communication identities connected without unnecessarily merging them.
+- Prefer operational clarity over account proliferation.
+- Design for security, recoverability and continuity.
+- Keep platform choices adaptable.
+- Avoid duplicating digital infrastructure documentation.
