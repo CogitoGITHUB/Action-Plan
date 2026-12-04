@@ -50,31 +50,31 @@ Documents the rules, applications and historical development of the brand.
 
 ### 5. Text Content
 
-Independent production of written content, including text-first explanations, articles, guides, scripts and other written forms.
+`5.TEXT-CONTENT/README.md` — Independent production of written content, including articles, guides, scripts and other written forms.
 
 ### 6. Static Visuals
 
-Independent production of non-animated visual content, including graphics, image compositions, carousels, infographics and thumbnails.
+`6.STATIC-VISUALS/README.md` — Independent production of non-animated visual content, including graphics, image compositions, carousels, infographics and thumbnails.
 
 ### 7. Stories
 
-Production of sequential and story-based content across applicable media.
+`7.STORIES/README.md` — Production of sequential and story-based content across applicable media.
 
 ### 8. Video
 
-Independent production of moving-image content, including long-form and live video. Short-form videos are managed as derivatives of approved long-form productions.
+`8.VIDEO/README.md` — Independent production of moving-image content, including long-form and live video. Short-form videos are managed as derivatives of approved long-form productions.
 
 ### 9. Audio
 
-Independent production of audio content, including spoken-word, podcasts, music, sound design and other audio forms.
+`9.AUDIO/README.md` — Independent production of audio content, including spoken-word, podcasts, music, sound design and other audio forms.
 
 ### 10. Presentations and Documents
 
-Production of structured presentations, reports, PDFs and other assembled document-based materials.
+`10.PRESENTATIONS-AND-DOCUMENTS/README.md` — Independent production systems for structured presentations and documents.
 
 ### 11. Production Standards
 
-Shared resources and specifications supporting all production categories.
+`11.PRODUCTION-STANDARDS/README.md` — Shared resources and specifications supporting all production categories.
 
 - `11.PRODUCTION-STANDARDS/templates/` — Reusable production templates.
 - `11.PRODUCTION-STANDARDS/assets/` — Shared brand assets and production resources.
