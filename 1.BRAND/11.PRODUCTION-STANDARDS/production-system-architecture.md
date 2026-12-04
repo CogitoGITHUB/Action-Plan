@@ -6,33 +6,60 @@ The SUBNET Production System defines how the brand is expressed, developed, prod
 
 Its purpose is to establish a coherent production environment capable of supporting an unrestricted range of subjects, formats, disciplines and creative applications.
 
-The system must provide enough consistency to maintain a recognizable brand while preserving enough flexibility to accommodate fundamentally different forms of expression.
+The system provides shared standards without making specialized production systems dependent on one another.
 
 It is not a single visual template, production method or creative style.
 
-It is a shared architecture connecting specialized production systems.
-
 ## 2. Foundational Principles
 
-### 2.1 Identity Without Uniformity
+### 2.1 One Brand, Independent Media Systems
 
-Every production belongs to a broader brand identity, but not every production must look identical.
+Text, audio, video and other production media are independent systems.
 
-Different formats have different requirements, audiences, purposes and environments.
+Each must be capable of developing, producing, reviewing, finalizing and delivering complete work through its own methods.
 
-A written publication, video, audio production, infographic, physical notebook and presentation may require entirely different approaches.
+No medium is automatically the original, primary or mandatory source for another.
 
-Consistency must come from their relationship with the SUBNET identity, not from forcing them into the same appearance.
+### 2.2 Shared Subjects, Independent Expressions
 
-### 2.2 Adaptability
+A subject is the common point that can connect multiple productions.
+
+The same subject may be examined through:
+
+- Written explanations.
+- Audio explanations.
+- Video demonstrations.
+- Visual compositions.
+- Stories.
+- Presentations.
+- Documents.
+- Hybrid productions combining several forms.
+
+These productions may share research, facts, references, source material and related decisions.
+
+They do not have to share wording, scripts, structure, production sequences or final presentation.
+
+Each medium should express the subject according to its own capabilities.
+
+### 2.3 Independence Without Isolation
+
+Production systems should operate independently while remaining able to exchange information, assets and references.
+
+A production may use material from another system when useful, but it must not require that material unless the specific production decision establishes such a dependency.
+
+### 2.4 Identity Without Uniformity
+
+Every production belongs to a broader brand identity, but not every production must look or sound identical.
+
+Consistency must come from the relationship with the SUBNET identity, not from forcing every medium into the same appearance or method.
+
+### 2.5 Adaptability
 
 No production method should become a permanent restriction.
 
 The system must accommodate new media, technologies, formats, creative techniques and distribution environments.
 
-Existing methods may be revised, replaced or extended when better approaches become available.
-
-### 2.3 Modularity
+### 2.6 Modularity
 
 Production must be organized into independent but interconnected components.
 
@@ -40,15 +67,13 @@ A component should be reusable when appropriate without requiring every producti
 
 Shared resources should be maintained centrally rather than duplicated unnecessarily.
 
-### 2.4 Purpose-Driven Production
+### 2.7 Purpose-Driven Production
 
 Every production decision should serve a purpose.
 
-Visual effects, sound, typography, animation, transitions, layouts and other elements should contribute to communication, presentation, usability or creative expression.
-
 Complexity alone is not an objective.
 
-### 2.5 Readability and Accessibility
+### 2.8 Readability and Accessibility
 
 Information must remain understandable in its intended environment.
 
@@ -56,7 +81,7 @@ SUBNET's established typographic direction, calligraphic character and reading c
 
 Alternative presentation modes may be introduced, but they must not undermine readability or remove existing reading options.
 
-### 2.6 Continuous Reshaping
+### 2.9 Continuous Reshaping
 
 The production system is not considered finished.
 
@@ -64,13 +89,15 @@ Its methods, standards, templates, assets and technical specifications must rema
 
 ## 3. Production Architecture
 
-The production system consists of six specialized production categories supported by one shared standards infrastructure.
+The production system consists of specialized production categories supported by shared standards infrastructure.
 
 ### 3.1 Specialized Production Categories
 
 **5. TEXT-CONTENT**
 
-Produces written material, including posts, articles, announcements, captions, descriptions and other text-based publications.
+Produces written material, including articles, posts, explanations, guides, scripts and other text-based publications.
+
+Text is an independent medium and may stand alone or participate in hybrid productions.
 
 **6. STATIC-VISUALS**
 
@@ -78,19 +105,19 @@ Produces non-animated visual material, including graphics, image compositions, c
 
 **7. STORIES**
 
-Produces sequential and platform-oriented story content, including visual sequences and interactive story formats.
+Produces story-based and sequential content, including applicable visual, written, audio and audiovisual story formats.
 
 **8. VIDEO**
 
-Produces moving-image content, including short-form video, long-form video and live productions.
+Produces moving-image content, including long-form video, live productions and approved short-form derivatives.
 
 **9. AUDIO**
 
-Produces audio content and sound elements, including voice recordings, sound design, music direction and audio publications.
+Produces audio content, including spoken-word, podcasts, music, sound design and other audio publications.
 
 **10. PRESENTATIONS-AND-DOCUMENTS**
 
-Produces structured documents, presentations, reports, PDFs and other document-based material.
+Produces structured documents, presentations, reports, PDFs and other assembled document-based material.
 
 Each category owns its specialized production methods and requirements.
 
@@ -114,245 +141,179 @@ It contains:
 
 This category must not absorb the specialized responsibilities of the other production categories.
 
-Its responsibility is to establish shared foundations and prevent unnecessary duplication.
+## 4. Subject-Based Relationships
 
-## 4. Production Layers
+A subject may connect multiple independent productions.
+
+For example, one subject may have:
+
+- A written explanation.
+- An independently developed audio explanation.
+- An independently developed video demonstration.
+- A visual reference or infographic.
+- A presentation or structured document.
+
+These outputs may be connected through references to the common subject, research, sources and relevant assets.
+
+The relationship does not imply that one output must be completed before another.
+
+### 4.1 Independent Development
+
+Each medium may independently define:
+
+- Its purpose.
+- Its audience.
+- Its depth and scope.
+- Its structure.
+- Its communication approach.
+- Its production method.
+- Its final output.
+
+### 4.2 Shared Research and Sources
+
+Productions may reuse verified research, source references, data and observations.
+
+Reuse should preserve source traceability and the context necessary to interpret the material correctly.
+
+### 4.3 Adaptation
+
+An existing production may be adapted into another medium.
+
+Adaptation is an optional relationship, not a universal production stage.
+
+The resulting work should be developed according to the requirements of its destination medium.
+
+### 4.4 Hybrid Production
+
+A single work may combine text, audio, video, static visuals, animation, interactive elements or other forms.
+
+The components may be developed by their respective specialized systems and assembled according to the requirements of the combined work.
+
+Hybrid production does not eliminate the independence of the component systems.
+
+## 5. Production Layers
 
 The production system operates through interconnected layers.
 
-### 4.1 Brand Foundation Layer
+### 5.1 Brand Foundation Layer
 
 Defines the established identity that production must respect.
 
-Its authoritative references are located in the foundational brand documentation:
+Its authoritative references are located in the foundational brand documentation.
 
-- Brand identity.
-- Brand positioning.
-- Brand values.
-- Brand voice and language.
-- Visual identity.
-- Logo.
-- Color palette.
-- Typography.
-- Symbolism.
-- Brand guidelines.
+### 5.2 Subject and Research Layer
 
-Production documents must reference these sources rather than independently redefine their contents.
+Contains the subject being examined, relevant questions, research, evidence, observations, references and source material.
 
-### 4.2 Creative Direction Layer
+A subject may support multiple independent productions.
+
+### 5.3 Creative Direction Layer
 
 Defines the intended expression of an individual production.
 
-It may establish:
-
-- Purpose.
-- Subject.
-- Audience.
-- Communication approach.
-- Creative concept.
-- Narrative structure.
-- Visual direction.
-- Audio direction.
-- Intended experience.
+It may establish purpose, audience, communication approach, creative concept, structure, visual direction, audio direction and intended experience.
 
 Creative direction may vary substantially between productions.
 
-### 4.3 Content Layer
+### 5.4 Medium-Specific Production Layer
 
-Contains the actual information or material being communicated.
-
-Depending on the production, this may include:
-
-- Written content.
-- Research findings.
-- Scripts.
-- Narration.
-- Images.
-- Video footage.
-- Audio recordings.
-- Diagrams.
-- Data.
-- Illustrations.
-- Other source material.
-
-Content must remain distinguishable from the templates and assets used to present it.
-
-### 4.4 Production Layer
-
-Contains the methods and tools used to transform source material into finished outputs.
+Contains the methods and tools used by each specialized system.
 
 Examples include:
 
 - Writing and editing.
 - Graphic composition.
 - Image processing.
-- Video editing.
-- Motion graphics.
-- Animation.
+- Video recording and editing.
+- Motion graphics and animation.
 - Audio recording and processing.
-- Document layout.
-- Rendering and export.
+- Sound design and composition.
+- Document layout and typesetting.
 
-Each specialized category defines the production methods relevant to its medium.
+Each specialized category defines the methods relevant to its medium.
 
-### 4.5 Quality-Control Layer
+### 5.5 Integration Layer
 
-Ensures that the finished production satisfies its intended requirements.
+Coordinates components when a work intentionally combines multiple media.
 
-Quality control may examine:
+It handles relationships such as synchronization, sequencing, shared assets, references, compatibility and assembly.
 
-- Accuracy and completeness.
-- Brand consistency.
-- Readability.
-- Visual integrity.
-- Audio and video quality.
-- Technical compliance.
-- Accessibility.
-- Platform requirements.
-- Export integrity.
+It must not make one medium universally dependent on another.
 
-Specific checks must be defined by the relevant production category.
+### 5.6 Quality-Control Layer
 
-### 4.6 Delivery and Distribution Layer
+Ensures that each production satisfies its intended requirements.
+
+Specific checks must be defined by the relevant production category, supported by shared quality-control principles.
+
+### 5.7 Delivery and Distribution Layer
 
 Prepares finished material for its intended destination.
 
-This may involve:
+This may involve exporting, encoding, packaging, file naming, metadata, captions, subtitles, previews, platform-specific adaptations, publishing and archiving.
 
-- Exporting.
-- Encoding.
-- Packaging.
-- File naming.
-- Metadata.
-- Captions and subtitles.
-- Thumbnails and previews.
-- Platform-specific adaptations.
-- Publishing.
-- Archiving.
-
-Publishing and distribution procedures should be reusable across categories where appropriate, while respecting the requirements of each destination.
-
-## 5. Shared Resources
+## 6. Shared Resources
 
 Shared resources are maintained centrally when they serve multiple production categories.
 
-### 5.1 Brand Assets
+### 6.1 Brand Assets
 
-Examples include:
+Examples include official logo files, logo variations, brand symbols, approved graphic elements and supporting visual resources.
 
-- Official logo files.
-- Logo variations.
-- Brand symbols.
-- Approved graphic elements.
-- Brand marks.
-- Supporting visual resources.
+### 6.2 Production Assets
 
-### 5.2 Production Assets
+Examples include reusable graphic components, backgrounds, textures, motion elements, sound effects, audio resources, illustrations and reference material.
 
-Examples include:
-
-- Reusable graphic components.
-- Backgrounds and textures.
-- Motion elements.
-- Sound effects.
-- Audio resources.
-- Illustrations.
-- Reference material.
-- Other reusable production elements.
-
-### 5.3 Templates
+### 6.3 Templates
 
 Templates provide reusable starting points for recurring production requirements.
 
-They may define:
-
-- Document structures.
-- Graphic layouts.
-- Video compositions.
-- Motion sequences.
-- Audio session structures.
-- Presentation layouts.
-- Export configurations.
+They may define document structures, graphic layouts, video compositions, motion sequences, audio session structures, presentation layouts and export configurations.
 
 A template is a starting point, not a restriction on creative execution.
 
-### 5.4 Technical Specifications
+### 6.4 Technical Specifications
 
 Technical specifications document measurable requirements for particular production environments.
 
-Examples include:
-
-- Dimensions.
-- Aspect ratios.
-- Resolution.
-- Frame rates.
-- Image formats.
-- Video codecs.
-- Audio formats.
-- Sampling rates.
-- Bit depth.
-- File-size requirements.
-- Export settings.
-- Platform-specific constraints.
-
 Specifications must be tied to their intended use and updated when requirements change.
 
-## 6. Shared Components and Specialized Components
+## 7. Shared and Specialized Responsibilities
 
 A production element should be shared when its purpose and implementation remain applicable across multiple categories.
 
 A production element should remain specialized when its behavior, requirements or intended use depend on a particular medium.
 
-For example:
+Examples:
 
 - The official logo belongs to shared brand assets.
 - A video-specific animated logo sequence belongs to video production.
-- The foundational color palette belongs to the visual identity documentation.
-- A particular video color-grading workflow belongs to video production.
-- General typography principles belong to brand typography.
+- Foundational typography principles belong to brand typography.
 - A specific document typography layout belongs to document production.
+- General asset-management rules belong to shared standards.
+- A specialized audio restoration workflow belongs to audio production.
+- Audiovisual synchronization belongs to video production.
 
 The objective is to maintain one authoritative source for shared decisions while allowing specialized implementations to evolve independently.
 
-## 7. Production Lifecycle
+## 8. Production Lifecycle
 
-Every production should follow an appropriate lifecycle.
+Every production should follow an appropriate lifecycle:
 
-### 7.1 Define
+1. Define the subject and production objective.
+2. Establish the intended medium or combination of media.
+3. Prepare the necessary content, research, references, assets, tools and resources.
+4. Develop the production using the methods appropriate to each medium.
+5. Review the result.
+6. Apply corrections and finalize.
+7. Deliver the approved output.
+8. Preserve necessary source files, reusable assets and production references.
 
-Establish what is being produced and why.
+Different media may follow different detailed workflows.
 
-Identify its subject, purpose, audience, intended format and destination.
+The shared lifecycle establishes common principles without imposing identical procedures.
 
-### 7.2 Prepare
-
-Gather the necessary content, research, references, assets, tools and resources.
-
-Determine the requirements before production begins.
-
-### 7.3 Develop
-
-Create the material using the methods appropriate to its medium.
-
-### 7.4 Review
-
-Examine the result for content quality, communication effectiveness, brand consistency and technical correctness.
-
-### 7.5 Finalize
-
-Apply necessary corrections and prepare the final output.
-
-### 7.6 Deliver
-
-Export, package and prepare the production for its intended destination.
-
-### 7.7 Preserve
-
-Maintain the necessary source files, reusable assets, final outputs and production references.
-
-Not every production requires the same amount of work at every stage. The lifecycle should adapt to the complexity and purpose of the task.
-
-## 8. Brand Consistency and Creative Freedom
+## 9. Brand Consistency and Creative Freedom
 
 The production system must distinguish between foundational identity and individual creative decisions.
 
@@ -364,13 +325,9 @@ A production may use alternative compositions, additional colors, specialized ty
 
 Such decisions should not be confused with changes to the foundational identity.
 
-When a creative approach becomes a recurring system or establishes a broader brand rule, its documentation should be reviewed and updated appropriately.
-
-## 9. Technical Independence
+## 10. Technical Independence
 
 The production system must not become permanently dependent on one application, platform, manufacturer, file format or technology.
-
-Tools may be selected according to their capabilities and practical requirements.
 
 Where feasible, important source material should remain accessible through documented and transferable formats.
 
@@ -381,9 +338,7 @@ Production documentation should distinguish between:
 - The software or equipment used.
 - The technical format of the output.
 
-This separation makes it possible to replace tools without unnecessarily redesigning the entire production system.
-
-## 10. Organization and Maintenance
+## 11. Organization and Maintenance
 
 Production resources must have clear ownership and a defined location.
 
@@ -393,13 +348,9 @@ Specialized resources should remain close to the production system that uses the
 
 Templates and assets should be identifiable, understandable and maintainable.
 
-Technical specifications should indicate their intended application and distinguish current requirements from outdated references.
+## 12. Status of Decisions
 
-Documentation should explain how resources relate to one another without reproducing their entire contents.
-
-## 11. Status of Decisions
-
-Production documentation must distinguish between three types of information.
+Production documentation must distinguish between:
 
 **Established**
 
@@ -415,23 +366,14 @@ A measurable implementation requirement that has been defined and validated for 
 
 A proposal must not be presented as an established decision.
 
-A technical value must not be treated as universal when it only applies to a particular format, platform or production environment.
-
-## 12. Evolution of the Production System
+## 13. Evolution of the Production System
 
 The architecture must accommodate new categories, formats, production methods and technologies.
 
-When a new requirement appears, determine whether it belongs to:
-
-- An existing specialized category.
-- Shared production standards.
-- A new reusable component.
-- A new specialized production category.
+When a new requirement appears, determine whether it belongs to an existing specialized category, shared production standards, a new reusable component or a new specialized production category.
 
 New structures should be introduced when they provide a meaningful organizational or operational benefit.
 
-The system should remain comprehensive without becoming unnecessarily complicated.
+## 14. Core Principle
 
-## 13. Core Principle
-
-**One brand foundation. Multiple specialized production systems. Shared standards. Unlimited creative possibilities. Continuous reshaping.**
+**One brand foundation. Shared subjects. Independent media systems. Specialized production methods. Shared standards. Connected possibilities. Continuous reshaping.**

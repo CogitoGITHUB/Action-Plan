@@ -2,23 +2,40 @@
 
 ## 1. Purpose
 
-This document defines how audio is recorded, selected, edited and integrated into video production.
+This document defines how sound is recorded, selected, edited, synchronized and integrated into video production.
 
-Audio-first production remains the responsibility of `../9.AUDIO/`.
+It covers the audiovisual requirements specific to video. It does not replace or restrict the independent SUBNET Audio Production System.
 
 ## 2. Scope
 
-This document covers dialogue, narration, voice-over, interviews, music, sound effects, ambience, room tone and synchronized external audio.
+Video may include:
 
-## 3. Principles
+- Dialogue.
+- Narration and voice-over.
+- Interviews.
+- Music.
+- Sound effects.
+- Ambience.
+- Room tone.
+- Synchronized external recordings.
+- Designed and processed sound.
 
-- Speech must be intelligible when it carries essential information.
-- Audio should support the intended experience.
-- Sound must remain synchronized with its source.
-- Music and effects must not obscure important communication.
-- Preserve original recordings where practical.
-- Use music and sound with appropriate rights.
-- Avoid unnecessary processing.
+## 3. Relationship with Audio Production
+
+Audio is an independent production medium with its own development, recording, editing, sound design, review and delivery processes.
+
+Video production has its own sound-integration responsibilities.
+
+The distinction is:
+
+- Audio owns audio-first publications and specialized audio-production methods.
+- Video owns the integration of sound into moving-image productions.
+- Shared audio knowledge and resources may be used by both systems.
+- Neither system is required to produce a separate publication for the other to function.
+
+A recording may be created specifically for a video, reused from an existing audio source or produced as part of a combined project.
+
+Its origin, rights, processing history and intended use should remain identifiable.
 
 ## 4. Audio Sources
 
@@ -34,7 +51,14 @@ Corrective processing should improve intelligibility without creating unnecessar
 
 ## 6. Synchronization
 
-When audio and video are recorded separately, verify initial synchronization, long-recording drift, multiple audio sources, camera changes, editing transitions and final export.
+When audio and video are recorded separately, verify:
+
+- Initial synchronization.
+- Long-recording drift.
+- Multiple audio sources.
+- Camera changes.
+- Editing transitions.
+- Final export synchronization.
 
 ## 7. Music and Sound Effects
 
@@ -44,11 +68,11 @@ Sound effects and ambience may communicate environment, interaction, movement, t
 
 Use them deliberately and preserve the distinction between recorded reality and constructed sound when it matters.
 
-## 8. Mixing
+## 8. Mixing and Integration
 
 Establish appropriate relationships between dialogue, narration, music, effects and ambience.
 
-Check intelligibility, balance, distortion, unwanted noise and consistency.
+Check intelligibility, balance, distortion, unwanted noise, synchronization and consistency.
 
 Exact loudness and delivery requirements belong in shared technical specifications or approved export profiles.
 
@@ -60,6 +84,14 @@ Review accuracy, timing, speaker identification, sound descriptions, readability
 
 Automatic transcription must be reviewed.
 
-## 10. Core Principle
+## 10. Preservation and Traceability
 
-**Treat sound as an essential part of video communication. Preserve intelligibility, synchronization and intentional balance.**
+Preserve original recordings where practical.
+
+Keep source recordings distinguishable from edited, processed and synchronized versions.
+
+Maintain identifiable links between the video project, its audio sources and its final output.
+
+## 11. Core Principle
+
+**Integrate sound deliberately into video. Preserve intelligibility, synchronization, source traceability and intentional audiovisual balance without restricting the independence of audio production.**

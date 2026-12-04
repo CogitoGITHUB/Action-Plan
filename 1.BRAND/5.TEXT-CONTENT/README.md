@@ -2,17 +2,17 @@
 
 ## Purpose
 
-This directory defines the production system for written content published or distributed under SUBNET.
+This directory defines the independent production system for written content published or distributed under SUBNET.
 
-It establishes the scope, organization and principles of text-based production while allowing different subjects, audiences, purposes and writing forms to use appropriate approaches.
+Text is a complete medium in its own right. It can communicate a subject independently, support another production, or exist as part of a work that combines multiple media.
 
-It works alongside the shared production standards and the other specialized production categories.
+Text production does not depend on audio or video production.
 
 ## Documentation Index
 
 ### Text Content System
 
-- `text-content-system.md` — Defines the scope of text content, its production types, organizational principles, relationships with other media and the responsibilities of this category.
+- `text-content-system.md` — Defines the scope, architecture, responsibilities and relationships of text production.
 
 ### Editorial Standards
 
@@ -28,49 +28,58 @@ It works alongside the shared production standards and the other specialized pro
 
 ## Responsibilities
 
-This category owns the production of text whose primary output is written communication.
+This category owns the development and production of written material.
 
 Examples include:
 
 - Articles and editorial publications.
 - Written posts and updates.
 - Essays and explainers.
+- Research and analysis.
 - Captions and descriptions.
-- Announcements.
-- Newsletters.
-- Written guides.
+- Announcements and newsletters.
+- Written guides and documentation.
 - Text-first educational content.
-- Other standalone written publications.
+- Scripts and written narration developed as text.
+- Other standalone or supporting written material.
 
-Other categories own text that exists primarily as part of their specialized production:
+Text may be developed independently or in connection with an audio, video, visual, story, presentation or document production.
 
-- Video scripts and production documents belong to video production.
-- Audio scripts and recording documents belong to audio production.
-- Sequential visual narratives belong to stories.
-- Structured reports, formal documents and presentations belong to presentations and documents.
-- Shared brand language and communication principles belong to brand communication.
+A written work does not become subordinate to another medium merely because it may later be recorded, narrated, illustrated or adapted.
 
-A text may be adapted into another medium without transferring ownership of the original written content.
+## Relationship with Other Production Categories
+
+- Audio owns audio recording, editing, sound design and audio delivery.
+- Video owns moving-image recording, editing, visual assembly and video delivery.
+- Static Visuals owns independent still-image compositions.
+- Stories owns story-based development and sequencing.
+- Presentations and Documents owns the assembly and production of structured presentations and documents.
+
+A script may be developed and maintained as written material while its recording and medium-specific execution belong to the relevant production system.
+
+The same subject may have independent text, audio and video publications. Their relationship does not require one to originate from another.
+
+## Shared Production Standards
+
+Text production uses the shared infrastructure in `../11.PRODUCTION-STANDARDS/`.
 
 ## Documentation Principles
 
-- Preserve the established SUBNET identity and communication principles.
-- Distinguish content from its presentation.
+- Treat written communication as an independent medium.
+- Distinguish the subject and information from its presentation.
 - Select structure according to purpose and audience.
 - Preserve factual accuracy and source traceability.
 - Support different writing styles and levels of complexity.
-- Make content reusable and adaptable across media.
-- Avoid forcing every written production into one format.
+- Allow text to stand alone or connect with other media.
+- Avoid making written content dependent on another production category.
 
 ## Instructions for AI Assistants
 
 1. Read this README before working with text content.
 2. Read `text-content-system.md` before proposing changes to this category.
-3. Read `editorial-standards.md` when working on editorial development, structure, reasoning, editing or review.
-4. Read `research-and-sourcing.md` when conducting research, evaluating sources, verifying claims or managing references.
-5. Read `publication-preparation.md` when preparing approved text for publication.
-6. Consult the shared production standards for common production requirements.
-7. Consult the brand communication documentation for established voice and language principles.
-8. Keep specialized scripts and document production within their responsible categories.
-9. Do not invent brand rules or treat proposals as established decisions.
-10. Update this index when the directory structure or documentation changes.
+3. Read the relevant editorial, research or publication document for specialized tasks.
+4. Keep text-specific production requirements within this category.
+5. Do not assume that written content must become an audio or video script.
+6. Do not assume that a script is the only purpose of written content.
+7. Consult shared production standards for common requirements.
+8. Update this index when the directory structure or documentation changes.

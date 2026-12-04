@@ -4,57 +4,82 @@
 
 This document defines the architecture and responsibilities of video production under SUBNET.
 
-It establishes the relationship between original video publications, live production and derived video outputs.
+Video is an independent medium. It can develop, explain, demonstrate, document and communicate a subject through moving images and audiovisual expression.
 
-## 2. Production Categories
+It may stand alone or participate in a production combining multiple media.
 
-Video production has two primary categories:
+## 2. Scope
+
+Video production includes original moving-image publications, live productions and approved derivatives.
+
+Possible forms include:
+
+- Explanations and educational videos.
+- Demonstrations and tutorials.
+- Commentary and analysis.
+- Interviews and discussions.
+- Documentaries.
+- Reports and field recordings.
+- Experimental and creative video.
+- Live broadcasts and sessions.
+- Other moving-image productions.
+
+These are possible forms, not mandatory SUBNET formats.
+
+## 3. Production Architecture
+
+Video production has two primary production categories:
 
 - Long-form video.
 - Live video.
 
-Long-form video is the source-production category. Short-form videos are derivatives of long-form publications and are managed within that category.
+Short-form videos are derivatives of approved long-form publications and remain managed within the long-form production system.
 
-## 3. Foundational Principles
+## 4. Independence
 
-### Source Ownership
+Video production must be capable of operating as a complete production system.
 
-Original video publications have an identifiable source project and approved master.
+It owns its own:
 
-### Derivative Traceability
+- Concept development.
+- Research and planning.
+- Editorial direction.
+- Visual approach.
+- Recording and capture.
+- Editing and post-production.
+- Graphics and motion.
+- Sound integration.
+- Review and approval.
+- Export and delivery.
+- Preservation of source material.
 
-Every derivative must remain connected to its source.
+An existing written article, script or audio recording is not a prerequisite for developing a video.
 
-### Purpose-Driven Production
+Video may be planned and produced directly from a subject, research, demonstration, event, observation or original concept.
 
-Production methods must serve the communication objective.
+## 5. Subject and Expression
 
-### Coherent Image and Sound
+The subject is the information, idea, event, question, skill or phenomenon being examined.
 
-Visuals, speech, music, graphics and motion should work together.
+Video is one way of expressing that subject.
 
-### Adaptability
+The same subject may independently produce a written publication, an audio publication and a video publication.
 
-A source publication may produce multiple destination-specific outputs without losing its essential meaning.
+These outputs may share research, facts, references or source material when appropriate. They do not have to share scripts, structures, wording or production sequences.
 
-### Modularity
+Each medium should use its own communication capabilities.
 
-Shared production components may be reused without forcing every publication into an identical presentation.
+## 6. Long-Form Production
 
-### Preservation
-
-Source recordings, project files, approved masters and dependencies should remain identifiable and preserved according to shared standards.
-
-## 4. Long-Form Production
-
-Long-form production owns original video creation.
+Long-form production owns original long-form video creation.
 
 Its responsibilities include:
 
 - Concept development.
 - Research.
 - Editorial direction.
-- Scripting and planning.
+- Visual planning.
+- Scripting where appropriate.
 - Recording.
 - Editing.
 - Post-production.
@@ -62,11 +87,11 @@ Its responsibilities include:
 - Review.
 - Approval.
 - Publication.
-- Derivative creation.
+- Short-form derivative creation.
 
-The long-form source is the origin of any short-form outputs.
+Not every long-form production requires a conventional script. Planning and execution should fit the subject and production method.
 
-## 5. Short-Form Derivatives
+## 7. Short-Form Derivatives
 
 Short-form videos are extracted or adapted from approved long-form material.
 
@@ -86,7 +111,7 @@ Their production may involve:
 
 These operations must preserve the meaning and relevant context of the source.
 
-## 6. Live Production
+## 8. Live Production
 
 Live production owns real-time video activities.
 
@@ -96,39 +121,58 @@ A recorded live session may later become source material for a long-form publica
 
 Any short-form derivatives must then originate from that approved long-form publication.
 
-## 7. Shared Video Disciplines
+## 9. Video Sound and Audiovisual Integration
 
-The following disciplines support both long-form and live production where applicable:
+Video may include dialogue, narration, music, sound effects, ambience, synchronized recordings and other audio elements.
 
-- Visual language.
-- Camera and recording principles.
-- Editing and post-production.
-- Audio integration.
-- Graphics and motion.
-- Review and delivery.
+Video owns their integration into the moving-image production, including synchronization, timing, audiovisual continuity and final assembly.
 
-Their implementation may differ according to the production format.
+Audio retains its independent production system and specialized sound-production knowledge.
 
-## 8. Relationship with Stories
+Video integration does not make the audio system dependent on video, nor does it require audio to be produced as a separate publication.
 
-Stories owns narrative concepts, structures and storytelling decisions.
+The detailed video-specific requirements belong in `video-sound-and-audio-integration.md`.
 
-Video owns their execution through moving images and associated sound.
+## 10. Relationship with Other Media
 
-Not every video must be a story. Explanations, demonstrations, commentary and live sessions may use non-narrative structures.
+### Text
 
-## 9. Relationship with Shared Production Standards
+Text may independently examine the same subject or provide scripts, narration, captions, subtitles and supporting written material.
 
-Video production uses the shared production standards for:
+Video does not require an existing text publication.
 
-- Workflow.
-- Brand consistency.
-- Asset management.
-- Template management.
-- Technical specifications.
-- Quality control.
-- Delivery and preservation.
+### Audio
 
-## 10. Core Principle
+Audio may independently examine the same subject or provide recordings and sound elements for video.
 
-**Create original video publications through the appropriate production category. Derive short-form outputs only from approved long-form sources. Preserve the relationship between every source and its outputs.**
+Video owns the integration of sound into the audiovisual work.
+
+### Static Visuals
+
+Static Visuals owns independent still-image compositions. Video owns their use and animation within a moving-image production where applicable.
+
+### Stories
+
+Stories owns narrative concepts and structures. Video owns their execution through moving images and associated sound.
+
+Not every video must be a story.
+
+### Presentations and Documents
+
+A video may accompany or be incorporated into a presentation or document. Each category retains its own production responsibilities.
+
+## 11. Hybrid Productions
+
+A video production may combine moving images, text, graphics, diagrams, animation, recorded sound, music and other elements.
+
+Each component should serve the communication objective.
+
+The presence of another medium does not transfer ownership of the video production or eliminate the specialized responsibilities of that medium.
+
+## 12. Shared Production Standards
+
+Video production uses shared standards for workflow, brand consistency, assets, templates, technical specifications, quality control, delivery and preservation.
+
+## 13. Core Principle
+
+**Develop and produce video independently. Use moving images and sound to communicate the subject. Connect with other media when useful, without creating mandatory dependencies. Preserve the source relationship of all short-form derivatives.**

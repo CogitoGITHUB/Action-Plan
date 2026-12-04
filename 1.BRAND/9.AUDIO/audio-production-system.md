@@ -4,7 +4,9 @@
 
 This document defines the architecture and responsibilities of audio production under SUBNET.
 
-It establishes how audio-first content and standalone audio productions are developed, recorded, edited, designed, reviewed and delivered.
+Audio is an independent medium. It can communicate, explain, examine, document, teach or creatively express a subject through sound.
+
+It may stand alone or participate in a production combining multiple media.
 
 ## 2. Scope
 
@@ -28,9 +30,41 @@ Possible production forms include:
 
 The system must accommodate both simple recordings and complex productions.
 
-## 3. Production Architecture
+## 3. Independence
 
-Audio production consists of six connected areas:
+Audio production must be capable of operating as a complete production system.
+
+It owns its own:
+
+- Concept development.
+- Research and planning.
+- Content development.
+- Script development where appropriate.
+- Recording preparation.
+- Recording and source capture.
+- Editing and post-production.
+- Sound design and composition.
+- Mixing and mastering.
+- Review and approval.
+- Delivery and preservation.
+
+Audio production must not require an existing written publication or video to begin, be completed or be published.
+
+## 4. Subject and Expression
+
+The subject is the information, idea, event, question, skill or phenomenon being examined.
+
+Audio is one way of expressing that subject.
+
+The same subject may independently produce a written publication, an audio publication and a video publication.
+
+These outputs may share research, facts, references or source material when appropriate. They do not have to share scripts, structures, wording or production sequences.
+
+Audio should use the capabilities of sound, speech, music, silence, rhythm and spatial presentation where appropriate.
+
+## 5. Production Architecture
+
+Audio production consists of connected areas:
 
 1. Content development and planning.
 2. Recording and production.
@@ -41,12 +75,12 @@ Audio production consists of six connected areas:
 
 These areas form one production system while retaining distinct responsibilities.
 
-## 4. Core Responsibilities
+## 6. Core Responsibilities
 
 Audio production owns:
 
 - Audio format selection.
-- Audio content development.
+- Audio concept and content development.
 - Recording preparation.
 - Recording environment preparation.
 - Equipment and signal configuration.
@@ -59,7 +93,7 @@ Audio production owns:
 - Final audio preparation.
 - Delivery and preservation.
 
-## 5. Production Principles
+## 7. Production Principles
 
 ### Purpose-Driven Sound
 
@@ -93,58 +127,70 @@ Music, recordings, sound libraries and other external material must be handled a
 
 Important source material, project files, versions and final outputs should remain identifiable.
 
-## 6. Audio-First and Integrated Audio
+## 8. Audio Content and Scripts
 
-Audio production must distinguish between two uses of sound.
+Audio may be developed from a script, outline, research notes, questions, interviews, discussion, performance, observation or an original concept.
 
-### Audio-First Production
+A written script may be maintained as a text asset. Its recording, performance, sound production and final audio realization belong to audio production.
 
-The audio itself is the primary publication or creative output.
+A script is a possible production aid, not a prerequisite for every audio format.
 
-Examples include podcasts, spoken-word publications, audio documentaries, music and standalone sound compositions.
+Audio may also be developed independently from the same subject as a text or video publication.
 
-These productions belong to this category.
+## 9. Audio Used in Other Media
 
-### Integrated Video Audio
+Audio can exist as a standalone publication or as a component of a combined production.
 
-Sound recorded or designed to support a video production belongs to the video production workflow.
+When used in video:
 
-Its shared requirements are defined in:
+- Audio production retains its specialized sound-production knowledge and processes.
+- Video production owns audiovisual synchronization, timing, continuity and final integration.
+- The combined production may use recordings created specifically for it or material from an existing audio source.
+
+The detailed video-specific integration requirements are defined in:
 
 `../8.VIDEO/video-sound-and-audio-integration.md`
 
-A recording may be reused across production categories when appropriate, but its source, ownership, editing history and intended use should remain identifiable.
+This relationship does not make audio production dependent on video.
 
-## 7. Relationship with Other Production Categories
+## 10. Relationship with Other Production Categories
 
 ### Text Content
 
-Text Content owns written source material. Audio owns its recording, spoken adaptation and audio production.
+Text may provide scripts, narration or supporting written material. Audio owns its audible realization.
 
-### Stories
-
-Stories owns narrative development. Audio owns the realization of narrative material through sound.
+Audio may also be developed without a written source.
 
 ### Video
 
-Video owns moving-image production and its associated audio integration.
+Video owns moving-image production and audiovisual assembly. Audio owns independent audio production and specialized sound processes.
 
-Audio-first productions remain independent of video unless intentionally adapted.
+### Stories
+
+Stories owns narrative development and structure. Audio owns the realization of narrative material through sound.
+
+Not every audio production must use a narrative structure.
 
 ### Static Visuals
 
 Static Visuals owns independent artwork and graphic compositions associated with audio publications.
 
-### Shared Production Standards
+### Presentations and Documents
 
-Audio production uses shared standards for workflow, brand consistency, assets, templates, technical specifications, quality control, delivery and preservation.
+Audio may accompany a presentation or document, but those categories retain their own production responsibilities.
 
-## 8. Production Lifecycle
+## 11. Hybrid Productions
+
+An audio production may combine spoken material, music, sound effects, ambience, written elements, images, video or interactive components.
+
+The combined work should identify the responsibilities of its components without requiring one medium to become the universal source for all others.
+
+## 12. Production Lifecycle
 
 Audio production follows an appropriate lifecycle:
 
 1. Define the production objective.
-2. Develop the content and format.
+2. Develop the concept, content and format.
 3. Prepare the recording or creation environment.
 4. Record or create the source material.
 5. Organize and verify source files.
@@ -157,7 +203,7 @@ Audio production follows an appropriate lifecycle:
 
 Stages may be combined or repeated according to the production's complexity.
 
-## 9. Source and Output Distinction
+## 13. Source and Output Distinction
 
 Maintain clear distinctions between:
 
@@ -174,7 +220,7 @@ Maintain clear distinctions between:
 
 A final export should not silently replace the original recording or editable production session.
 
-## 10. Technical Independence
+## 14. Technical Independence
 
 Audio production should not depend permanently on a particular application, hardware device, plugin or file format.
 
@@ -186,7 +232,7 @@ Where practical:
 - Distinguish creative decisions from tool-specific implementation.
 - Maintain transferable outputs where possible.
 
-## 11. Status of Decisions
+## 15. Status of Decisions
 
 Distinguish between:
 
@@ -198,16 +244,6 @@ Distinguish between:
 
 Do not present a proposed sound identity, processing chain, loudness target or technical value as an established SUBNET standard without approval.
 
-## 12. Evolution
+## 16. Core Principle
 
-The audio production system must remain open to new formats, recording methods, technologies and creative approaches.
-
-New requirements should be placed in the document responsible for them.
-
-Shared requirements should remain in shared production standards.
-
-The system should grow according to actual production needs rather than accumulating unnecessary procedures.
-
-## 13. Core Principle
-
-**Capture sound deliberately. Develop it with purpose. Preserve its sources. Deliver an intentional and technically reliable result.**
+**Develop the subject. Express it through sound with independence, intention and technical reliability. Connect it with other media when useful, never because it is required.**

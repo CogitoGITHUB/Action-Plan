@@ -2,11 +2,11 @@
 
 ## Purpose
 
-This directory contains the documentation defining the SUBNET brand and the categories through which its identity is developed, maintained and expressed.
+This directory contains the documentation defining the SUBNET brand and the systems through which its identity is developed, maintained and expressed.
 
 Each document and category has a specific responsibility. Together, they provide the foundation for understanding, developing and consistently applying the brand.
 
-This README serves as the navigation and reference index for the directory. It explains the purpose of each section without duplicating its contents.
+This README serves as the navigation and reference index for the directory.
 
 ## Documentation Index
 
@@ -50,43 +50,37 @@ Documents the rules, applications and historical development of the brand.
 
 ### 5. Text Content
 
-Written content produced under the SUBNET identity, including text posts and other written formats.
+Independent production of written content, including text-first explanations, articles, guides, scripts and other written forms.
 
 ### 6. Static Visuals
 
-Non-animated visual content, including image posts, graphics, carousels, infographics and thumbnails.
+Independent production of non-animated visual content, including graphics, image compositions, carousels, infographics and thumbnails.
 
 ### 7. Stories
 
-Story-based content and platform-specific story formats.
+Production of sequential and story-based content across applicable media.
 
 ### 8. Video
 
-Video production organized by format.
-
-- `8.VIDEO/1.SHORT-FORM/` — Short-form video.
-- `8.VIDEO/2.LONG-FORM/` — Long-form video.
-- `8.VIDEO/3.LIVE/` — Live video and broadcasts.
+Independent production of moving-image content, including long-form and live video. Short-form videos are managed as derivatives of approved long-form productions.
 
 ### 9. Audio
 
-Audio content and the audible elements of the SUBNET brand.
+Independent production of audio content, including spoken-word, podcasts, music, sound design and other audio forms.
 
 ### 10. Presentations and Documents
 
-Formal presentations, informational documents and other document-based brand materials.
+Production of structured presentations, reports, PDFs and other assembled document-based materials.
 
 ### 11. Production Standards
 
-Shared resources and specifications supporting all brand production categories.
+Shared resources and specifications supporting all production categories.
 
 - `11.PRODUCTION-STANDARDS/templates/` — Reusable production templates.
 - `11.PRODUCTION-STANDARDS/assets/` — Shared brand assets and production resources.
 - `11.PRODUCTION-STANDARDS/technical-specifications/` — Technical requirements, dimensions, formats and export specifications.
 
 ## Instructions for AI Assistants
-
-When working with this directory:
 
 1. Read this README before working on brand-related tasks.
 2. Identify the category and document responsible for the subject.
@@ -103,5 +97,6 @@ When working with this directory:
 - Keep information in its appropriate location.
 - Separate established decisions from proposals.
 - Preserve consistency without unnecessary duplication.
-- Keep production formats distinct while sharing common production standards.
+- Treat production media as independent systems.
+- Connect productions through shared subjects and intentional relationships.
 - Use this README as the directory's navigation index.

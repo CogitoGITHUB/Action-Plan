@@ -2,14 +2,11 @@
 
 ## Purpose
 
-This directory defines SUBNET's video production system.
+This directory defines SUBNET's independent video production system.
 
-Video production is organized around two primary production formats:
+Video is a complete medium capable of independently developing and communicating a subject through moving images, sound, speech, graphics, motion and other audiovisual elements.
 
-1. Long-form video.
-2. Live video.
-
-Short-form videos are not an independent production category. They are derived exclusively from existing long-form videos and are managed inside the long-form production system.
+Video production does not depend on an existing text or audio publication.
 
 ## Production Architecture
 
@@ -17,9 +14,9 @@ Short-form videos are not an independent production category. They are derived e
 
 `1.LONG-FORM/`
 
-Owns original recorded and produced video publications, including their concepts, research, scripts, recording, editing, post-production and approved masters.
+Owns original long-form video publications, including their concepts, research, planning, recording, editing, post-production and approved masters.
 
-It also owns the production and management of short-form derivatives extracted from its approved long-form videos.
+It also owns short-form derivatives extracted from approved long-form videos.
 
 ### 2. Live
 
@@ -29,11 +26,11 @@ Owns real-time video production, including streaming, broadcasts, live discussio
 
 ## Shared Video Documentation
 
-- `video-production-system.md` — Defines the shared architecture and responsibilities of video production.
+- `video-production-system.md` — Defines the architecture, scope and responsibilities of video production.
 - `video-production-workflow.md` — Defines the common video production lifecycle.
 - `video-visual-language.md` — Defines shared visual principles for framing, composition, camera movement and continuity.
 - `video-editing-and-post-production.md` — Defines the shared editing and post-production discipline.
-- `video-sound-and-audio-integration.md` — Defines how sound is recorded, edited and integrated into video.
+- `video-sound-and-audio-integration.md` — Defines sound recording, editing, synchronization and integration within video.
 - `video-graphics-and-motion.md` — Defines titles, overlays, motion graphics and other graphic elements.
 - `video-review-and-delivery.md` — Defines video-specific review and preparation before delivery or publication.
 
@@ -51,30 +48,31 @@ A short-form output must:
 - Be adapted for its intended destination.
 - Remain traceable to its source publication.
 
-Short-form production is therefore a derivative workflow inside `1.LONG-FORM/`, not a parallel production category.
+Short-form production is a derivative workflow inside `1.LONG-FORM/`, not a parallel production category.
 
-## Relationship with Other Production Categories
+## Relationship with Other Media
 
-- Stories owns narrative development and structure.
-- Text content owns standalone written publications.
-- Static visuals owns independent still-image compositions.
-- Audio owns audio-first production.
-- Presentations and documents owns structured presentations and formal documents.
+- Text can independently describe the same subject or provide written material for a video.
+- Audio can independently describe the same subject or provide sound components for a video.
+- Static Visuals owns independent still-image compositions.
+- Stories owns narrative concepts and structures where applicable.
+- Presentations and Documents owns structured presentations and formal documents.
 
-Video owns moving-image production and its associated workflows.
+Video owns moving-image production and its specialized workflows.
+
+No existing text or audio publication is required before video production can begin.
 
 ## Shared Production Standards
 
-Video production uses the shared infrastructure in `../11.PRODUCTION-STANDARDS/`, including workflow, brand consistency, asset management, templates, technical specifications, quality control, delivery and preservation.
+Video production uses the shared infrastructure in `../11.PRODUCTION-STANDARDS/`.
 
 ## Instructions for AI Assistants
 
 1. Read this README before working on video production.
 2. Read `video-production-system.md` before proposing structural changes.
-3. Read the relevant production-category README before working on long-form or live video.
+3. Read the relevant long-form or live documentation before modifying those workflows.
 4. Never create an independent short-form production category.
-5. Never propose standalone short-form concepts or recording workflows.
-6. Require an identifiable long-form source for every short-form derivative.
-7. Preserve the relationship between source videos and their derivatives.
-8. Keep shared requirements in the shared video documentation or production standards.
-9. Update this index when the architecture or documentation changes.
+5. Require an identifiable long-form source for every short-form derivative.
+6. Do not require an existing text or audio publication as the source of a video.
+7. Keep video-specific sound integration within the video system while respecting the independent audio system.
+8. Update this index when the architecture or documentation changes.

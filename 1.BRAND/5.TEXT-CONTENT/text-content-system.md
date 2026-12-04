@@ -2,42 +2,74 @@
 
 ## 1. Purpose
 
-The SUBNET Text Content System defines how written content is organized and developed as an independent production category.
+This document defines the architecture and responsibilities of text production under SUBNET.
 
-It supports the creation of written material across different subjects, disciplines, audiences, purposes and publication environments.
+Text is an independent communication medium. It can describe, examine, explain, document, teach, question or explore a subject without requiring another medium to complete its purpose.
 
-Its purpose is not to establish one universal writing style.
-
-It provides a flexible system in which different forms of written communication can be developed according to their intended function.
+It may also participate in productions that combine text with audio, video, visuals or other forms of presentation.
 
 ## 2. Scope
 
-Text content includes written material whose primary purpose is to communicate through text.
+Text production covers written material whose primary communication or informational form is text.
 
-This category may produce:
+Possible forms include:
 
-- Articles.
-- Editorial publications.
+- Articles and editorial publications.
 - News and updates.
-- Essays.
-- Explanations.
-- Written analyses.
-- Educational content.
-- Guides and instructions.
-- Written posts.
-- Captions.
-- Descriptions.
-- Announcements.
+- Essays and written analyses.
+- Explanations and educational content.
+- Guides, instructions and reference material.
+- Written posts and announcements.
+- Captions and descriptions.
 - Newsletters.
-- Frequently asked questions.
-- Written commentary.
-- Other text-first publications.
+- Research documents.
+- Scripts and narration.
+- Written dialogue and transcripts.
+- Text-based presentations and documentation.
+- Other written forms.
 
-These forms may be published independently or used as source material for other production categories.
+These are possible forms, not mandatory SUBNET formats.
 
-## 3. Foundational Principles
+## 3. Independence
 
-### 3.1 Purpose Determines Structure
+Text production must be capable of operating as a complete production system.
+
+It owns its own:
+
+- Concept development.
+- Research and sourcing.
+- Content planning.
+- Writing and structuring.
+- Editing and revision.
+- Editorial review.
+- Formatting and preparation.
+- Publication and delivery.
+- Preservation of source material.
+
+Text production must not require audio or video to exist before it can begin, be completed or be published.
+
+## 4. Subject and Expression
+
+The subject is the information, idea, event, question, skill or phenomenon being examined.
+
+Text is one way of expressing that subject.
+
+The same subject may be independently developed as:
+
+- A written article.
+- An audio explanation.
+- A video demonstration.
+- A visual information composition.
+- A presentation.
+- A combination of these forms.
+
+The shared subject does not require identical structure or wording.
+
+Each production should use the capabilities of its own medium.
+
+## 5. Foundational Principles
+
+### 5.1 Purpose Determines Structure
 
 A text should be structured according to what it needs to accomplish.
 
@@ -45,31 +77,29 @@ An announcement, investigation, tutorial, essay and short social post have diffe
 
 No single structure should be imposed on every type of writing.
 
-### 3.2 Content and Presentation Are Distinct
+### 5.2 Content and Presentation Are Distinct
 
 The underlying information should remain conceptually distinguishable from its presentation.
 
 A written subject may be presented as an article, a list, a guide, a sequence of questions and answers or another suitable structure.
 
-Where practical, the underlying material should remain reusable without requiring the original presentation.
+Where practical, underlying material should remain reusable without requiring the original presentation.
 
-### 3.3 Adaptability
+### 5.3 Adaptability
 
-Written content should be adaptable to different contexts when its meaning and purpose allow it.
+Written content may be adapted into other media when appropriate.
 
-An article may provide source material for a shorter publication, a visual explanation or a video.
+Adaptation is optional. It is not a required stage of text production.
 
-Adaptation must preserve essential meaning and must not introduce unsupported claims.
+An audio or video production may instead be developed independently from the same subject.
 
-### 3.4 Accuracy and Traceability
+### 5.4 Accuracy and Traceability
 
 Factual statements, quotations, data and attributed material must be handled responsibly.
 
 When research or external sources are involved, their origins should remain identifiable.
 
-The level of source documentation should reflect the nature and importance of the content.
-
-### 3.5 Readability
+### 5.5 Readability
 
 Written material must remain understandable in its intended reading environment.
 
@@ -77,7 +107,7 @@ Structure, typography, spacing, language complexity and reading presentation sho
 
 SUBNET's established typographic identity and reading configurations must remain available. Alternative presentation methods may complement them but must not silently replace them.
 
-### 3.6 Creative Freedom
+### 5.6 Creative Freedom
 
 Different subjects may require different writing approaches.
 
@@ -85,182 +115,55 @@ Text content may be analytical, explanatory, conversational, technical, narrativ
 
 The selected approach should serve the subject, purpose and intended audience.
 
-The established SUBNET communication principles remain authoritative.
-
-## 4. Content Types
+## 6. Content Types
 
 Text content should be classified according to its primary purpose rather than only its length or publication platform.
 
-### 4.1 Informational Content
+### Informational Content
 
 Communicates information, developments or relevant facts.
 
-Examples:
-
-- News updates.
-- Announcements.
-- Briefings.
-- Explanatory posts.
-- Descriptions.
-
-### 4.2 Analytical Content
+### Analytical Content
 
 Examines subjects, relationships, evidence, arguments or implications.
 
-Examples:
-
-- Analyses.
-- Critical examinations.
-- Comparative discussions.
-- Interpretations.
-- Research-based commentary.
-
-### 4.3 Educational Content
+### Educational Content
 
 Develops understanding or communicates knowledge.
 
-Examples:
-
-- Tutorials.
-- Guides.
-- Lessons.
-- Definitions.
-- Step-by-step explanations.
-- Reference material.
-
-### 4.4 Editorial Content
+### Editorial Content
 
 Communicates a particular perspective or interpretation.
 
-Examples:
-
-- Opinions.
-- Essays.
-- Commentary.
-- Editorial articles.
-- Arguments and critiques.
-
-### 4.5 Narrative Content
+### Narrative Content
 
 Uses written storytelling as its primary form.
 
-Examples:
-
-- Written stories.
-- Narrative essays.
-- Personal accounts.
-- Documented experiences.
-- Creative writing.
-
-### 4.6 Promotional and Descriptive Content
+### Promotional and Descriptive Content
 
 Presents or explains a project, product, service, event or initiative.
 
-Examples:
-
-- Project descriptions.
-- Introductions.
-- Campaign copy.
-- Product descriptions.
-- Calls to action.
-
-### 4.7 Short-Form Written Content
+### Short-Form Written Content
 
 Communicates a focused message within a limited amount of text.
 
-Examples:
+These classifications may overlap. They clarify intended function rather than impose rigid boundaries.
 
-- Short posts.
-- Captions.
-- Headlines.
-- Short announcements.
-- Brief observations.
-- Concise explanations.
+## 7. Content Structure and Depth
 
-These classifications may overlap. A single production may combine informational, analytical and editorial purposes.
-
-The classification exists to clarify the intended function, not to impose rigid boundaries.
-
-## 5. Production Responsibilities
-
-This category owns the written content itself and its text-specific development.
-
-Its responsibilities include:
-
-- Selecting an appropriate written form.
-- Structuring written material.
-- Developing and refining the text.
-- Maintaining clarity and coherence.
-- Handling written references and attribution.
-- Preparing text for its intended reading environment.
-- Maintaining relationships between source material and adapted versions.
-- Preparing written outputs for delivery.
-
-Shared production requirements remain defined by `11.PRODUCTION-STANDARDS/`.
-
-## 6. Content Structure
-
-Written content may use different structures according to its purpose.
-
-Possible structural elements include:
-
-- Titles.
-- Headings.
-- Introductions.
-- Sections.
-- Paragraphs.
-- Lists.
-- Tables.
-- Quotations.
-- References.
-- Captions.
-- Footnotes.
-- Summaries.
-- Conclusions.
-- Calls to action.
-- Supporting notes.
+Written content may use titles, headings, introductions, sections, paragraphs, lists, tables, quotations, references, captions, footnotes, summaries and conclusions.
 
 Not every production requires every element.
 
-Structure should make the content easier to understand, navigate and use.
-
-Avoid adding sections merely to make a text appear more formal or comprehensive.
-
-## 7. Content Depth and Length
-
-Length should follow the requirements of the subject and intended purpose.
-
-A subject may require:
-
-- A brief statement.
-- A concise explanation.
-- A short article.
-- An extended article.
-- A detailed examination.
-- A comprehensive reference.
-
-Length alone does not determine quality.
-
-A short text should not omit essential information merely to meet an arbitrary limit. An extended text should not contain unnecessary material merely to appear comprehensive.
+Length should follow the requirements of the subject and intended purpose. A short text should not omit essential information merely to meet an arbitrary limit. An extended text should not contain unnecessary material merely to appear comprehensive.
 
 ## 8. Audience and Reading Context
 
 Every written production should consider its intended reading context.
 
-Relevant factors may include:
+Relevant factors may include existing knowledge, terminology, reading environment, available attention, intended level of detail, accessibility, language and whether the text is intended for quick reference or sustained reading.
 
-- Existing knowledge of the subject.
-- Expected familiarity with terminology.
-- Reading environment.
-- Available attention.
-- Intended level of detail.
-- Accessibility requirements.
-- Language and cultural context.
-- Whether the text is intended for quick reference or sustained reading.
-
-The same subject may require different explanations for different audiences.
-
-Accessibility should not be confused with oversimplification. Technical depth and clear communication can coexist.
+The same subject may require different written explanations for different audiences.
 
 ## 9. Language and Terminology
 
@@ -268,155 +171,69 @@ Text production follows the established SUBNET language principles.
 
 Different languages, technical vocabularies and terminology systems may be used according to the subject and intended audience.
 
-Technical terms should be used accurately.
-
-New terminology may be introduced when it provides a meaningful distinction or improves communication.
-
-Unnecessary jargon should be avoided.
-
-Where terminology has multiple interpretations, its intended meaning should be made clear.
+Technical terms should be used accurately. New terminology may be introduced when it provides a meaningful distinction or improves communication.
 
 The authoritative language and terminology principles remain in:
 
-- `2.COMMUNICATION/brand-language.md`
-- `2.COMMUNICATION/brand-voice.md`
-
-This document does not redefine them.
+- `../2.COMMUNICATION/brand-language.md`
+- `../2.COMMUNICATION/brand-voice.md`
 
 ## 10. Research and Source Relationships
 
-Written content may be developed from:
-
-- Original research.
-- Primary sources.
-- Secondary sources.
-- Interviews.
-- Direct observations.
-- Supplied material.
-- Existing SUBNET publications.
-- Other relevant information sources.
+Written content may be developed from original research, primary sources, secondary sources, interviews, direct observations, supplied material and other relevant information sources.
 
 Research-based writing should preserve the relationship between claims and their supporting material.
 
-Quotations, paraphrases, statistics and externally sourced information must be handled responsibly.
-
-Detailed research, sourcing, verification and attribution procedures should be defined in a dedicated text-content document.
+Detailed research, sourcing, verification and attribution procedures are defined in `research-and-sourcing.md`.
 
 ## 11. Editing and Revision
 
-Written content may undergo different forms of revision.
+Written content may undergo structural revision, clarity improvements, language corrections, factual corrections, terminology adjustments, expansion, condensation and adaptation.
 
-Examples include:
+Revisions should preserve intended meaning unless a substantive change is deliberate.
 
-- Structural revision.
-- Clarity improvements.
-- Language and grammar corrections.
-- Factual corrections.
-- Terminology adjustments.
-- Removal of unnecessary material.
-- Expansion of incomplete explanations.
-- Adaptation for a different audience or destination.
-
-Revisions should preserve the intended meaning unless a substantive change is deliberate.
-
-When a revision changes the argument, factual claims or central meaning, it should be treated as a substantive content change rather than a purely editorial correction.
-
-The shared production workflow defines the general review and revision process.
-
-## 12. Adaptation Across Media
-
-Written content may become the foundation for other forms of production.
-
-For example, one subject may produce:
-
-- An article.
-- A short written post.
-- An infographic.
-- A visual sequence.
-- A short-form video.
-- A long-form video.
-- An audio publication.
-- A presentation.
-
-Adaptation is not necessarily direct copying.
-
-Different media have different communication capabilities and constraints.
-
-The adapted production should preserve the relevant information and intended meaning while using the methods appropriate to its destination.
-
-The original written material should remain identifiable when it serves as an important source.
-
-## 13. Relationship with Other Production Categories
-
-Text content is part of a larger interconnected production system.
-
-### Static Visuals
-
-Text may provide information, captions, labels or supporting explanations within visual compositions.
-
-Static visuals own the visual execution.
-
-### Stories
-
-Text may contribute narration, dialogue, captions or other written elements within a sequence.
-
-Stories own the sequential narrative production.
-
-### Video
-
-Text may serve as scripts, narration, subtitles, descriptions or supporting publication material.
-
-Video owns its specialized scripts and production documents when they exist primarily to support video production.
+## 12. Relationship with Other Media
 
 ### Audio
 
-Text may serve as narration, scripts, episode descriptions or supporting written material.
+A written work may be recorded, narrated or adapted for audio. Audio owns the recording, sound production, editing and final audio output.
 
-Audio owns its specialized recording and production documents.
+An audio production may also be developed independently from the same subject without requiring an existing written publication.
+
+### Video
+
+A written work may support video through scripts, narration, captions, subtitles or supporting material. Video owns moving-image production and its specialized execution.
+
+A video production may also be developed independently from the same subject.
+
+### Static Visuals
+
+Text may appear within visual compositions. Static Visuals owns the visual execution.
+
+### Stories
+
+Written material may contribute to a story. Stories owns the applicable narrative structure and sequencing.
 
 ### Presentations and Documents
 
-Text may provide the informational content of a report, presentation or structured document.
+Text may supply information for a presentation or document. Presentations and Documents owns the assembly and specialized production of those outputs.
 
-Presentations and documents own the specialized layout and production of those outputs.
+These relationships do not create a mandatory hierarchy between media.
 
-The distinction is based on the primary purpose and final form of the production, not simply on whether it contains written words.
+## 13. Hybrid Productions
 
-## 14. Relationship with Shared Production Standards
+A production may combine written content with audio, video, images, animation or interactive elements.
 
-The Text Content System relies on the shared standards for common production requirements.
+The combined work should identify the responsibilities of its components without requiring one medium to become the universal source for all others.
 
-- `production-system-architecture.md` defines the overall production architecture.
-- `production-workflow.md` defines the shared production lifecycle.
-- `brand-consistency.md` defines the relationship with the established SUBNET identity.
-- `asset-management.md` defines shared asset organization.
-- `template-management.md` defines reusable template management.
-- `technical-specifications.md` defines applicable technical requirements.
-- `quality-control.md` defines review and validation.
-- `delivery-and-preservation.md` defines delivery and preservation.
+Each medium retains its specialized production requirements.
 
-This document owns the scope and organizational principles of text content.
+## 14. Shared Production Standards
 
-It does not duplicate the shared procedures.
+Text production uses shared requirements defined in `../11.PRODUCTION-STANDARDS/`.
 
-## 15. Future Development
+This document owns the scope and organizational principles of text production. It does not duplicate common production procedures.
 
-The Text Content System may be expanded with specialized documentation when actual requirements justify it.
+## 15. Core Principle
 
-Potential areas include:
-
-- Writing and editorial standards.
-- Research and source management.
-- Text structure and formatting.
-- Content-specific templates.
-- Publication preparation.
-- Text adaptation across formats.
-- Specialized writing methods.
-
-New documents should be introduced only when they establish a distinct responsibility.
-
-Each document should have one primary purpose and should reference shared decisions rather than reproduce them.
-
-## 16. Core Principle
-
-**Write according to purpose. Structure according to meaning. Communicate with clarity. Preserve accuracy. Adapt without losing substance.**
+**Develop the subject. Express it through text with independence, accuracy and purpose. Connect it with other media when that adds value, never because it is required.**
