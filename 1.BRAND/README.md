@@ -2,107 +2,99 @@
 
 ## Purpose
 
-This directory contains the documentation defining the SUBNET brand.
+This directory contains the documentation defining the SUBNET brand and the categories through which its identity is developed, maintained and expressed.
 
-Each file has a specific responsibility. Together, they provide the information necessary to understand, develop, maintain and consistently apply the brand identity.
+Each document and category has a specific responsibility. Together, they provide the foundation for understanding, developing and consistently applying the brand.
 
-This README serves as the navigation and reference index for the directory. It explains the purpose of each document without duplicating its contents.
+This README serves as the navigation and reference index for the directory. It explains the purpose of each section without duplicating its contents.
 
 ## Documentation Index
 
-### 1. Brand Foundation
+### 1. Foundation
 
-**`brand-name.md`**
-- Purpose: Explains the SUBNET name and its meaning.
-- Why: Establishes the meaning and origin of the brand name.
+Defines the fundamental identity, direction and principles of SUBNET.
 
-**`brand-intro.md`**
-- Purpose: Introduces the SUBNET brand.
-- Why: Provides a dedicated introduction to the brand.
+- `1.FOUNDATION/brand-name.md` — Meaning and origin of the brand name.
+- `1.FOUNDATION/brand-intro.md` — Official brand introduction.
+- `1.FOUNDATION/brand-identity.md` — What SUBNET is.
+- `1.FOUNDATION/brand-positioning.md` — Brand position and distinction.
+- `1.FOUNDATION/brand-mission.md` — Purpose and objectives.
+- `1.FOUNDATION/brand-vision.md` — Long-term direction.
+- `1.FOUNDATION/brand-values.md` — Principles behind the brand.
+- `1.FOUNDATION/official-motto.md` — Official brand motto.
 
-**`official-motto.md`**
-- Purpose: Documents the official brand motto.
-- Why: Establishes the motto as a separate reference.
+### 2. Communication
 
-**`brand-identity.md`**
-- Purpose: Defines what SUBNET is.
-- Why: Establishes a clear and consistent brand identity.
+Defines how SUBNET communicates and expresses itself through language.
 
-**`brand-positioning.md`**
-- Purpose: Defines SUBNET's position and distinction.
-- Why: Clarifies how the brand should be perceived.
+- `2.COMMUNICATION/brand-voice.md` — Communication style and voice.
+- `2.COMMUNICATION/brand-language.md` — Terminology, vocabulary and naming conventions.
 
-### 2. Brand Direction
+### 3. Visual Identity
 
-**`brand-values.md`**
-- Purpose: Documents the principles behind SUBNET.
-- Why: Provides criteria for evaluating decisions.
+Defines the visual elements and principles that make SUBNET recognizable.
 
-**`brand-vision.md`**
-- Purpose: Describes what SUBNET aims to become.
-- Why: Establishes long-term direction.
+- `3.VISUAL-IDENTITY/brand-visual-identity.md` — Overall visual direction.
+- `3.VISUAL-IDENTITY/brand-logo.md` — Logo and its usage.
+- `3.VISUAL-IDENTITY/brand-color-palette.md` — Official brand colors.
+- `3.VISUAL-IDENTITY/brand-typography.md` — Typography and typographic hierarchy.
+- `3.VISUAL-IDENTITY/brand-symbolism.md` — Meaning of visual symbols and motifs.
 
-**`brand-mission.md`**
-- Purpose: Explains what SUBNET exists to accomplish.
-- Why: Defines its fundamental purpose and objectives.
+### 4. Brand Management
 
-### 3. Brand Communication
+Documents the rules, applications and historical development of the brand.
 
-**`brand-voice.md`**
-- Purpose: Defines how SUBNET communicates.
-- Why: Maintains a recognizable communication style.
+- `4.BRAND-MANAGEMENT/brand-guidelines.md` — Rules for applying the brand identity.
+- `4.BRAND-MANAGEMENT/brand-applications.md` — Applications across media, products and environments.
+- `4.BRAND-MANAGEMENT/brand-history.md` — Important developments and changes in the brand.
 
-**`brand-language.md`**
-- Purpose: Defines terminology, vocabulary and naming conventions.
-- Why: Keeps language consistent across the brand.
+### 5. Text Content
 
-### 4. Visual Identity
+Written content produced under the SUBNET identity, including text posts and other written formats.
 
-**`brand-visual-identity.md`**
-- Purpose: Defines the overall visual direction.
-- Why: Establishes a recognizable visual identity.
+### 6. Static Visuals
 
-**`brand-logo.md`**
-- Purpose: Documents the logo and its usage.
-- Why: Establishes consistent logo representation.
+Non-animated visual content, including image posts, graphics, carousels, infographics and thumbnails.
 
-**`brand-color-palette.md`**
-- Purpose: Defines official brand colors.
-- Why: Maintains consistent color usage.
+### 7. Stories
 
-**`brand-typography.md`**
-- Purpose: Defines fonts and typographic hierarchy.
-- Why: Maintains consistent typography.
+Story-based content and platform-specific story formats.
 
-**`brand-symbolism.md`**
-- Purpose: Explains the meaning of visual symbols and motifs.
-- Why: Gives recurring visual elements consistent meaning.
+### 8. Video
 
-### 5. Brand Management
+Video production organized by format.
 
-**`brand-guidelines.md`**
-- Purpose: Documents rules for applying the brand identity.
-- Why: Provides a practical reference for consistent brand use.
+- `8.VIDEO/1.SHORT-FORM/` — Short-form video.
+- `8.VIDEO/2.LONG-FORM/` — Long-form video.
+- `8.VIDEO/3.LIVE/` — Live video and broadcasts.
 
-**`brand-applications.md`**
-- Purpose: Documents how the identity is applied across media and products.
-- Why: Explains how the brand adapts to different applications.
+### 9. Audio
 
-**`brand-history.md`**
-- Purpose: Records important changes in the brand's development.
-- Why: Preserves the history and reasoning behind brand decisions.
+Audio content and the audible elements of the SUBNET brand.
+
+### 10. Presentations and Documents
+
+Formal presentations, informational documents and other document-based brand materials.
+
+### 11. Production Standards
+
+Shared resources and specifications supporting all brand production categories.
+
+- `11.PRODUCTION-STANDARDS/templates/` — Reusable production templates.
+- `11.PRODUCTION-STANDARDS/assets/` — Shared brand assets and production resources.
+- `11.PRODUCTION-STANDARDS/technical-specifications/` — Technical requirements, dimensions, formats and export specifications.
 
 ## Instructions for AI Assistants
 
 When working with this directory:
 
 1. Read this README before working on brand-related tasks.
-2. Identify the document responsible for the subject being discussed.
-3. Read that document before proposing modifications.
+2. Identify the category and document responsible for the subject.
+3. Read the relevant documents before proposing modifications.
 4. Keep each document focused on its designated responsibility.
 5. Avoid duplicating information across documents.
-6. When a decision changes, modify the document that owns that information rather than unnecessarily modifying other documents.
-7. Update this README only when the documentation structure changes.
+6. Modify the document that owns a decision when that decision changes.
+7. Update this README when the documentation structure changes.
 8. Do not invent brand decisions or treat proposals as established facts.
 
 ## Documentation Principles
@@ -111,4 +103,5 @@ When working with this directory:
 - Keep information in its appropriate location.
 - Separate established decisions from proposals.
 - Preserve consistency without unnecessary duplication.
+- Keep production formats distinct while sharing common production standards.
 - Use this README as the directory's navigation index.
