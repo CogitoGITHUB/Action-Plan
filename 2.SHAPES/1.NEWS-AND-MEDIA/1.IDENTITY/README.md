@@ -4,57 +4,50 @@
 
 This directory establishes the identity of the News & Media shape and its relationship with SUBNET.
 
-It defines how the shape is represented, how it fits within the broader brand and how its projects and publications identify themselves.
+It defines what the shape represents, what distinguishes it, how it fits within the broader brand and how its projects and publications relate to it.
 
-## 2. Relationship With SUBNET
+It does not replace the SUBNET brand documentation or define every individual publication.
 
-News & Media operates directly under the SUBNET umbrella.
+## 2. Documentation Index
 
-It is a specialized shape within the broader SUBNET ideology, not an independent organization disconnected from it.
+| File | Purpose |
+| --- | --- |
+| `news-and-media-identity.md` | Defines the shape identity, purpose, relationship with SUBNET, distinction between shape and project, identity boundaries and open decisions. |
 
-Its identity, activities and publications must remain compatible with the foundational principles of SUBNET while retaining the freedom to develop a specialized expression.
+## 3. Identity Responsibilities
 
-## 3. Shape Identity
+This directory owns:
 
-**Name:** News & Media
+- The identity and purpose of News & Media.
+- Its position within the SUBNET ecosystem.
+- Its scope and distinguishing characteristics.
+- The relationship between the shape, its projects and its publications.
+- The principles governing its identity and development.
 
-**Parent brand:** SUBNET
+The overarching SUBNET identity remains defined in `1.BRAND/`.
 
-**Purpose:** Gathering, understanding, producing and distributing information.
+Communication infrastructure belongs to `2.COMMUNICATION/`.
 
-The shape provides the organizational identity under which news-related projects, publications and activities are developed.
+Owned websites and digital infrastructure belong to `3.DIGITAL-PRESENCE/`.
 
-## 4. Public Representation
+Research, verification and information development belong to `4.WORKFLOWS/`.
 
-The shape may operate through different publications, channels and platforms.
+Individual publications may require separate identity documentation when their identities are developed.
 
-Each project may have its own public-facing name and specialized presentation while maintaining a recognizable relationship with SUBNET.
+## 4. Instructions for AI Assistants
 
-The initial publication is **SUBNET NEWS**.
+1. Read this README before working on identity-related tasks.
+2. Read `news-and-media-identity.md` before proposing identity changes.
+3. Treat `1.BRAND/` as the authoritative source for the overarching SUBNET identity.
+4. Keep shape identity separate from individual project and publication identities.
+5. Do not invent or assume approved identity decisions.
+6. Keep proposals and unresolved decisions clearly distinguished from established facts.
+7. Update this README when the directory structure changes.
 
-Its public identity should communicate its relationship with SUBNET without requiring every publication to have an identical presentation.
+## 5. Documentation Principles
 
-## 5. Identity Consistency
-
-The shape and its projects should maintain a coherent relationship with the foundational SUBNET identity.
-
-The brand documentation in `1.BRAND/` remains the reference for:
-
-- Brand principles and positioning.
-- Visual identity.
-- Logo and symbolism.
-- Color palette.
-- Typography.
-- Communication and language.
-
-Specialized expressions may adapt to their purpose without contradicting the broader brand foundation.
-
-## 6. Future Development
-
-The identity may evolve as new publications, projects, platforms and activities are introduced.
-
-Additional identity specifications should only be documented when they become necessary.
-
-## 7. Core Principle
-
-**A specialized identity under SUBNET, with its own purpose and expression, always connected to the broader brand.**
+- One document, one primary responsibility.
+- Preserve the distinction between SUBNET, its shapes and their projects.
+- Avoid duplicating the overarching brand documentation.
+- Keep the shape specialized without unnecessarily restricting its scope.
+- Record decisions in the document responsible for them.
