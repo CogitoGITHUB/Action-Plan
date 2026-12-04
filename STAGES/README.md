@@ -11,6 +11,7 @@ The stages must reflect the actual resources available rather than assume that f
 ## Stage Documentation
 
 - `stage-1-phone-based-start.md` — Begin operating SUBNET with the smartphone already available. Establish research, content development, recording and publishing workflows without waiting for additional equipment.
+- `stage-2-laptop-and-phone.md` — Expand the working environment with the selected Linux laptop while retaining the existing smartphone.
 
 ## Progression
 
