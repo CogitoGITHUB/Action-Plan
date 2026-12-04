@@ -22,6 +22,10 @@ It works alongside the shared production standards and the other specialized pro
 
 - `research-and-sourcing.md` — Defines how research is conducted, sources are evaluated, claims are verified and source material is recorded and preserved.
 
+### Publication Preparation
+
+- `publication-preparation.md` — Defines how approved written content is formatted, adapted, checked and prepared for its intended publication destination.
+
 ## Responsibilities
 
 This category owns the production of text whose primary output is written communication.
@@ -64,8 +68,9 @@ A text may be adapted into another medium without transferring ownership of the 
 2. Read `text-content-system.md` before proposing changes to this category.
 3. Read `editorial-standards.md` when working on editorial development, structure, reasoning, editing or review.
 4. Read `research-and-sourcing.md` when conducting research, evaluating sources, verifying claims or managing references.
-5. Consult the shared production standards for common production requirements.
-6. Consult the brand communication documentation for established voice and language principles.
-7. Keep specialized scripts and document production within their responsible categories.
-8. Do not invent brand rules or treat proposals as established decisions.
-9. Update this index when the directory structure or documentation changes.
+5. Read `publication-preparation.md` when preparing approved text for publication.
+6. Consult the shared production standards for common production requirements.
+7. Consult the brand communication documentation for established voice and language principles.
+8. Keep specialized scripts and document production within their responsible categories.
+9. Do not invent brand rules or treat proposals as established decisions.
+10. Update this index when the directory structure or documentation changes.
