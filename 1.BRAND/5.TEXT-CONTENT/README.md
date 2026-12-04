@@ -14,6 +14,10 @@ It works alongside the shared production standards and the other specialized pro
 
 - `text-content-system.md` — Defines the scope of text content, its production types, organizational principles, relationships with other media and the responsibilities of this category.
 
+### Editorial Standards
+
+- `editorial-standards.md` — Establishes standards for developing, structuring, reasoning, editing and reviewing written publications.
+
 ## Responsibilities
 
 This category owns the production of text whose primary output is written communication.
@@ -54,8 +58,9 @@ A text may be adapted into another medium without transferring ownership of the 
 
 1. Read this README before working with text content.
 2. Read `text-content-system.md` before proposing changes to this category.
-3. Consult the shared production standards for common production requirements.
-4. Consult the brand communication documentation for established voice and language principles.
-5. Keep specialized scripts and document production within their responsible categories.
-6. Do not invent brand rules or treat proposals as established decisions.
-7. Update this index when the directory structure or documentation changes.
+3. Read `editorial-standards.md` when working on editorial development, structure, reasoning, editing or review.
+4. Consult the shared production standards for common production requirements.
+5. Consult the brand communication documentation for established voice and language principles.
+6. Keep specialized scripts and document production within their responsible categories.
+7. Do not invent brand rules or treat proposals as established decisions.
+8. Update this index when the directory structure or documentation changes.
