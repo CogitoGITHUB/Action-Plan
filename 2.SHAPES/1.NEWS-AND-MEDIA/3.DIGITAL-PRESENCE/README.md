@@ -4,148 +4,61 @@
 
 This directory defines and organizes the owned digital presence of the News & Media shape.
 
-It covers the domains, websites, web infrastructure and online properties used to establish its presence, provide access to its publications and make its work discoverable.
+It covers domains, websites, publication properties, web infrastructure, discoverability and measurement.
 
-The objective is to build a recognizable, accessible and sustainable digital presence under SUBNET.
+The objective is to establish an accessible, recognizable and sustainable digital presence under SUBNET.
 
-## 2. Domains and Naming
+## 2. Documentation Index
 
-Establish and manage the domain names associated with News & Media and its projects.
+| File | Purpose |
+| --- | --- |
+| `digital-presence-system.md` | Defines the overall digital presence architecture and its relationship with the SUBNET ecosystem. |
+| `domain-and-dns-management.md` | Defines domain ownership, registration, DNS, naming and renewal. |
+| `website-architecture-and-management.md` | Defines website roles, structure, navigation, information architecture and maintenance. |
+| `web-infrastructure-and-deployment.md` | Defines hosting, application infrastructure, deployment, storage, backups and technical operations. |
+| `publishing-and-content-delivery.md` | Defines how published material is delivered through owned websites, archives, feeds and related web properties. |
+| `search-and-discoverability.md` | Defines indexing, search optimization, metadata and online discoverability. |
+| `digital-measurement-and-analytics.md` | Defines measurement of website usage, search performance, technical performance and improvement. |
 
-This may include:
+## 3. Responsibility Boundaries
 
-- Main shape domain.
-- Publication-specific domains.
-- Supporting domains.
-- Subdomains.
-- Domain registration and renewal.
-- DNS configuration.
-- Domain ownership and management.
+This directory owns:
 
-Domain naming should maintain a recognizable relationship with SUBNET and its publications.
+- Domains and DNS.
+- Websites and owned web properties.
+- Web hosting and infrastructure.
+- Website architecture and maintenance.
+- Owned publication archives and feeds.
+- Web publishing and content delivery.
+- Search engine presence and discoverability.
+- Website analytics and technical measurement.
 
-## 3. Websites and Owned Publication Properties
+Other responsibilities remain separate:
 
-Establish the websites and owned web properties required by the shape and its projects.
+- **SUBNET Brand:** The overarching brand identity and shared production systems belong to `1.BRAND/`.
+- **News & Media Identity:** The identity of the shape belongs to `1.IDENTITY/`.
+- **Communication:** Third-party accounts, social platforms, outreach and audience relationships belong to `2.COMMUNICATION/`.
+- **Workflows:** Research, verification and content development belong to `4.WORKFLOWS/`.
+- **Individual Publications:** Publication-specific requirements belong in their respective project documentation.
 
-These may include:
+A newsletter or RSS feed belongs here when documenting its owned web implementation. Its third-party account, distribution service or audience communication belongs to Communication.
 
-- Main News & Media website.
-- SUBNET NEWS website.
-- Individual publication websites.
-- Landing pages.
-- About and identity pages.
-- Contact pages.
-- Public archives.
-- Other specialized web properties.
+## 4. Instructions for AI Assistants
 
-Each website should have a defined purpose and relationship with the wider SUBNET ecosystem.
+1. Read this README before working on digital-presence tasks.
+2. Read the document responsible for the subject being discussed.
+3. Preserve the distinction between owned digital properties and third-party communication accounts.
+4. Do not assume a particular hosting provider, CMS, framework or deployment model.
+5. Do not invent domains, technical specifications or infrastructure decisions.
+6. Keep proposed architecture separate from implemented infrastructure.
+7. Update this README whenever the documentation structure changes.
 
-Newsletters, RSS feeds and other publication channels should be documented according to their actual implementation: owned web properties and feeds belong here, while third-party accounts and audience communication belong to `2.COMMUNICATION/`.
+## 5. Documentation Principles
 
-## 4. Web Infrastructure
-
-Organize the infrastructure required to operate and maintain the shape's websites.
-
-This may include:
-
-- Hosting.
-- Servers and deployment environments.
-- Content management systems.
-- Databases.
-- Storage.
-- Backups.
-- Security and access control.
-- Performance and availability.
-- Maintenance and updates.
-
-Infrastructure decisions should account for reliability, ownership, scalability and operational requirements.
-
-## 5. Discoverability and Search Presence
-
-Establish the systems and practices that make the shape and its publications discoverable online.
-
-This may include:
-
-- Search engine indexing.
-- Search engine optimization.
-- Structured metadata.
-- Sitemaps.
-- Robots directives.
-- Publication metadata.
-- Search visibility monitoring.
-- Website analytics and performance measurement.
-
-The objective is to make published information accessible through relevant search and discovery systems.
-
-## 6. Digital Identity and Presentation
-
-Ensure that the shape's digital properties maintain a coherent relationship with the SUBNET brand.
-
-This includes:
-
-- Logos and visual assets.
-- Typography and color usage.
-- Website layouts.
-- Navigation and information architecture.
-- Publication presentation.
-- Responsive design.
-- Accessibility.
-- Consistency across owned digital properties.
-
-Individual publications may develop specialized presentations while remaining recognizable as part of SUBNET.
-
-## 7. Audience Access
-
-Make digital properties accessible and useful to their intended audiences.
-
-Consider:
-
-- Clear navigation.
-- Accessible publication archives.
-- Search and filtering.
-- Mobile compatibility.
-- Reading experience.
-- Content sharing.
-- Contact accessibility.
-- Links between related publications and platforms.
-
-## 8. Measurement and Analytics
-
-Establish methods for understanding how people discover and use the shape's digital properties.
-
-This may include:
-
-- Website traffic.
-- Search performance.
-- Audience behavior on owned properties.
-- Referral sources.
-- Content performance.
-- Technical performance.
-- Availability monitoring.
-
-Measurement systems should provide useful information for improving the digital presence.
-
-## 9. Ownership and Independence
-
-Digital properties should remain under the control of their respective owners within the SUBNET ecosystem.
-
-Prioritize clear ownership, access control, data portability and the ability to maintain or migrate infrastructure.
-
-Avoid unnecessary dependence on a single external service when it creates significant operational risk.
-
-## 10. Responsibility Boundary
-
-This directory owns domains, websites, web infrastructure, owned publication properties and their discoverability.
-
-Third-party social, community, video and communication accounts, as well as outreach and audience relationships, belong to `2.COMMUNICATION/`.
-
-## 11. Continuous Development
-
-The digital presence may expand as new publications, websites, technologies and requirements emerge.
-
-Existing properties and infrastructure may be improved, replaced or reorganized as necessary.
-
-## 12. Core Principle
-
-**Establish an accessible, recognizable and sustainable digital presence under SUBNET, connecting its publications and making their information discoverable.**
+- One document, one primary responsibility.
+- Prefer clear ownership and portability.
+- Keep publication content independent of any single hosting provider.
+- Design for accessibility, reliability and maintainability.
+- Avoid unnecessary infrastructure complexity.
+- Preserve the ability to migrate and expand.
+- Keep technical decisions verifiable and documented.
