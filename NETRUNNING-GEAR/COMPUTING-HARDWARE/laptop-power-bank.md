@@ -11,7 +11,7 @@
 
 ## Role
 
-Portable external power source for the GPD WIN MAX 3 and other computing equipment.
+Portable external power source for the ASUS ROG Zephyrus Duo (2026) GX651 and other computing equipment.
 
 ## Manufacturer specifications
 
@@ -32,7 +32,7 @@ Portable external power source for the GPD WIN MAX 3 and other computing equipme
 
 ## Intended equipment
 
-- GPD WIN MAX 3.
+- ASUS ROG Zephyrus Duo (2026) GX651.
 - Additional USB-C powered devices.
 
 ## Planned configuration
@@ -47,8 +47,8 @@ The two batteries are intended to be used sequentially or independently. Their c
 
 Before purchase, verify:
 
-- GPD WIN MAX 3 USB-C charging compatibility.
-- Supported USB-C PD input wattage.
+- ASUS ROG Zephyrus Duo (2026) GX651 USB-C charging compatibility.
+- Supported USB-C PD input wattage (up to 100W) (up to 100W).
 - Required cable specification.
 - Actual charging behaviour under sustained workloads.
 

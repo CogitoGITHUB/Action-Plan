@@ -28,14 +28,14 @@ The laptop joins the existing working environment rather than replacing it.
 
 The selected laptop is documented in:
 
-`../NETRUNNING-GEAR/COMPUTING-HARDWARE/mini-laptop.md`
+`../NETRUNNING-GEAR/COMPUTING-HARDWARE/primary-laptop.md`
 
 Selected configuration:
 
-- Manufacturer: GPD.
-- Product: WIN MAX 3.
-- Processor: AMD Ryzen AI Max+ 395.
-- Memory: 128 GB RAM.
+- Manufacturer: ASUS.
+- Product: ROG Zephyrus Duo (2026), GX651.
+- Processor: Intel Core Ultra 9 386H.
+- Memory: 64 GB LPDDR5X-8533, soldered.
 - Storage: To be determined.
 - Operating system: Linux.
 
