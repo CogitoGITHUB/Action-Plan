@@ -7,13 +7,15 @@
 - Manufacturer: Unihertz
 - Form factor: Compact 5G smartphone with integrated physical QWERTY keyboard
 - Placement: Chest-pack equipment system
-- Role: Secondary communication and keyboard-driven computing device
+- Role: Sole smartphone and primary mobile communication device
 
 ## Purpose
 
-A compact standalone Android smartphone built around a physical QWERTY keyboard, programmable keys and a touchscreen.
+The Unihertz Titan 2 Elite is the only smartphone in the equipment system.
 
-It complements the Huawei Mate XT V2 by providing a smaller device for communication, text entry and everyday tasks when carrying or unfolding the tri-fold smartphone is unnecessary.
+It combines an Android environment, touchscreen, physical QWERTY keyboard and programmable keys in a compact device.
+
+It serves as the everyday communication device and portable interface for field notes, reference access, mapping and other digital tasks.
 
 ## Specifications
 
@@ -75,31 +77,20 @@ It complements the Huawei Mate XT V2 by providing a smaller device for communica
 
 The Titan 2 Elite provides:
 
-- Compact everyday communication.
-- Physical keyboard typing without an external keyboard attachment.
+- Everyday communication.
+- Physical keyboard typing.
 - Programmable hardware shortcuts.
 - Quick access to messages, notifications and applications.
 - Voice input and recording.
 - A standalone Android environment.
-- A compact device for field notes, reference access and everyday digital tasks.
-
-## Integration
-
-Primary complementary device:
-- Huawei Mate XT V2
-
-Separate keyboard equipment retained in the system:
-- Clicks Power Keyboard
-
-The Titan 2 Elite already includes its own integrated QWERTY keyboard. The separate Clicks Power Keyboard remains documented independently as a distinct equipment item.
+- Field notes and reference access.
+- Mobile access to mapping and information-management software.
 
 ## Operating Concept
 
-The Titan 2 Elite is intended for everyday use when the Huawei Mate XT V2 is unnecessary.
+The Titan 2 Elite is the sole smartphone in the system.
 
-The Huawei remains the expanded mapping and workstation display, while the Titan 2 Elite provides a compact communication and physical-keyboard interface.
-
-Both devices remain independent smartphones.
+Larger displays, dedicated drawing input, computers and immersive interfaces remain separate equipment categories rather than reasons to carry a second phone.
 
 ## Compatibility and Research
 
@@ -111,7 +102,6 @@ Both devices remain independent smartphones.
 - Investigate bootloader-unlock and custom-ROM support.
 - Verify the scope and delivery schedule of the five-year software-support commitment.
 - Determine the preferred keyboard language and physical layout.
-- Investigate synchronization between both smartphones.
 
 ## Official Reference
 
