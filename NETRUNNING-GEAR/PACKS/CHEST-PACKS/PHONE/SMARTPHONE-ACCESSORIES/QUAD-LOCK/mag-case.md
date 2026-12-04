@@ -1,39 +1,46 @@
-# Quad Lock MAG Case
+# Quad Lock Universal Adaptor
 
 ## Product identity
 
 - Manufacturer: Quad Lock
-- Product: MAG Case for Google Pixel 11 Pro XL
-- Equipment type: Smartphone protective case and mounting interface
-- Intended device: Google Pixel 11 Pro XL
-- Status: Compatibility listed; exact SKU to be verified
+- Product: Universal Adaptor
+- Equipment type: Smartphone mounting interface
+- Intended device: Samsung Galaxy Z Fold8 with compatible protective case
+- Status: Selected interface; installation compatibility pending verification
 
 ## Role
 
-The MAG Case provides the mechanical interface between the smartphone and the Quad Lock mounting ecosystem.
+The Universal Adaptor provides the mechanical interface between the Galaxy Z Fold8 and the Quad Lock mounting ecosystem.
 
-It is the central phone-side component for the planned motorcycle, car and desk configurations.
+It replaces the need for a dedicated Quad Lock MAG Case.
 
 ## Integration
 
 Intended to work with:
 
-- Quad Lock motorcycle mounts.
+- Compatible Galaxy Z Fold8 protective case.
+- Quad Lock motorcycle mounting system.
 - Quad Lock vibration dampener.
-- Quad Lock wireless charging heads.
+- Compatible Quad Lock mounting heads.
 - Quad Lock car mounting system.
 - Quad Lock desk mounting system.
-- Compatible Quad Lock protective accessories.
+
+## Installation requirements
+
+- The mounting surface must be flat and non-porous.
+- Do not apply directly to rubber, silicone or TPU surfaces.
+- Verify that the selected protective case provides a suitable mounting surface.
+- Confirm that the adaptor does not interfere with folding, cameras, buttons or other phone functions.
+- Follow Quad Lock's installation and adhesive-curing instructions.
 
 ## Compatibility checks
 
-- Confirm the exact Pixel 11 Pro XL case SKU.
-- Confirm compatibility with the Poncho.
-- Confirm wireless charging operation.
-- Confirm mounting-head compatibility.
-- Confirm that the case does not obstruct the phone's cameras or controls.
+- Confirm the selected Galaxy Z Fold8 case is suitable for the adaptor.
+- Confirm the adaptor position does not interfere with wireless charging.
+- Verify mounting-head compatibility.
+- Test the complete assembly before field use.
+- Confirm that the phone remains securely attached during intended activities.
 
 ## Manufacturer reference
 
-Quad Lock official website:
 https://www.quadlockcase.com/

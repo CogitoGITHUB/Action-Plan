@@ -12,7 +12,7 @@ Main equipment document:
 
 | Device | Charging connection | Notes |
 |---|---|---|
-| Titan 2 Elite | USB-C | Use a compatible USB-C cable |
+| Samsung Galaxy Z Fold8 | USB-C | Use a compatible USB-C cable |
 | GoPro Dual Battery Charger AGDBD-001 | USB-A | Charger has USB-A power input |
 | NITECORE P20iX | USB-C | Charges the installed compatible i-Series battery |
 | NITECORE F21i | USB-C | External charging input for compatible i-Series batteries |
@@ -21,7 +21,7 @@ Main equipment document:
 
 The SUMMIT 20000 has USB-C and USB-A outputs.
 
-The GoPro dual charger uses USB-A input, while the Pixel can use USB-C.
+The GoPro dual charger uses USB-A input, while the Galaxy Z Fold8 uses USB-C.
 
 The NITECORE flashlight can be charged through its integrated USB-C charging interface.
 

@@ -5,7 +5,7 @@
 - Manufacturer: Quad Lock
 - Product: Motorcycle Mount
 - Equipment type: Motorcycle smartphone mounting system
-- Intended device: Google Pixel 11 Pro XL with compatible MAG Case
+- Intended device: Samsung Galaxy Z Fold8 with compatible protective case and Universal Adaptor
 - Status: Mounting ecosystem selected
 
 ## Role
@@ -18,7 +18,7 @@ The planned motorcycle configuration includes:
 
 - Quad Lock motorcycle mounting base.
 - Compatible Quad Lock mounting head.
-- Pixel 11 Pro XL MAG Case.
+- Universal Adaptor installed on a compatible Galaxy Z Fold8 case.
 - Vibration dampener.
 - Optional waterproof wireless charging head.
 - Compatible Poncho when required.

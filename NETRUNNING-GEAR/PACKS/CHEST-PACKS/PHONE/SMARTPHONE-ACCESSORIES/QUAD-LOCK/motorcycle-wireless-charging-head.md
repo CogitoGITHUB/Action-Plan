@@ -5,7 +5,7 @@
 - Manufacturer: Quad Lock
 - Product: Motorcycle Waterproof Wireless Charging Head
 - Equipment type: Motorcycle wireless charging accessory
-- Intended device: Google Pixel 11 Pro XL
+- Intended device: Samsung Galaxy Z Fold8
 - Status: Compatibility pending confirmation
 
 ## Role
@@ -19,7 +19,7 @@ The charging head is intended to be integrated into the Quad Lock motorcycle mou
 - Motorcycle mounting base.
 - Vibration dampener.
 - Waterproof wireless charging head.
-- Pixel 11 Pro XL MAG Case.
+- Universal Adaptor installed on a compatible Galaxy Z Fold8 case.
 - Suitable motorcycle electrical connection.
 
 ## Power and installation
@@ -37,7 +37,7 @@ Installation should account for:
 
 ## Compatibility checks
 
-Pixel 11 Pro XL compatibility is not confirmed.
+Samsung Galaxy Z Fold8 compatibility is not confirmed.
 
 Obtain confirmation from Quad Lock for the exact phone case, charging head and vibration-dampener combination before purchase.
 

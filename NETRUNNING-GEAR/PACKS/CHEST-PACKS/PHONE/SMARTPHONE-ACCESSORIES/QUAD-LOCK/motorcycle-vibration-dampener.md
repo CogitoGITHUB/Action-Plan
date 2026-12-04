@@ -21,7 +21,7 @@ Installed between the compatible motorcycle mounting base and phone mounting hea
 Intended to be used with:
 
 - Quad Lock motorcycle mount.
-- Pixel 11 Pro XL MAG Case.
+- Universal Adaptor installed on a compatible Galaxy Z Fold8 case.
 - Compatible wireless charging head, if supported by the selected configuration.
 
 ## Compatibility checks

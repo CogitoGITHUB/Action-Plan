@@ -5,8 +5,8 @@
 - Manufacturer: Quad Lock
 - Product: Smartphone Poncho
 - Equipment type: Weather-protection accessory
-- Intended device: Google Pixel 11 Pro XL with compatible Quad Lock case
-- Status: Pixel 11 Pro XL compatibility pending confirmation
+- Intended device: Samsung Galaxy Z Fold8 with compatible Quad Lock case
+- Status: Samsung Galaxy Z Fold8 compatibility pending confirmation
 
 ## Role
 
@@ -20,8 +20,8 @@ Designed to be used with a compatible Quad Lock phone case and mounting system.
 
 ## Compatibility checks
 
-- Confirm a dedicated Pixel 11 Pro XL Poncho listing.
-- Confirm compatibility with the Pixel 11 Pro XL MAG Case.
+- Confirm whether Quad Lock offers a Poncho compatible with the Galaxy Z Fold8 configuration.
+- Confirm compatibility with the Universal Adaptor installed on a compatible Galaxy Z Fold8 case.
 - Confirm access to the required mounting interface.
 - Confirm touchscreen usability through the cover.
 - Confirm camera coverage and usability.
@@ -29,7 +29,7 @@ Designed to be used with a compatible Quad Lock phone case and mounting system.
 
 ## Purchasing status
 
-Do not assume that a Poncho designed for an earlier Pixel generation fits the Pixel 11 Pro XL.
+Do not assume that an existing Quad Lock Poncho fits the Galaxy Z Fold8.
 
 Purchase only after exact model compatibility is confirmed.
 
