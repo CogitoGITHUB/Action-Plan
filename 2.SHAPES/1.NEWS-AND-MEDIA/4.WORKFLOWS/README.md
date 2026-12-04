@@ -2,92 +2,65 @@
 
 ## 1. Purpose
 
-This directory defines and organizes the information workflows of the News & Media shape.
+This directory defines the information and editorial workflows of the News & Media shape.
 
-It describes how relevant information is discovered, researched, evaluated and developed before being handed over to SUBNET's centralized production and publishing infrastructure.
+It describes how subjects are discovered, assessed, researched, verified and developed into editorial material before being handed over to SUBNET's centralized production systems.
 
-The objective is to establish a repeatable and adaptable information-processing system.
+The objective is to establish a repeatable, traceable and adaptable information-processing system.
 
-## 2. News Monitoring
+## 2. Documentation Index
 
-Establish methods for continuously discovering relevant events and developments.
+| File | Purpose |
+| --- | --- |
+| `workflow-system.md` | Defines the overall workflow architecture, stages, responsibilities and handoffs. |
+| `news-monitoring-and-discovery.md` | Defines continuous monitoring, information discovery and identification of potential subjects. |
+| `editorial-intake-and-assessment.md` | Defines how incoming information and potential subjects are recorded, evaluated, prioritized and selected. |
+| `research-and-investigation.md` | Defines the investigation process, research methods, evidence gathering and source discovery. |
+| `verification-and-fact-checking.md` | Defines how claims, evidence, sources and context are verified. |
+| `editorial-development.md` | Defines how verified information becomes an editorial concept, angle, narrative and structured content brief. |
+| `editorial-records-and-source-management.md` | Defines traceability, research records, source references, evidence organization and information provenance. |
+| `corrections-and-editorial-updates.md` | Defines how new information, corrections, retractions and post-publication developments are handled. |
 
-This may involve:
+## 3. Responsibility Boundaries
 
-- Monitoring news outlets and publications.
-- Tracking current events.
-- Following public institutions and organizations.
-- Monitoring social platforms.
-- Tracking emerging subjects and developments.
-- Identifying important stories and potential coverage.
+This directory owns:
 
-## 3. Research and Source Discovery
+- News and information discovery.
+- Subject intake and assessment.
+- Research and investigation.
+- Source discovery and evaluation.
+- Claim verification and fact-checking.
+- Editorial judgment and development.
+- Research records and traceability.
+- Corrections and editorial updates.
 
-Establish methods for investigating subjects and finding relevant information.
+Other responsibilities remain separate:
 
-This may involve:
+- **SUBNET Brand:** Shared identity and production infrastructure belong to `1.BRAND/`.
+- **Text, Audio and Video Production:** Medium-specific development and production belong to their respective systems under `1.BRAND/`.
+- **Production Standards:** Shared production workflows, quality control, templates and technical specifications belong to `1.BRAND/11.PRODUCTION-STANDARDS/`.
+- **Digital Presence:** Owned website publishing and web delivery belong to `3.DIGITAL-PRESENCE/`.
+- **Communication:** External platform distribution, audience interaction and outreach belong to `2.COMMUNICATION/`.
 
-- Finding primary and secondary sources.
-- Researching background information.
-- Gathering documents and evidence.
-- Identifying relevant experts and organizations.
-- Comparing different perspectives.
-- Maintaining source references.
+## 4. Instructions for AI Assistants
 
-## 4. Verification and Fact-Checking
+1. Read this README before working on News & Media workflows.
+2. Read the document responsible for the subject being discussed.
+3. Preserve the distinction between information processing, editorial development and media production.
+4. Maintain traceability between claims, evidence and sources.
+5. Distinguish verified information from allegations, estimates, interpretations and uncertainty.
+6. Do not treat automated output as verified information.
+7. Do not invent sources, evidence or editorial decisions.
+8. Keep this documentation aligned with the centralized SUBNET production architecture.
+9. Update this README whenever the documentation structure changes.
 
-Establish methods for evaluating information before it enters the content development process.
+## 5. Documentation Principles
 
-This may involve:
-
-- Verifying claims.
-- Checking original sources.
-- Comparing independent reports.
-- Evaluating source reliability.
-- Identifying uncertainty and missing context.
-- Correcting inaccurate information.
-
-## 5. Content Development
-
-Transform researched and verified information into structured content ready for SUBNET's production infrastructure.
-
-This may involve:
-
-- Selecting subjects.
-- Defining editorial angles.
-- Structuring stories.
-- Preparing scripts and articles.
-- Developing headlines and titles.
-- Establishing narrative approaches.
-- Preparing supporting information and source references.
-- Adapting content concepts to different formats.
-
-## 6. Integration With SUBNET
-
-Production and publishing are centralized at the SUBNET level.
-
-News & Media supplies researched, verified and developed content to these shared systems.
-
-SUBNET provides the common infrastructure and procedures for:
-
-- Content production.
-- Audio and video production.
-- Editing and post-production.
-- Graphics and visual assets.
-- Quality control.
-- Publishing.
-- Scheduling.
-- Cross-platform distribution.
-- Publication management.
-
-News & Media should not independently duplicate these centralized systems.
-
-## 7. Continuous Development
-
-Information workflows should evolve as new tools, platforms, technologies and requirements emerge.
-
-Research, monitoring, verification and content development may be automated, integrated or redesigned when doing so improves the operation of the shape.
-
-## 8. Core Principle
-
-**Discover information. Research it. Verify it. Develop it. Connect it to SUBNET's centralized production and publishing systems.**
+- Preserve the origin and context of information.
+- Verify before presenting claims as facts.
+- Separate evidence from interpretation.
+- Record uncertainty rather than concealing it.
+- Keep editorial decisions explainable.
+- Maintain traceability throughout the workflow.
+- Adapt monitoring and research methods to the subject.
+- Avoid duplicating production and distribution systems.
