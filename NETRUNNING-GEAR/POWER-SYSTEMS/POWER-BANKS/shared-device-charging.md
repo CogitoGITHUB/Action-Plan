@@ -12,7 +12,7 @@ Main equipment document:
 
 | Device | Charging connection | Notes |
 |---|---|---|
-| Google Pixel 11 Pro XL | USB-C | Use a compatible USB-C cable |
+| Huawei Mate XT V2 | USB-C | Use a compatible USB-C cable |
 | GoPro Dual Battery Charger AGDBD-001 | USB-A | Charger has USB-A power input |
 | NITECORE P20iX | USB-C | Charges the installed compatible i-Series battery |
 | NITECORE F21i | USB-C | External charging input for compatible i-Series batteries |

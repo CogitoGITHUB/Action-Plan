@@ -44,7 +44,7 @@ Used for compatible USB-A charging equipment, including the GoPro dual-battery c
 
 ## Intended equipment
 
-- Google Pixel 11 Pro XL.
+- Huawei Mate XT V2.
 - GoPro Dual Battery Charger (AGDBD-001).
 - NITECORE P20iX through its integrated USB-C charging interface.
 - NITECORE F21i external battery charging system.
