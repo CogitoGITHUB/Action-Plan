@@ -77,3 +77,34 @@ Both devices remain independent smartphones.
 ## Official Reference
 
 https://www.clicksphone.com/en/communicator
+
+## Protective Accessories
+
+### dbrand MNML Case
+
+- Manufacturer: dbrand
+- Product: MNML Case
+- Type: Protective case
+- Thickness: Approximately 2 mm
+- Finish: Sandstone texture
+- Magnetic support: Integrated Qi2-compatible magnet array
+- Purpose: Slim protection and magnetic accessory compatibility
+
+### dbrand Prism 2.0 Screen Protector
+
+- Manufacturer: dbrand
+- Product: Prism 2.0
+- Type: Tempered-glass screen protector
+- Package: Two screen protectors and installation tray
+- Purpose: Display protection
+
+### Official References
+
+- MNML Case: https://dbrand.com/
+- Clicks Communicator accessories: https://www.clicksphone.com/en/communicator
+
+### Compatibility Verification
+
+- Confirm final case dimensions and fit.
+- Confirm Qi2 accessory compatibility.
+- Confirm screen protector compatibility with the production device.
