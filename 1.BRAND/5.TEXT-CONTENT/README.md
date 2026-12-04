@@ -18,6 +18,10 @@ It works alongside the shared production standards and the other specialized pro
 
 - `editorial-standards.md` — Establishes standards for developing, structuring, reasoning, editing and reviewing written publications.
 
+### Research and Sourcing
+
+- `research-and-sourcing.md` — Defines how research is conducted, sources are evaluated, claims are verified and source material is recorded and preserved.
+
 ## Responsibilities
 
 This category owns the production of text whose primary output is written communication.
@@ -59,8 +63,9 @@ A text may be adapted into another medium without transferring ownership of the 
 1. Read this README before working with text content.
 2. Read `text-content-system.md` before proposing changes to this category.
 3. Read `editorial-standards.md` when working on editorial development, structure, reasoning, editing or review.
-4. Consult the shared production standards for common production requirements.
-5. Consult the brand communication documentation for established voice and language principles.
-6. Keep specialized scripts and document production within their responsible categories.
-7. Do not invent brand rules or treat proposals as established decisions.
-8. Update this index when the directory structure or documentation changes.
+4. Read `research-and-sourcing.md` when conducting research, evaluating sources, verifying claims or managing references.
+5. Consult the shared production standards for common production requirements.
+6. Consult the brand communication documentation for established voice and language principles.
+7. Keep specialized scripts and document production within their responsible categories.
+8. Do not invent brand rules or treat proposals as established decisions.
+9. Update this index when the directory structure or documentation changes.
