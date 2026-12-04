@@ -57,6 +57,7 @@ Individual projects may require specialized workflows or additional stages.
 - `0.AGENTS/` — AI agent instructions and repository rules.
 - `1.BRAND/` — SUBNET foundation, specialized shapes and shared production systems.
 - `NETRUNNING-GEAR/` — Equipment and resources for computing, technology, netrunning and survival. Survival-specific equipment is organized under `NETRUNNING-GEAR/SURVIVAL-GEAR/`.
+- `STAGES/` — Progressive execution environments, their requirements and transition criteria.
 
 Each directory and document must have a clearly defined responsibility. Categories should remain focused while maintaining consistency with the broader brand foundation.
 
