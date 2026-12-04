@@ -59,6 +59,12 @@ Individual projects may require specialized workflows or additional stages.
 - `NETRUNNING-GEAR/` — Equipment and resources for computing, technology, netrunning and survival. Survival-specific equipment is organized under `NETRUNNING-GEAR/SURVIVAL-GEAR/`.
 - `STAGES/` — Progressive execution environments, their requirements and transition criteria.
 
+The execution stages currently describe this progression:
+
+1. **Stage 1 — Phone-based start:** Begin research, content development, recording and publishing with the smartphone already available.
+2. **Stage 2 — Laptop and phone:** Introduce the selected Linux laptop as the primary workstation while retaining the smartphone as an integrated mobile device.
+3. **Stage 3 — Professional production:** Introduce the dedicated interchangeable-lens camera system and its supporting production environment. Smart-glasses teleprompter use remains subject to capability and workflow validation.
+
 Each directory and document must have a clearly defined responsibility. Categories should remain focused while maintaining consistency with the broader brand foundation.
 
 ## 7. Planning Principles

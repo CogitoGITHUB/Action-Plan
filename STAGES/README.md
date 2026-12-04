@@ -12,7 +12,7 @@ The stages must reflect the actual resources available rather than assume that f
 
 - `stage-1-phone-based-start.md` — Begin operating SUBNET with the smartphone already available. Establish research, content development, recording and publishing workflows without waiting for additional equipment.
 - `stage-2-laptop-and-phone.md` — Expand the working environment with the selected Linux laptop while retaining the existing smartphone.
-- `stage-3-professional-production.md` — Establish the dedicated camera, lens and supporting production environment.
+- `stage-3-professional-production.md` — Establish the dedicated camera, lens and supporting production environment; validate the intended smart-glasses teleprompter role before relying on it.
 
 ## Progression
 
@@ -20,7 +20,7 @@ The overall progression is:
 
 1. **Existing phone:** Begin working and publishing with current resources.
 2. **Laptop and phone:** Expand into a desktop development environment while retaining the phone as part of the working system.
-3. **Professional production:** Introduce the dedicated camera and lens system, together with smart glasses for teleprompter use.
+3. **Professional production:** Introduce the dedicated camera and lens system and its supporting production capabilities. Smart-glasses integration remains subject to capability and workflow validation.
 
 Only stages with sufficiently established requirements should receive detailed documentation.
 
