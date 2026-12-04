@@ -1,16 +1,16 @@
-# Huawei Mate XT V2
+# HUAWEI Mate XT 2 | ULTIMATE DESIGN
 
 ## Classification
 
 - Category: Smartphone
-- Product: Huawei Mate XT V2
+- Product: HUAWEI Mate XT 2 | ULTIMATE DESIGN
 - Form factor: Tri-fold smartphone
 - Placement: Chest-pack equipment system
 - Role: Primary portable mapping and computing device
 
 ## Purpose
 
-The Huawei Mate XT V2 serves as the portable display and computing interface
+The HUAWEI Mate XT 2 | ULTIMATE DESIGN serves as the portable display and computing interface
 for the mapping system.
 
 Its tri-fold display provides an expanded workspace when VR headsets or
@@ -61,3 +61,25 @@ without requiring the phone itself to replace them.
 - Verify stylus and drawing-tablet integration.
 - Investigate charging and power-bank compatibility.
 - Determine suitable mounting and carrying solutions.
+
+## Stylus Configuration
+
+- Required configuration: Stylus-compatible version.
+- Preferred stylus: HUAWEI M-Pen 3.
+- Stylus support is a selection requirement, not an optional accessory preference.
+
+### Intended Applications
+
+- Map annotation.
+- Mind-map editing.
+- Diagram creation.
+- Handwritten notes.
+- Drawing and visual research.
+- Direct interaction with the mapping interface.
+
+### Purchase Verification
+
+- Confirm native M-Pen 3 compatibility.
+- Confirm the exact Mate XT 2 variant supports the stylus.
+- Confirm stylus availability in the intended purchase market.
+- Do not select a configuration without verified stylus support.
