@@ -517,3 +517,16 @@ New documentation should establish a distinct responsibility rather than divide 
 ## 23. Core Principle
 
 **Examine the subject carefully. Reason from evidence. Express ideas clearly. Distinguish fact from interpretation. Revise without distorting meaning. Publish with accuracy and transparency.**
+
+## Distinctiveness and Selective Emphasis
+
+Use distinctive linguistic elements selectively to make important information more noticeable and memorable.
+
+- Establish emphasis according to informational importance.
+- Use sentence structure, contrast, concise statements and unexpected but relevant examples to distinguish central ideas.
+- Break repetitive linguistic patterns when doing so improves comprehension.
+- Use unusual phrasing, questions and analogies when they clarify or reinforce an argument.
+- Preserve factual accuracy, context and appropriate qualifications.
+- Avoid emphasizing every paragraph or manufacturing revelations.
+
+Distinctiveness should support the argument rather than replace evidence or reasoning.

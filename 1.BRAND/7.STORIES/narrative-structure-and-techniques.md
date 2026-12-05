@@ -264,3 +264,21 @@ Medium-specific execution belongs to the relevant production category.
 ## 15. Core Principle
 
 **Structure progression around meaning. Use narrative techniques deliberately. Maintain continuity while allowing creative freedom.**
+
+## Distinctive Narrative Moments
+
+Use contrast and unexpected developments to make meaningful narrative moments more noticeable and memorable.
+
+Consider:
+
+- Breaking an established narrative pattern at an appropriate moment.
+- Introducing unexpected but relevant information.
+- Contrasting scenes, perspectives, circumstances or outcomes.
+- Using pauses and changes in narrative pace.
+- Preparing and delivering meaningful reveals.
+- Establishing distinctive openings, turning points and conclusions.
+- Returning to an earlier detail with new context or significance.
+
+A distinctive moment must contribute to the narrative rather than exist solely to surprise the audience.
+
+Do not manufacture suspense, misrepresent events or withhold essential context to create artificial impact.

@@ -78,3 +78,21 @@ The foundational brand documentation defines their meaning and approved status.
 ## 11. Core Principle
 
 **Use the camera to communicate. Let framing, movement, light and composition serve the subject.**
+
+## Distinctiveness and Visual Attention
+
+Use visual contrast and selective variation to make important subjects and moments distinguishable.
+
+Consider:
+
+- Changes in framing and camera distance.
+- Isolation of subjects within a composition.
+- Contrast between static and moving shots.
+- Changes in perspective and camera position.
+- Selective use of foreground, background and negative space.
+- Changes in lighting, visual density and composition.
+- Deliberate departures from established visual patterns.
+
+A distinctive shot should have a communicative purpose.
+
+Maintain visual continuity where necessary and ensure that unusual compositions do not obscure the subject or misrepresent the recorded situation.

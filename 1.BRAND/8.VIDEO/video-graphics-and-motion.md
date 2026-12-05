@@ -55,3 +55,21 @@ Check content, typography, timing, motion, hierarchy, brand application, legibil
 ## 10. Core Principle
 
 **Use graphics to clarify, identify and reinforce. Use motion to communicate change, direction and relationships.**
+
+## Distinctiveness and Selective Graphic Emphasis
+
+Use graphic and motion treatments to distinguish information according to its importance.
+
+Consider:
+
+- Selective typographic emphasis.
+- Isolated words, statements and figures.
+- Changes in scale and position.
+- Contrast between static and animated elements.
+- Deliberate pauses before or after important information.
+- Distinctive title and label treatments.
+- Motion that reveals or emphasizes meaningful information.
+
+Graphic emphasis should improve recognition and comprehension.
+
+Preserve readability, established typography and visual identity. Avoid excessive animation, competing focal points and decorative emphasis without communicative purpose.

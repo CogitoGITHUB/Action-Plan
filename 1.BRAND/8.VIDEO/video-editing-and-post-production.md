@@ -78,3 +78,21 @@ Review the complete video for pacing, continuity, missing frames, unintended gap
 ## 12. Core Principle
 
 **Transform source material into a coherent video. Preserve meaning, maintain control over revisions and apply post-production according to purpose.**
+
+## Pattern Interruption and Editing Contrast
+
+Use changes in editing rhythm and audiovisual presentation to direct attention toward meaningful moments.
+
+Techniques may include:
+
+- Interrupting repetitive shot sequences.
+- Contrasting fast and slow editing.
+- Introducing deliberate pauses.
+- Temporarily removing background music or sound.
+- Changing shot duration, framing or visual density.
+- Using unexpected but meaningful transitions.
+- Allowing important statements or visual information sufficient time to register.
+
+Pattern interruption should be intentional and relevant to the subject.
+
+Do not accelerate editing merely to maintain stimulation or introduce interruptions that damage comprehension, continuity or context.

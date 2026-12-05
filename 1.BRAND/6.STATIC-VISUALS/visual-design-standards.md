@@ -219,3 +219,20 @@ It defines design principles, not shared asset or delivery procedures.
 ## 15. Core Principle
 
 **Design to communicate. Establish hierarchy through meaning. Use visual elements deliberately. Preserve readability without restricting expression.**
+
+## 15. Distinctiveness and Visual Isolation
+
+Use visual distinctiveness to direct attention toward elements that deserve particular consideration.
+
+Consider:
+
+- Contrast between primary and secondary information.
+- Selective use of scale, position, spacing and typography.
+- Isolating important elements through surrounding negative space.
+- Breaking repetitive compositions when a meaningful distinction exists.
+- Using distinctive shapes or visual treatments to identify important information.
+- Maintaining sufficient visual coherence with the established SUBNET identity.
+
+Visual emphasis must reflect informational importance rather than decoration alone.
+
+Avoid making every element visually prominent. Preserve hierarchy, legibility and compositional balance.
