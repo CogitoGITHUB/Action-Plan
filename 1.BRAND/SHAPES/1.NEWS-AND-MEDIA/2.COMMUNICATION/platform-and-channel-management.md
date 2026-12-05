@@ -73,6 +73,21 @@ Platform-specific presentation and interaction should reflect the capabilities a
 ## 5. Channel Responsibilities
 
 Each active channel should have a defined operational purpose.
+### 5.1 Subject-Based Channels and POVs
+
+SUBNET may organize specialized channels around particular subjects, subject areas or clearly defined POVs.
+
+A channel should identify:
+
+- The subject or subject cluster it covers.
+- Its primary POV or editorial direction.
+- The audience it serves.
+- The types of productions it distributes.
+- Its relationship to other channels covering related subjects or different POVs.
+
+The same subject may appear across multiple channels when each serves a distinct POV or audience.
+
+Related channels may reference one another and connect publications to the same subject cluster without merging their identities or publishing identical material.
 
 A channel record should identify:
 

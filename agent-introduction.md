@@ -69,12 +69,12 @@ When a structural change is approved, account for its effects on existing files,
 
 Use the following workflow:
 
-**READ → DEVELOP → VALIDATE → COMMIT**
+**READ → DEVELOP → VALIDATE → git gg**
 
 - **READ:** Inspect the relevant files and understand the existing context.
 - **DEVELOP:** Develop the requested changes within the established architecture.
 - **VALIDATE:** Verify the resulting content, filenames, structure and relevant references.
-- **COMMIT:** Persist changes through the authorized workflow.
+- **git gg:** Persist changes through the authorized workflow.
 
 The user controls changes to the local filesystem and decides when to commit and push them, unless explicitly authorizing another workflow.
 
@@ -365,7 +365,7 @@ These instructions apply across every project, directory, and conversation. They
 
 Follow:
 
-READ → DEVELOP → VALIDATE → COMMIT
+READ → DEVELOP → VALIDATE → git gg
 
 - READ: inspect the relevant existing structure and content using commands the user can run.
 - DEVELOP: prepare the smallest complete change that satisfies the request.

@@ -19,6 +19,23 @@ Establish:
 - Production requirements.
 - Potential publication context.
 
+### 2.1 Subject and POV
+
+The subject identifies what the production examines. The POV defines the particular perspective through which it examines that subject.
+
+One subject may support multiple independent video concepts, each examining a different POV.
+
+For every concept:
+
+- Identify the common subject.
+- Define the primary POV.
+- Establish the specific question or purpose of that POV.
+- Define the intended audience and required depth.
+- Identify how this production differs from other productions concerning the same subject.
+
+Do not force several distinct POVs into one video when they have different purposes or require different treatment.
+
+Keep related productions connected through their common subject reference.
 ## 3. Research
 
 Determine what must be investigated, verified or demonstrated.

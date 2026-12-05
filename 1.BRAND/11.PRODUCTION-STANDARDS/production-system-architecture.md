@@ -191,6 +191,30 @@ The components may be developed by their respective specialized systems and asse
 
 Hybrid production does not eliminate the independence of the component systems.
 
+### 4.5 Subject Clusters and Points of View
+
+A subject cluster organizes related content around one central subject.
+
+The subject is the common reference point. Individual productions examine it through distinct points of view (POVs), each with its own purpose, audience, scope and production requirements.
+
+A POV is a particular perspective or approach to examining a subject. It is not a production medium or distribution platform.
+
+For example, a flashlight subject cluster may include:
+
+- Technical POV.
+- Tactical POV.
+- Hiking POV.
+- Long-range illumination POV.
+- Practical-use POV.
+- Product-review POV.
+
+Each POV may support multiple independent productions. Do not force distinct perspectives into one publication merely because they share a subject.
+
+Connect related productions through their common subject reference, research, sources and supporting material.
+
+The subject cluster organizes relationships; it does not replace the ownership of individual productions. Video, text, audio and other outputs remain within their respective production systems.
+
+A subject cluster may connect productions distributed through different channels. Channel ownership remains with the communication system.
 ## 5. Production Layers
 
 The production system operates through interconnected layers.

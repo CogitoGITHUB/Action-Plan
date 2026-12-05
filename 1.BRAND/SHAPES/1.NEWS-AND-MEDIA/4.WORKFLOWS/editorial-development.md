@@ -39,6 +39,15 @@ Possible approaches include:
 
 An angle should be supported by the available evidence and relevant to the intended audience.
 
+### Subject Clusters and Editorial POVs
+
+A subject can support multiple editorial angles, questions and perspectives.
+
+Each angle should establish what it examines that is distinct from other treatments of the same subject.
+
+When angles have different objectives, evidence requirements or intended audiences, develop them as separate editorial directions.
+
+Maintain their relationship through the common subject and shared research. Do not automatically combine them into one editorial concept.
 ## 4. Scope and Boundaries
 
 Define what the work will and will not address.
