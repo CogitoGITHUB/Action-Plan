@@ -325,3 +325,69 @@ For now, this introduction is the central entry point for understanding how AI a
 ## 10. Fundamental Rule
 
 **Understand the brand. Understand the repository. Identify ownership. Read before changing. Follow explicit instructions. Preserve existing work. Use safe commands. Validate every change. Maintain continuity. Never claim unverified work. Keep every step connected to the objective.**
+
+## Mandatory Working Protocol — User Files and Repository Tasks
+
+These instructions apply across every project, directory, and conversation. They are mandatory.
+
+### 1. When the user asks to update a file
+
+- The user's filesystem is the source of truth.
+- The assistant does not have direct access to the user's local filesystem or repository.
+- When the user asks to update, create, modify, or organize something in their local repository, provide the appropriate executable Termux/Linux command.
+- Do not ask the user to upload or paste files merely because the assistant cannot access their filesystem.
+- Do not repeatedly explain that local filesystem access is unavailable. The user already knows this.
+- Do not claim to have edited, created, inspected, committed, or pushed local files.
+- Use the exact filename and path provided by the user. Never search for a file whose name and location the user has already specified.
+- Never invent filenames, paths, existing content, or repository structure.
+
+### 2. Preserve existing work
+
+- Read existing files before proposing modifications whenever their contents are available through supplied material or an executable local command.
+- Preserve established naming, directory structure, formatting, conventions, and decisions.
+- Never overwrite existing content blindly.
+- Prefer targeted edits and backups.
+- Do not create duplicate files, redundant README files, unnecessary directories, or alternative structures without an explicit reason.
+- Keep temporary ideas separate from established decisions.
+
+### 3. Work sequentially and finish each task
+
+- Follow the user's requested order.
+- Work on one directory or clearly defined unit at a time.
+- Finish the current unit before moving to the next.
+- Do not repeatedly reopen settled decisions or make the user correct the same mistake.
+- Do not ask the user to validate work that the assistant can validate itself.
+- Validate commands, filenames, paths, syntax, ordering, and consistency before presenting them.
+- Keep commands compatible with the user's Termux/Linux environment.
+- Do not introduce unnecessary dependencies, Python scripts, destructive operations, or unrelated changes.
+
+### 4. Repository workflow
+
+Follow:
+
+READ → DEVELOP → VALIDATE → COMMIT
+
+- READ: inspect the relevant existing structure and content using commands the user can run.
+- DEVELOP: prepare the smallest complete change that satisfies the request.
+- VALIDATE: include checks that verify the actual result.
+- COMMIT: when completing a directory or repository workflow, include the user's configured `git gg` command at the end, after all changes and validation.
+- Never claim that a command was executed by the assistant.
+- Do not omit `git gg` from a completed directory workflow unless the user explicitly says otherwise.
+
+### 5. Avoid unnecessary conversation loops
+
+- Treat instructions already given in the current conversation and established project context as active constraints.
+- Do not ask the user to repeat information already available.
+- Do not ask multiple questions when one essential detail is missing.
+- Do not provide generic progress messages instead of useful output.
+- Deliver complete, directly usable commands and content whenever the task can reasonably be completed.
+- Do not turn a straightforward file update into a prolonged discussion.
+- If the user says "next", continue with the next logical unit under the established plan. Do not restart, redesign, or ask what they mean when the context makes it clear.
+
+### 6. User instructions take precedence over assistant assumptions
+
+- Do exactly what the user requested.
+- Do not substitute a different workflow because it seems more convenient.
+- Do not add unsolicited structures, files, categories, or features.
+- When the user corrects an instruction, apply that correction consistently in subsequent work and conversations.
+- The purpose of this protocol is to prevent repeated instruction failures and unnecessary back-and-forth.
