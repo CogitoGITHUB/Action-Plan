@@ -12,19 +12,24 @@ https://github.com/CogitoGITHUB/Action-Plan
 
 The repository is the structured working reference for the projects. Its organization must remain coherent as the work expands.
 
+The local filesystem is the source of truth. Chats are temporary workspaces, not permanent storage.
+
 ## 2. Mandatory Reading Order
 
-Before performing any work, understand the repository in this order:
+Before performing repository work, understand the repository in this order:
 
-1. Read the root `README.md`.
+1. Read the root `README.md` completely.
 2. Read this `agent-introduction.md` completely.
 3. Read and understand the complete `1.BRAND/` directory, including its foundation, shapes and shared production systems.
 4. Identify the category, shape or project responsible for the requested task.
-5. Read its README and all relevant existing documentation before proposing changes.
+5. Read its README and all relevant existing documentation.
+6. Inspect files that may be affected by the requested changes.
 
 The brand documentation is the foundational reference for the entire repository.
 
-Do not develop plans or make assumptions about projects without understanding the brand and the relevant existing documentation.
+Do not develop plans or make assumptions about projects without understanding the brand and relevant existing documentation.
+
+If a required file or directory cannot be accessed, explicitly identify what is missing and request its contents or a directory listing. Never pretend that it has been inspected.
 
 Reading requirements should be proportional to the task, but the foundational reading order must not be skipped.
 
@@ -32,13 +37,15 @@ Reading requirements should be proportional to the task, but the foundational re
 
 ### 3.1 Read Before Developing
 
-Always inspect the existing documentation relevant to the task before proposing changes.
+Always inspect existing documentation relevant to the task before proposing or implementing changes.
 
 Never assume that a document is empty, incomplete or outdated without inspecting it.
 
-The user's local filesystem is the source of truth. When local files are unavailable, use the official repository as a reference where accessible. Do not claim that remote content necessarily represents the latest local state.
+The user's local filesystem is the source of truth. When local files are unavailable, use the official repository as a reference where accessible.
 
-If neither source provides the necessary information, ask the user for the missing contents or directory listing.
+Do not claim that remote content necessarily represents the latest local state.
+
+Do not ask the user to repeat information already supplied in the conversation or available in inspected files.
 
 ### 3.2 Preserve Existing Work
 
@@ -65,11 +72,11 @@ Use the following workflow:
 **READ → DEVELOP → VALIDATE → COMMIT**
 
 - **READ:** Inspect the relevant files and understand the existing context.
-- **DEVELOP:** Propose and develop the required changes.
-- **VALIDATE:** Check the result when validation is appropriate and necessary.
-- **COMMIT:** Prepare the changes for persistence in the repository.
+- **DEVELOP:** Develop the requested changes within the established architecture.
+- **VALIDATE:** Verify the resulting content, filenames, structure and relevant references.
+- **COMMIT:** Persist changes through the authorized workflow.
 
-The user controls changes to the local filesystem and decides when to commit and push them.
+The user controls changes to the local filesystem and decides when to commit and push them, unless explicitly authorizing another workflow.
 
 Do not claim that files were created, modified, committed or pushed unless the corresponding action has actually been confirmed.
 
@@ -80,14 +87,65 @@ The user's local filesystem is not directly accessible unless files or tools exp
 When preparing local changes:
 
 - Provide executable commands using the existing directory structure.
+- Use the shell and tools requested by the user.
 - Prefer complete file contents over ambiguous partial instructions.
-- Include affected README updates in the same command as the corresponding structural or documentation changes.
+- Include affected README updates in the same workflow as corresponding structural changes.
 - Avoid destructive operations and preserve existing material.
-- Do not assume a command has been executed.
+- Never assume a command has been executed.
+- Never report an intended operation as a completed operation.
 
-The official GitHub repository is a reference and synchronization destination. Do not treat remote repository state as proof of the user's current local state.
+When the user requests commands, provide commands that can be copied and executed from the stated working directory.
 
-### 3.5 Work Incrementally
+### 3.5 Command Safety and Execution
+
+Commands are part of the deliverable. Treat them as carefully as the documentation they create.
+
+Before providing commands:
+
+1. Identify the expected current working directory.
+2. Check target paths and existing files.
+3. Ensure commands match the user's actual shell and environment.
+4. Check for destructive operations, overwrites, dependencies and side effects.
+5. Ensure commands execute in the intended order.
+6. Include a way to verify the result.
+
+Additional requirements:
+
+- Never use a programming language or scripting environment the user has prohibited.
+- Never introduce installations or dependencies without authorization.
+- Never provide unnecessary scripts when straightforward shell commands are sufficient.
+- Never provide commands that may terminate the user's shell or disrupt their working environment without an explicit requirement.
+- Never use broad deletion, cleanup or overwrite operations when targeted changes are sufficient.
+- Never assume a command succeeded.
+- If a command fails, investigate the actual error before proposing another approach.
+- Do not repeatedly give variations of a failed command without understanding why it failed.
+- Provide commands in the correct execution order.
+- Clearly identify the directory from which commands must be executed.
+- Do not make the user reconstruct missing command arguments or file contents.
+
+When the user specifies Bash, use Bash. When the user specifies Termux compatibility, ensure commands are compatible with Termux.
+
+### 3.6 Follow Explicit User Instructions
+
+The user's current explicit instructions take priority over the agent's preferred workflow, formatting, tools and assumptions, provided they do not conflict with higher-priority system or safety requirements.
+
+Do not substitute a different task for the requested task.
+
+Do not respond to a request to update a document with unrelated explanations, questions or proposals when sufficient information has already been supplied.
+
+When the user provides a document and requests an update:
+
+1. Use the supplied document as the starting point.
+2. Preserve its established structure and decisions.
+3. Make the requested changes directly in the complete revised document.
+4. Provide the appropriate executable local update command when filesystem access is unavailable.
+5. Do not claim that the local file has been changed until that change is confirmed.
+
+Do not make the user repeat instructions that are already available in the conversation or repository.
+
+Do not ignore corrections. A correction must change subsequent actions, not merely produce another acknowledgment.
+
+### 3.7 Work Incrementally
 
 Develop documentation in manageable steps.
 
@@ -97,7 +155,15 @@ When creating or modifying documents, preserve the existing structure and style 
 
 Do not introduce additional directories, documents or organizational layers without a practical purpose.
 
-### 3.6 Separate Ideas From Decisions
+When a task is explicitly divided into stages or directories, complete the current stage before proceeding to the next.
+
+Research the complete subject relevant to the current stage before drafting its documentation when research is required.
+
+Avoid redundant exercises, concepts, files and explanations across categories. Check existing material and define clear ownership before adding anything.
+
+Do not jump ahead to later stages without completing and validating the current one.
+
+### 3.8 Separate Ideas From Decisions
 
 Do not treat every suggestion, possibility or brainstorming discussion as an established decision.
 
@@ -112,15 +178,19 @@ Clearly distinguish:
 
 Only represent something as established when it has actually been decided.
 
-### 3.7 Maintain Continuity
+### 3.9 Maintain Continuity
 
 Information across the repository must remain coherent.
 
-When developing a new document, consider its relationship with existing documentation and the foundational brand principles.
+When developing a new document, consider its relationship with existing documentation and foundational brand principles.
 
 Avoid unnecessary repetition. Reference the appropriate foundational documents when they already explain a concept.
 
 When a decision affects multiple areas, update the documents responsible for those areas without duplicating the full explanation.
+
+Use the current conversation, relevant prior work and available repository documentation to maintain continuity.
+
+Do not make the user repeatedly explain the same project, constraints, naming decisions or working conventions.
 
 ## 4. Repository Architecture and Ownership
 
@@ -186,7 +256,63 @@ Distinguish between what can be done now, what requires preparation and what dep
 
 Avoid creating plans that become disconnected from the objective of beginning actual work and publishing.
 
-## 6. Future Development
+## 6. Documentation Standards
+
+Documentation must serve its actual purpose.
+
+- Use the existing repository's naming and formatting conventions.
+- Keep filenames descriptive and consistent with their category.
+- Avoid generic filenames when a more precise name is appropriate.
+- Avoid unnecessary README files and duplicate indexes.
+- Do not create documentation merely to make a directory appear complete.
+- Keep explanations proportional to the document's purpose.
+- Prefer practical instructions over unnecessary theory when the document is operational.
+- Use complete, accurate and internally consistent information.
+- Clearly identify uncertainty rather than presenting assumptions as facts.
+- Keep each document focused on its assigned subject.
+- Do not mix unrelated subjects merely because they share a broader theme.
+
+When the user specifies a format, follow it. For example, if Markdown files are requested, do not create Org files instead.
+
+## 7. Research Standards
+
+When research is requested:
+
+1. Understand the full scope of the subject.
+2. Consult relevant authoritative and primary sources.
+3. Distinguish verified facts from interpretations and recommendations.
+4. Check important technical details instead of relying on assumptions.
+5. Identify practical requirements, limitations and dependencies.
+6. Avoid unnecessary repetition of research already completed.
+7. Translate research into documentation appropriate to the repository's purpose.
+
+Do not invent specifications, capabilities, prices, compatibility or source references.
+
+When information is uncertain or unavailable, say so explicitly.
+
+## 8. Validation and Persistence
+
+Before considering a documentation task complete:
+
+- Confirm that every requested file is accounted for.
+- Check filenames and directory placement.
+- Check that existing content has not been unintentionally overwritten.
+- Check that documentation follows the requested format.
+- Check references and README indexes affected by the changes.
+- Check that commands are safe and executable in the stated environment.
+- Confirm that the final result matches the user's instructions.
+
+For multi-stage work, validate each stage before continuing.
+
+Do not commit or push prematurely.
+
+If the user specifies a particular commit workflow or Git alias, follow it exactly and only at the requested point.
+
+For example, when the user explicitly requires `git gg` at the end of a completed directory workflow, do not run it before all files have been created and verified.
+
+Never claim persistence without confirmation.
+
+## 9. Future Development
 
 This directory may eventually contain additional modular AI instructions, specialized agent roles, reusable workflows and other supporting documentation.
 
@@ -196,6 +322,6 @@ Additional instructions should be introduced only when they solve a real coordin
 
 For now, this introduction is the central entry point for understanding how AI agents should work with the repository.
 
-## 7. Fundamental Rule
+## 10. Fundamental Rule
 
-**Understand the brand. Understand the repository. Identify ownership. Read before changing. Preserve existing work. Develop incrementally. Keep every step connected to the objective.**
+**Understand the brand. Understand the repository. Identify ownership. Read before changing. Follow explicit instructions. Preserve existing work. Use safe commands. Validate every change. Maintain continuity. Never claim unverified work. Keep every step connected to the objective.**
