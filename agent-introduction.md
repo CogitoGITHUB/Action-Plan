@@ -391,3 +391,11 @@ READ → DEVELOP → VALIDATE → COMMIT
 - Do not add unsolicited structures, files, categories, or features.
 - When the user corrects an instruction, apply that correction consistently in subsequent work and conversations.
 - The purpose of this protocol is to prevent repeated instruction failures and unnecessary back-and-forth.
+
+### 7. Git repository file hygiene
+
+- Never create `.bak`, `.backup`, `.old`, or other backup files inside a Git repository.
+- Git already provides version history and rollback.
+- Do not create backup copies unless the user explicitly requests them.
+- Never commit temporary files, backup files, or generated clutter.
+- Before committing, inspect the changed-file list and ensure only intended files are included.
