@@ -1,68 +1,37 @@
-# Stage 2 — Handheld, Laptop and Phone Environment
+# Stage 2 — Steam Deck and Phone Environment
 
 ## 1. Purpose
 
-Expand the existing phone-based working environment into a portable computing environment built around a handheld device, a laptop and the existing smartphone.
+Expand the existing phone-based working environment into a portable computing environment built around a Steam Deck and the existing smartphone.
 
 The objective is to establish the computing infrastructure required for more advanced development, research, documentation, production, automation and AI-assisted workflows.
 
 Stage 2 builds upon Stage 1. It does not replace the phone or make professional camera equipment a prerequisite.
 
-The Steam Deck provides the first dedicated computing capability in this stage. The laptop becomes the primary workstation when acquired. The phone remains an integrated mobile device.
+The Steam Deck OLED 1TB is the primary computing machine. Any need for a separate computer will be evaluated only after practical use reveals a limitation. The phone remains an integrated mobile device.
 
 ## 2. Starting Environment
 
 Stage 2 consists of:
 
 - The existing smartphone from Stage 1.
-- A Steam Deck OLED 1TB as the first dedicated computing device.
-- A Linux laptop as the later primary workstation.
+- A Steam Deck OLED 1TB as the primary computing machine.
 - Internet connectivity.
 - The existing Action Plan repository.
 - The software and development environment established during this stage.
 
-The laptop joins the existing working environment rather than replacing it.
+The Steam Deck is the central computing environment for this stage.
 
 ## 3. Computing Hardware
 
 ### Steam Deck
 
-The first dedicated computing device introduced during Stage 2 is the Steam Deck OLED 1TB. Its equipment configuration and protective accessories are documented in:
+The primary computing device for Stage 2 is the Steam Deck OLED 1TB. Its equipment configuration and protective accessories are documented in:
 
 `../NETRUNNING-GEAR/COMPUTING-HARDWARE/steam-deck.md`
 
-The Steam Deck provides an affordable and immediately usable portable computing and gaming platform before acquisition of the primary laptop. It is an independent handheld device, not a replacement for the laptop.
+The Steam Deck OLED 1TB is the primary computing machine. Its capabilities will be evaluated through actual development, research, documentation and production workflows before considering additional computing hardware.
 
-
-### Primary Laptop
-
-The selected laptop is documented in:
-
-`../NETRUNNING-GEAR/COMPUTING-HARDWARE/primary-laptop.md`
-
-Selected configuration:
-
-- Manufacturer: ASUS.
-- Product: ROG Zephyrus Duo (2026), GX651.
-- Processor: Intel Core Ultra 9 386H.
-- Memory: 64 GB LPDDR5X-8533, soldered.
-- Storage: To be determined.
-- Operating system: Linux.
-
-Its intended responsibilities include:
-
-- Software development.
-- Linux system administration.
-- Virtual machines and containers.
-- Local AI and machine-learning workloads.
-- Cybersecurity research and laboratory environments.
-- Terminal-based workflows.
-- Mobile workstation operations.
-- Production and media-file management.
-
-The equipment document remains the reference for the selected hardware configuration.
-
-Actual acquisition, final revision, storage configuration and compatibility must be verified before treating the laptop as available.
 
 ### Input Devices
 
@@ -75,9 +44,7 @@ These peripherals expand the workstation but are not prerequisites for beginning
 
 ### Power
 
-The planned laptop power-bank configuration is documented separately:
 
-`../NETRUNNING-GEAR/COMPUTING-HARDWARE/laptop-power-bank.md`
 
 External power equipment should be introduced according to actual mobility and runtime requirements.
 
@@ -87,7 +54,7 @@ Linux is the operating-system requirement.
 
 The intended system direction is ShapelessOS, developed around the user's modular Linux architecture and the relevant Guix, OSTree and LFS components.
 
-The laptop environment should support:
+The Steam Deck environment should support:
 
 - Reproducible and documented system configuration.
 - Modular software management.
@@ -99,11 +66,11 @@ The laptop environment should support:
 
 The exact installation, boot architecture, filesystem arrangement and system deployment procedure must be established and validated during implementation.
 
-Do not assume that the complete operating system is ready merely because the laptop is available.
+Do not assume that the complete operating system is ready merely because the Steam Deck is available.
 
 ## 5. Development Environment
 
-The laptop becomes the primary environment for software development and technical work.
+The Steam Deck becomes the primary environment for software development and technical work.
 
 The intended working environment includes:
 
@@ -137,7 +104,7 @@ The workstation should remain usable through keyboard-driven workflows without r
 
 ## 6. Repository and Filesystem Integration
 
-The laptop becomes the primary environment for working directly with the Action Plan repository and other project files.
+The Steam Deck becomes the primary environment for working directly with the Action Plan repository and other project files.
 
 Establish:
 
@@ -180,7 +147,7 @@ Each integration must have a defined responsibility, permissions and access boun
 
 AI tools must not silently overwrite established project files or make unapproved changes to the system.
 
-## 8. Phone and Laptop Integration
+## 8. Phone and Steam Deck Integration
 
 The smartphone remains an independent and useful component of the environment.
 
@@ -193,9 +160,9 @@ The smartphone remains an independent and useful component of the environment.
 - Mobile content production.
 - Field observations and notes.
 - Internet connectivity and tethering when needed.
-- Access to services while away from the laptop.
+- Access to services while away from the Steam Deck.
 
-### Laptop Responsibilities
+### Steam Deck Responsibilities
 
 - Main development environment.
 - Repository and filesystem management.
@@ -217,11 +184,11 @@ These may include:
 - Secure remote access.
 - Cloud services when appropriate.
 - Repository synchronization.
-- Direct capture followed by laptop-based processing.
+- Direct capture followed by Steam Deck-based processing.
 
 Choose methods according to security, reliability and practical requirements.
 
-The phone must remain useful independently when the laptop is unavailable.
+The phone must remain useful independently when the Steam Deck is unavailable.
 
 ## 9. Research and Knowledge Development
 
@@ -245,7 +212,7 @@ Do not introduce automation before the underlying process and information struct
 
 Stage 2 expands production capabilities while preserving the independent production systems defined by SUBNET.
 
-The laptop can support:
+The Steam Deck can support:
 
 - More advanced video editing.
 - Audio editing and processing.
@@ -266,7 +233,7 @@ Follow the existing video architecture and workflow:
 - `../1.BRAND/8.VIDEO/video-production-system.md`
 - `../1.BRAND/8.VIDEO/video-production-workflow.md`
 
-The laptop expands editing and post-production capabilities without changing the independence of video as a medium.
+The Steam Deck expands editing and post-production capabilities without changing the independence of video as a medium.
 
 Continue producing and publishing with the equipment already available.
 
@@ -290,7 +257,7 @@ Do not treat synchronization as a replacement for backup.
 
 ## 12. Security and System Administration
 
-The laptop introduces a broader computing environment and therefore additional security responsibilities.
+The Steam Deck introduces a broader computing environment and therefore additional security responsibilities.
 
 Establish:
 
@@ -308,15 +275,14 @@ Security research and laboratory activities must remain appropriately separated 
 
 ## 13. Development Priorities
 
-1. Acquire and configure the Steam Deck OLED 1TB with its protective accessories.
+1. Acquire and configure the Steam Deck OLED 1TB as the primary computing machine.
 2. Configure the Steam Deck for immediate portable use.
-3. Acquire and validate the selected ASUS laptop configuration.
 4. Establish the Linux operating environment.
 5. Build the initial ShapelessOS configuration.
 6. Establish the command-line environment.
 7. Configure Emacs and the documentation environment.
 8. Establish Git and repository workflows.
-9. Integrate the existing phone with the laptop.
+9. Integrate the existing phone with the Steam Deck.
 10. Establish reliable file transfer and backup procedures.
 11. Introduce AI-assisted development and research workflows.
 12. Expand media editing and production capabilities.
@@ -338,19 +304,18 @@ Stage 2 does not require:
 - Completing every planned AI integration before working.
 - Building every automation system before publishing.
 
-The laptop should expand practical capabilities without becoming another reason to postpone production.
+The Steam Deck should expand practical capabilities without becoming another reason to postpone production.
 
 ## 15. Completion Criteria
 
 - [ ] The Steam Deck OLED 1TB has been acquired and configured.
 - [ ] Its protective accessories have been installed and validated.
-- [ ] The selected laptop configuration has been acquired and validated.
 - [ ] A functional Linux environment is established.
 - [ ] The initial ShapelessOS configuration is documented and operational.
 - [ ] The command-line environment is usable.
 - [ ] Emacs and the documentation environment are operational.
-- [ ] Git and repository workflows operate from the laptop.
-- [ ] The existing phone and laptop work together.
+- [ ] Git and repository workflows operate from the Steam Deck.
+- [ ] The existing phone and Steam Deck work together.
 - [ ] Files can be transferred and preserved reliably.
 - [ ] Backup and recovery procedures have been tested.
 - [ ] AI-assisted development and research workflows are operational.
@@ -379,4 +344,4 @@ Stage 3 should build upon the research, development, file-management and product
 
 ## 17. Core Principle
 
-**Introduce the Steam Deck as the first dedicated computing device. Add the laptop as the primary workstation. Keep the existing phone integrated into the environment. Build the computing, development and AI environment around actual projects. Expand production capabilities without making future equipment a prerequisite for current work.**
+**Use the Steam Deck as the primary computing machine. Evaluate any need for additional computing hardware only after practical use. Keep the existing phone integrated into the environment. Build the computing, development and AI environment around actual projects. Expand production capabilities without making future equipment a prerequisite for current work.**
