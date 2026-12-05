@@ -12,9 +12,8 @@
 
 The first dedicated computing device introduced during Stage 2.
 
-Provides an affordable and immediately usable portable computing and gaming platform before acquisition of the more powerful ASUS ROG Zephyrus Duo laptop.
+Serves as the selected primary computing machine for Stage 2. The Steam Deck will be acquired first and used to establish actual workflow requirements before deciding whether an additional computer is necessary.
 
-It is an independent handheld device, not a replacement for the primary laptop.
 
 ## Selected configuration
 
@@ -66,15 +65,7 @@ https://dbrand.com/shop/glass/steam-deck-tempered-glass-screen-protectors
 - Linux experimentation.
 - Remote access to more powerful computing systems.
 - Portable access to research and reference material.
-- Early development and experimentation before acquiring the primary laptop.
-
-## Relationship with the Primary Laptop
-
-The Steam Deck is the first computing device in Stage 2.
-
-The ASUS ROG Zephyrus Duo remains the planned primary workstation for demanding development, virtualization, AI workloads, production and advanced technical work.
-
-The Steam Deck provides useful capabilities earlier without requiring the laptop to be acquired first.
+- Early development and experimentation.
 
 ## Compatibility and validation
 
