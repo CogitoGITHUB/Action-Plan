@@ -106,3 +106,24 @@ See:
 
 The objective is to progressively establish original music as a regular component of SUBNET video production.
 <!-- END AUTO-UPDATE: 1.BRAND-8.VIDEO-README.md -->
+
+## Distribution
+
+- [Video Publication and Packaging](5.DISTRIBUTION/video-publication-and-packaging.md)
+- [Video Distribution and Platform Integration](5.DISTRIBUTION/video-distribution-and-platform-integration.md)
+- [Video Performance and Analytics](5.DISTRIBUTION/video-performance-and-analytics.md)
+
+## Operations
+
+- [Video Accessibility and Localization](6.OPERATIONS/video-accessibility-and-localization.md)
+- [Video Field Production and Safety](6.OPERATIONS/video-field-production-and-safety.md)
+- [Video Production Records and Handoffs](6.OPERATIONS/video-production-records-and-handoffs.md)
+- [Video Technical Delivery Profiles](6.OPERATIONS/video-technical-delivery-profiles.md)
+
+## Development and Production Formats
+
+- [Video Production Formats](2.DEVELOPMENT/video-production-formats.md)
+
+## Post-Production
+
+- [Video Animation and Visual Effects](4.POST-PRODUCTION/video-animation-and-visual-effects.md)
