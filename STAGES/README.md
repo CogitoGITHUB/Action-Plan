@@ -11,7 +11,7 @@ The stages must reflect the actual resources available rather than assume that f
 ## Stage Documentation
 
 - `stage-1-phone-based-start.md` — Begin operating SUBNET with the smartphone already available. Establish research, content development, recording and publishing workflows without waiting for additional equipment.
-- `stage-2-steam-deck-and-phone.md` — Establish the Steam Deck and existing smartphone as an integrated working environment; introduce the GoPro MISSION 1 PRO ILS as the primary camera and the Elgato Prompter as the primary dedicated teleprompter; build the Linux, development, AI-assisted research, self-hosted Orch8 workflow orchestration and OpenPost social publishing systems.
+- `stage-2-steam-deck-and-phone.md` — Establish the Steam Deck and existing smartphone as an integrated working environment; introduce the GoPro MISSION 1 PRO ILS as the primary camera and the Elgato Prompter as the primary dedicated teleprompter and the portable Elgato Green Screen XL; build the Linux, development, AI-assisted research, self-hosted Orch8 workflow orchestration and OpenPost social publishing systems.
 - `stage-3-professional-production.md` — Expand the Stage 2 camera and teleprompter foundation with additional lenses, audio, lighting, stabilization, monitoring, power, storage and supporting professional production equipment; validate the optional smart-glasses teleprompter role.
 
 ## Progression
@@ -19,7 +19,7 @@ The stages must reflect the actual resources available rather than assume that f
 The overall progression is:
 
 1. **Existing phone:** Begin working and publishing with current resources.
-2. **Steam Deck, phone and camera:** Establish the portable Linux development environment, AI-assisted workflows and self-hosted publishing automation; introduce the GoPro MISSION 1 PRO ILS as the primary camera and the Elgato Prompter as the primary hardware teleprompter. Retain the phone as an integrated mobile and secondary capture device.
+2. **Steam Deck, phone and camera:** Establish the portable Linux development environment, AI-assisted workflows and self-hosted publishing automation; introduce the GoPro MISSION 1 PRO ILS as the primary camera and the Elgato Prompter as the primary hardware teleprompter, paired with the portable Elgato Green Screen XL backdrop. Retain the phone as an integrated mobile and secondary capture device.
 3. **Professional production expansion:** Complete and expand the Stage 2 camera setup with additional lenses and supporting audio, lighting, stabilization, monitoring, power, storage and field-production capabilities. Smart-glasses integration remains optional and subject to validation.
 
 Only stages with sufficiently established requirements should receive detailed documentation.

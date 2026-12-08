@@ -435,6 +435,8 @@ Security research and laboratory activities must remain appropriately separated 
 
 ## 14. Development Priorities
 
+Add the Elgato Green Screen XL as the portable, freestanding green-screen backdrop for controlled video production. It complements the GoPro MISSION 1 PRO ILS and Elgato Prompter.
+
 1. Acquire and configure the Steam Deck OLED 1TB as the primary computing machine.
 2. Acquire and configure the GoPro MISSION 1 PRO ILS as the primary camera, including an initial compatible lens.
 3. Acquire and integrate the Elgato Prompter as the primary hardware teleprompter.
