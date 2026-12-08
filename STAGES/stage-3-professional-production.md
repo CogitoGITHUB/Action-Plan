@@ -15,7 +15,7 @@ The existing smartphone and laptop remain part of the production environment.
 Stage 3 builds upon:
 
 - The smartphone-based working environment.
-- The laptop and development environment from Stage 2.
+- The Steam Deck and development environment from Stage 2.
 - The existing research and documentation systems.
 - The established video production architecture.
 - The shared production standards and workflows.
@@ -242,7 +242,7 @@ Short-form derivatives continue to follow the existing long-form approval requir
 
 ## 9. Laptop and Post-Production Integration
 
-The Stage 2 laptop remains the primary workstation for post-production and technical management.
+The Stage 2 Steam Deck remains the primary workstation for post-production and technical management.
 
 The production environment should support:
 
@@ -327,7 +327,7 @@ Adjust priorities according to equipment availability and actual production need
 Stage 3 does not automatically require:
 
 - Replacing the smartphone.
-- Replacing the Stage 2 laptop.
+- Replacing the Stage 2 Steam Deck.
 - Purchasing every possible lens.
 - Building a complete permanent studio.
 - Acquiring every lighting or stabilization system.

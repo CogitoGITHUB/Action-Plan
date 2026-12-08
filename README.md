@@ -62,7 +62,7 @@ Individual projects may require specialized workflows or additional stages.
 The execution stages currently describe this progression:
 
 1. **Stage 1 — Phone-based start:** Begin research, content development, recording and publishing with the smartphone already available.
-2. **Stage 2 — Laptop and phone:** Introduce the selected Linux laptop as the primary workstation while retaining the smartphone as an integrated mobile device.
+2. **Stage 2 — Steam Deck and phone:** Establish the Steam Deck as the primary computing machine, retain the smartphone as an integrated mobile device, and build the Linux development, AI-assisted research, Orch8 workflow orchestration and OpenPost social publishing environment.
 3. **Stage 3 — Professional production:** Introduce the dedicated interchangeable-lens camera system and its supporting production environment. Smart-glasses teleprompter use remains subject to capability and workflow validation.
 
 Each directory and document must have a clearly defined responsibility. Categories should remain focused while maintaining consistency with the broader brand foundation.

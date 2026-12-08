@@ -11,7 +11,7 @@ The stages must reflect the actual resources available rather than assume that f
 ## Stage Documentation
 
 - `stage-1-phone-based-start.md` — Begin operating SUBNET with the smartphone already available. Establish research, content development, recording and publishing workflows without waiting for additional equipment.
-- `stage-2-steam-deck-and-phone.md` — Introduce the Steam Deck as the first dedicated computing device, then expand the environment with the selected Linux laptop while retaining the existing smartphone.
+- `stage-2-steam-deck-and-phone.md` — Establish the Steam Deck and existing smartphone as an integrated working environment; build the Linux, development, AI-assisted research, self-hosted Orch8 workflow orchestration and OpenPost social publishing systems.
 - `stage-3-professional-production.md` — Establish the dedicated camera, lens and supporting production environment; validate the intended smart-glasses teleprompter role before relying on it.
 
 ## Progression
@@ -19,7 +19,7 @@ The stages must reflect the actual resources available rather than assume that f
 The overall progression is:
 
 1. **Existing phone:** Begin working and publishing with current resources.
-2. **Laptop and phone:** Expand into a desktop development environment while retaining the phone as part of the working system.
+2. **Steam Deck and phone:** Establish a portable Linux development environment, AI-assisted workflows and self-hosted publishing automation while retaining the phone as an integrated device.
 3. **Professional production:** Introduce the dedicated camera and lens system and its supporting production capabilities. Smart-glasses integration remains subject to capability and workflow validation.
 
 Only stages with sufficiently established requirements should receive detailed documentation.
