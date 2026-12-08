@@ -49,3 +49,11 @@ Development is not a temporary phase. It is a permanent condition.
 **A perpetually expanding, interconnected and adaptable ideology with no final boundaries.**
 
 A structure capable of incorporating everything, connecting anything and continuously reshaping itself as new possibilities emerge.
+
+## An Expanding Knowledge Infrastructure
+
+SUBNET aims to develop an interconnected knowledge infrastructure capable of investigating subjects across domains and continuously generating useful research and publications.
+
+Its channels, shapes, projects, and specialized systems will operate as connected parts of a larger network. Research and knowledge will accumulate, remain reusable, and support future investigations and outputs.
+
+The long-term objective is not simply to build an audience, but to develop an intellectual framework that continuously produces valuable knowledge and makes it accessible.

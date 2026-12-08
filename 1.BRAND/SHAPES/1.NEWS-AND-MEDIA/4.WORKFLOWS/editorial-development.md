@@ -191,3 +191,27 @@ Separate proposals from approved editorial decisions.
 ## 12. Core Principle
 
 **Develop an evidence-based editorial direction that gives the subject meaning and prepares it for independent production across the appropriate media.**
+
+## From Research to Interpretation
+
+Editorial development transforms verified information and research findings into a coherent explanation or argument.
+
+The process should establish:
+
+- The central question or problem.
+- The relevant facts and supporting evidence.
+- The context necessary to understand the subject.
+- The relationships and implications discovered through research.
+- The interpretation or argument being presented.
+- Alternative explanations, limitations, and uncertainties.
+- The practical value of communicating the findings.
+
+Editorial work should add analytical value instead of simply rearranging information already available elsewhere.
+
+## Selecting Publication Formats
+
+Research should determine the available publication opportunities rather than being restricted to a single format.
+
+An investigation may become an individual publication, a sequence of related publications, a longer documentary or video, an article, a reference document, or material for a different subject-specific channel.
+
+The format should be selected according to the information, the intended audience, and what needs to be communicated.

@@ -37,3 +37,17 @@ It remains open to new discoveries, contributions, connections and possibilities
 ## Mission Statement
 
 **Connect everything. Make knowledge accessible. Adapt to anything. Reshape existing structures. Develop specialized forms. Keep expanding without ever becoming a closed system.**
+
+## Research, Investigation, and Interpretation
+
+SUBNET develops methods and infrastructure for processing information:
+
+- Collect information and identify relevant developments.
+- Evaluate source credibility and reliability.
+- Separate verified facts from interpretations and assumptions.
+- Compare explanations and identify relationships.
+- Investigate underlying developments, causes, and consequences.
+- Extract practical implications, opportunities, and applications.
+- Communicate findings in accessible and useful forms.
+
+Information is not merely something to report. It is material to investigate, deconstruct, connect, interpret, and use.

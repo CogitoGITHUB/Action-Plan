@@ -188,3 +188,27 @@ Depending on the investigation, this may include:
 ## 12. Core Principle
 
 **Investigate the subject through relevant evidence, preserve its context and remain open to findings that challenge the initial understanding.**
+
+## Investigation Beyond the Initial Development
+
+A news item is an entry point, not necessarily the boundary of the investigation.
+
+Research should examine the underlying development, relevant context, affected systems and industries, related developments, practical applications, opportunities, risks, and broader consequences.
+
+The investigation process should:
+
+- Identify the central development and the questions it raises.
+- Locate primary sources and evaluate secondary sources.
+- Separate established facts, disputed claims, assumptions, and hypotheses.
+- Compare different explanations and perspectives.
+- Identify relationships with other subjects and ongoing investigations.
+- Develop conclusions proportionate to the available evidence.
+- Record useful findings and unresolved questions.
+
+## Research as a Reusable Asset
+
+Research should not disappear when a publication is released.
+
+Preserve sources, notes, findings, interpretations, and connections so they can support future articles, videos, series, reference documents, and investigations.
+
+One investigation may generate several distinct outputs. Each output should serve a purpose appropriate to its format and audience while remaining connected to the underlying research.

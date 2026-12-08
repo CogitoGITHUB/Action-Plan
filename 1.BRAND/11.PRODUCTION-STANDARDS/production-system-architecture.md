@@ -401,3 +401,19 @@ New structures should be introduced when they provide a meaningful organizationa
 ## 14. Core Principle
 
 **One brand foundation. Shared subjects. Independent media systems. Specialized production methods. Shared standards. Connected possibilities. Continuous reshaping.**
+
+## Research-to-Publication Architecture
+
+The production system should connect research and investigation to multiple possible outputs.
+
+A single research process may produce a video, article, series, reference document, research collection, or material for another subject or future project. Publication does not end the research process or make its underlying material disposable.
+
+The system should preserve and connect:
+- Original sources and references.
+- Verified facts and extracted information.
+- Research notes and findings.
+- Interpretations, arguments, and analytical frameworks.
+- Connections to other subjects and investigations.
+- Published outputs and their relationship to the underlying research.
+
+Different channels may have different audiences, formats, and presentation styles while drawing from this shared infrastructure. Consistency means maintaining a coherent relationship to SUBNET, not forcing every publication into an identical format.

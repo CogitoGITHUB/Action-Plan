@@ -87,3 +87,16 @@ A shape should remain specialized without becoming unnecessarily restrictive.
 ## 6. Core Principle
 
 **One subject. One specialized identity. One dedicated structure. Unlimited possibilities for development.**
+
+## Shared Knowledge Infrastructure
+
+Specialized shapes and their projects can investigate different subjects while drawing on a shared intellectual infrastructure.
+
+Research, findings, sources, analytical methods, and interpretations should be reusable across the network where relevant. A shape may publish through multiple channels and formats without becoming an isolated content-production system.
+
+The relationship is therefore:
+
+- Shared knowledge infrastructure.
+- Specialized shapes and subject domains.
+- Projects operating within those shapes.
+- Channels and formats publishing the resulting work.

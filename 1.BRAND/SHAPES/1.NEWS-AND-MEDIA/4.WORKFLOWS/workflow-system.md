@@ -187,3 +187,36 @@ Automation should improve the operation without making its reasoning or evidence
 ## 9. Core Principle
 
 **Move information through a traceable process from discovery to verified editorial development, then connect it to the appropriate production and publication systems.**
+
+## Shared Research and Publishing Infrastructure
+
+The workflow system should treat research as a continuing process and publication as one of its possible outputs.
+
+Different subject-specific channels should not operate as disconnected content factories. They should draw from shared research methods, source records, findings, and accumulated knowledge while retaining their own editorial focus and presentation.
+
+## Parallel Development
+
+Research infrastructure and publishing capability should develop in parallel.
+
+The system should avoid two extremes:
+
+- Publishing without sufficient research, methodology, or understanding.
+- Preparing indefinitely without publishing, testing, or receiving feedback.
+
+Controlled publication provides practical feedback on the quality of research, clarity of interpretation, storytelling, presentation, and audience comprehension.
+
+That feedback should improve the system itself.
+
+## Accumulation and Reuse
+
+Every completed investigation should leave behind reusable material:
+
+- Sources and references.
+- Research notes and findings.
+- Verified information.
+- Interpretations and arguments.
+- Connections to other investigations.
+- Published outputs.
+- Unresolved questions and possible future directions.
+
+The workflow should make these materials discoverable and reusable across the wider SUBNET network.

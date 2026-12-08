@@ -43,3 +43,11 @@ The structure remains recognizable while the subject changes.
 ## Status
 
 Official — Approved.
+
+## How SUBNET Approaches Information
+
+SUBNET is built around a different approach to publishing: information is a starting point for investigation, not merely material for reporting.
+
+A news development can lead to an investigation of the technology behind it, the industries it affects, its wider consequences, its practical applications, and its connections to other fields.
+
+The resulting research can become a video, article, series, reference document, research collection, or foundation for another project. These outputs contribute to a shared and continuously expanding body of knowledge.

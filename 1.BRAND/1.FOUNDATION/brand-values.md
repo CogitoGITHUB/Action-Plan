@@ -63,3 +63,14 @@ Its different parts should be capable of working together without requiring them
 ## Core Principle
 
 **Remain open. Explore everything. Adapt to anything. Connect what belongs together. Reshape what can be improved. Never stop developing.**
+
+## Intellectual and Research Principles
+
+- **Independent thought:** Develop original interpretations rather than merely repeat existing explanations.
+- **Evidence evaluation:** Assess source credibility, distinguish facts from claims, and identify uncertainty.
+- **Investigation:** Examine underlying developments, causes, relationships, and consequences.
+- **Interconnection:** Connect findings across subjects, disciplines, industries, and projects.
+- **Accumulation:** Preserve research and knowledge for future use.
+- **Practical relevance:** Identify implications, applications, opportunities, and consequences.
+- **Communication:** Make complex information understandable without sacrificing accuracy.
+- **Continuous development:** Refine research methods, analytical frameworks, and communication through practice and feedback.

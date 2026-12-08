@@ -75,3 +75,20 @@ Different projects may develop specialized approaches while remaining part of th
 ## 8. Core Principle
 
 **Discover what is happening. Understand what matters. Make information accessible. Publish and distribute it.**
+
+## News as an Entry Point for Investigation
+
+News is not limited to reporting that an event occurred. A development can serve as the starting point for a broader investigation.
+
+For example, an AI announcement can lead to examining the underlying technology, its place in the wider technological landscape, affected industries, practical applications, opportunities, risks, consequences, and connections to other fields.
+
+The editorial process should move beyond the immediate announcement:
+
+1. Establish what happened and verify the available information.
+2. Investigate the underlying development and its context.
+3. Identify affected subjects, industries, and systems.
+4. Examine implications, opportunities, risks, and consequences.
+5. Develop an independent interpretation supported by evidence.
+6. Communicate the findings through the appropriate publication format.
+
+News channels are publishing interfaces into SUBNET's broader research infrastructure. Their work should contribute to an accumulating body of knowledge rather than consist only of disconnected updates.

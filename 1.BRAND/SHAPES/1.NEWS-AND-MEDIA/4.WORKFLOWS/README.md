@@ -68,3 +68,24 @@ Other responsibilities remain separate:
 - Respect privacy, source protection and editorial independence.
 - Adapt monitoring and research methods to the subject.
 - Avoid duplicating production and distribution systems.
+
+## Research-Driven Publishing
+
+The workflow system connects news discovery to investigation, verification, interpretation, development, and publication.
+
+The objective is not simply to maintain a continuous supply of posts. It is to build a repeatable process that produces reliable research and meaningful publications.
+
+A general workflow:
+
+1. Discover relevant developments.
+2. Assess their significance and relevance.
+3. Collect and evaluate sources.
+4. Verify claims and establish the available facts.
+5. Investigate context, relationships, causes, and consequences.
+6. Develop an independent interpretation.
+7. Determine the most useful communication format.
+8. Produce and publish the selected output.
+9. Preserve the research and connect it to existing knowledge.
+10. Use feedback to improve research and communication methods.
+
+Research and publication operate in parallel. Publishing provides opportunities to test explanations, storytelling, presentation, and audience comprehension while the underlying research infrastructure continues to develop.

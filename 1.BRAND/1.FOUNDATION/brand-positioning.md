@@ -49,3 +49,11 @@ Even SUBNET itself must remain subject to questioning and reshaping.
 **Everything can be examined, connected, incorporated and reshaped.**
 
 SUBNET positions itself as an adaptable, continuously evolving ideology capable of encompassing and organizing the full breadth of human knowledge and activity, without treating existing boundaries as permanent limitations.
+
+## Knowledge-Driven Publishing Network
+
+SUBNET approaches publishing as a continuous process of investigation and knowledge development rather than a cycle of producing content for immediate attention.
+
+Its channels and specialized identities act as different publishing interfaces into shared knowledge infrastructure. Each can address a particular subject, audience, or format while contributing to the larger network.
+
+The objective is to develop accumulated intellectual value, independent analysis, interconnected research, and a recognizable body of work. Audience growth is important, but it is not the sole measure of progress.

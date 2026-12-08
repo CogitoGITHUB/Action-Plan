@@ -43,3 +43,11 @@ Different circumstances require different approaches. Different disciplines requ
 The Shapeshifter embodies this principle by developing the appropriate shape for each purpose.
 
 SUBNET provides the ideology that connects them all.
+
+## Intellectual Infrastructure
+
+SUBNET is a knowledge-driven publishing network built around an interconnected intellectual infrastructure. It is not simply a collection of social media accounts or independent content-production channels.
+
+Its foundation is the ability to collect, investigate, evaluate, deconstruct, connect, interpret, and communicate information across subjects and disciplines.
+
+Publications are outputs of this infrastructure. Research, knowledge, analytical methods, and interpretations accumulate and remain available for reuse and further development.

@@ -54,3 +54,11 @@ Its communication should never become trapped within its previous expressions.
 ## Core Principle
 
 **No fixed voice. No permanent tone. No predefined personality. Only the expression required by the moment.**
+
+## Research and Editorial Approach
+
+SUBNET's communication should reflect investigation rather than superficial reporting.
+
+Publications should distinguish verified information from interpretation, make relevant assumptions visible, explain the reasoning behind conclusions, and communicate uncertainty accurately.
+
+The tone remains dependent on the subject, format, and audience. Clarity, accuracy, meaningful analysis, and audience comprehension take priority over maintaining one fixed personality or presentation style.

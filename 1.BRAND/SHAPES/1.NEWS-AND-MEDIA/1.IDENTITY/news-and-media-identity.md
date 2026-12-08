@@ -138,3 +138,18 @@ Proposals must remain distinguishable from approved decisions.
 ## 11. Core Principle
 
 **News & Media is the specialized SUBNET shape for discovering, examining, understanding and communicating information. Its projects may develop independently while remaining connected to the broader SUBNET identity.**
+
+## Investigative Publishing
+
+The News & Media shape does more than gather and distribute news. It uses developments and events as entry points for investigation, analysis, and interpretation.
+
+A development should be examined beyond the immediate announcement:
+
+1. What happened? Establish and verify the facts.
+2. What is behind it? Investigate the underlying technology, event, decision, or development.
+3. What is connected to it? Identify relevant industries, systems, people, and other fields.
+4. What changes? Examine consequences, risks, opportunities, and practical implications.
+5. What can be concluded? Develop an independent interpretation supported by evidence.
+6. How should it be communicated? Select the appropriate publication format and channel.
+
+The shape contributes to SUBNET's shared knowledge infrastructure. Its research should remain useful beyond the initial publication and support future reporting, investigations, and projects.
