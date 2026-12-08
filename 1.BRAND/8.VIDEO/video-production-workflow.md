@@ -64,7 +64,78 @@ Its workflow is:
 
 A short-form derivative must not be used to conceal qualifications or materially alter the meaning of the source.
 
-## 4. Live Production
+<!-- BEGIN AUTO-UPDATE: video-publication-and-conversion -->
+## 4. Publication, Calls to Action and Viewer Conversion
+
+Publication is part of the content strategy, not merely the final export step. Plan the intended viewer action and destination before finalizing the video.
+
+### Publication Planning
+
+For each video, establish:
+
+- The primary platform and any secondary destinations.
+- The intended audience on each platform.
+- The publication format and platform-specific requirements.
+- The title, description, thumbnail, captions and relevant metadata.
+- The primary action the viewer should take, if any.
+- The destination that supports that action.
+- Any relationship to other SUBNET publications, accounts or projects.
+
+Adapt presentation and metadata to each platform. Do not assume that one identical upload package is optimal everywhere.
+
+### Calls to Action
+
+A call to action (CTA) should be specific, proportionate and relevant to the video.
+
+Possible actions include watching a related video, reading a linked article, following a relevant account, subscribing, joining a community, visiting a project page or supporting a defined project.
+
+Use a clear hierarchy:
+
+1. Choose one primary action.
+2. Add a secondary action only when it does not compete with the primary one.
+3. State what the viewer should do.
+4. Explain the value or reason when it is not self-evident.
+5. Place the CTA where the viewer has enough context to act.
+6. Ensure the destination fulfils the expectation created by the CTA.
+
+Do not insert generic requests into every video. A video may have no CTA when the content itself is the complete intended experience.
+
+### Link-in-Bio and Destination Design
+
+A profile link or link-in-bio page should function as a deliberate navigation point, not an unstructured collection of links.
+
+For each platform profile:
+
+- Keep the primary destination aligned with the account's subject and current objective.
+- Give destinations clear, descriptive labels.
+- Prioritize the most relevant current destination.
+- Separate recurring destinations from temporary campaigns where appropriate.
+- Remove expired, broken or irrelevant links.
+- Check that the destination works on mobile and does not create unnecessary navigation steps.
+
+When a platform does not support a clickable link in the video itself, use the platform-supported destination mechanism and explain it accurately. Do not imply that on-screen text, a QR code or a spoken URL is clickable.
+
+### Viewer Conversion Pathway
+
+Map the intended path from discovery to action:
+
+1. **Discovery:** The viewer encounters the video.
+2. **Interest:** The opening and subject establish relevance.
+3. **Understanding:** The video provides enough context and value.
+4. **Direction:** The CTA identifies a meaningful next step.
+5. **Destination:** The viewer reaches the intended page, publication or platform.
+6. **Action:** The destination makes the expected action clear and usable.
+
+Reduce unnecessary steps between the CTA and the intended action. Verify the complete path, not only the video link.
+
+### Measurement and Iteration
+
+Evaluate performance against the video's actual objective. Depending on the platform and available analytics, review impressions, click-through rate, retention, average view duration, completion, profile visits, link clicks and completed actions.
+
+Do not treat views or watch time as proof of successful conversion. Use observed results to improve future hooks, structure, CTAs, destinations and publication choices.
+<!-- END AUTO-UPDATE: video-publication-and-conversion -->
+
+## 5. Live Production
 
 Live production follows its own preparation, operation and review requirements.
 
@@ -72,7 +143,7 @@ Where a live session is recorded, preserve the original recording and relevant p
 
 Any subsequent long-form publication must undergo its own appropriate development and approval process.
 
-## 5. Version Control
+## 6. Version Control
 
 Distinguish between:
 
@@ -86,7 +157,7 @@ Distinguish between:
 
 Do not confuse an export with the approved source.
 
-## 6. Core Principle
+## 7. Core Principle
 
 **Maintain a traceable production lifecycle from original capture to approved publication and every authorized derivative.**
 

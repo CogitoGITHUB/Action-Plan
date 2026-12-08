@@ -42,7 +42,27 @@ Where possible, inspect the output in its intended publication environment.
 
 Check platform processing, compression, cropping, interface overlays, thumbnail display, captions, description, metadata and playback behavior.
 
-## 9. Source and Derivative Integrity
+<!-- BEGIN AUTO-UPDATE: video-destination-and-conversion-review -->
+## 9. Call-to-Action and Conversion Review
+
+Check that each call to action is relevant, accurate and consistent with the video's content.
+
+Verify:
+
+- The primary requested action is clear.
+- Any secondary action does not compete with the primary one.
+- The CTA appears at a point where the viewer has enough context.
+- Spoken instructions, on-screen text and publication description agree.
+- The CTA does not promise content or benefits that the destination does not provide.
+- Any profile link, pinned comment, description link, URL or QR code is correct.
+- The destination loads and works on mobile.
+- The destination presents the expected next step without broken links or unnecessary navigation.
+- Temporary campaign destinations are current and have not expired.
+
+If the platform does not support a clickable link in the video itself, verify that the stated alternative route is available and accurately described.
+<!-- END AUTO-UPDATE: video-destination-and-conversion-review -->
+
+## 10. Source and Derivative Integrity
 
 For every short-form derivative, verify:
 
@@ -52,12 +72,12 @@ For every short-form derivative, verify:
 - The derivative preserves relevant meaning and context.
 - The derivative is linked to its source in the production records.
 
-## 10. Delivery
+## 11. Delivery
 
 Depending on the production, preserve the approved master, destination-specific exports, editing project, source recordings, associated audio, graphics, captions, metadata, credits and required dependencies.
 
 Follow shared delivery and preservation standards.
 
-## 11. Core Principle
+## 12. Core Principle
 
 **Review the complete exported video. Verify content, image, sound, technical integrity and source relationships. Deliver the correct approved version.**

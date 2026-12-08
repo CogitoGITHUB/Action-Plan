@@ -48,11 +48,32 @@ Reusable components may include title systems, lower thirds, section transitions
 
 Shared templates and assets belong in `../11.PRODUCTION-STANDARDS/`.
 
-## 9. Review
+<!-- BEGIN AUTO-UPDATE: video-cta-graphics -->
+## 9. Calls to Action and Destination Graphics
+
+On-screen calls to action should make the intended next step understandable and visually identifiable.
+
+Depending on the platform and video, graphics may identify:
+
+- A related video or publication.
+- A profile or specialist account.
+- A website or project page.
+- A link-in-bio destination.
+- A community or subscription destination.
+- A campaign or support page.
+
+Use concise labels and a clear visual hierarchy. Keep essential CTA text visible long enough to be read. Place it within platform-safe areas so that interface elements, captions or cropping do not obscure it.
+
+Do not imply that a graphic, URL or QR code is interactive unless it actually is in the publication environment. If the viewer must use a profile link, pinned comment, description or platform feature, state that accurately.
+
+Verify every displayed URL, QR code, account name and destination before approval. Avoid displaying temporary or unverified links in reusable templates.
+<!-- END AUTO-UPDATE: video-cta-graphics -->
+
+## 10. Review
 
 Check content, typography, timing, motion, hierarchy, brand application, legibility, platform-safe placement, animation artifacts, synchronization and technical integrity.
 
-## 10. Core Principle
+## 11. Core Principle
 
 **Use graphics to clarify, identify and reinforce. Use motion to communicate change, direction and relationships.**
 
