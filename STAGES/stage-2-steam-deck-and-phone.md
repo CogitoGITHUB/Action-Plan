@@ -18,6 +18,7 @@ Stage 2 consists of:
 - A Steam Deck OLED 1TB as the primary computing machine.
 - GoPro MISSION 1 PRO ILS as the primary dedicated camera, with an initial compatible lens configuration.
 - Elgato Prompter as the primary dedicated hardware teleprompter.
+- Elgato Green Screen XL as the portable, freestanding green-screen backdrop.
 - Internet connectivity.
 - The existing Action Plan repository.
 - The software and development environment established during this stage.
@@ -435,12 +436,11 @@ Security research and laboratory activities must remain appropriately separated 
 
 ## 14. Development Priorities
 
-Add the Elgato Green Screen XL as the portable, freestanding green-screen backdrop for controlled video production. It complements the GoPro MISSION 1 PRO ILS and Elgato Prompter.
-
 1. Acquire and configure the Steam Deck OLED 1TB as the primary computing machine.
 2. Acquire and configure the GoPro MISSION 1 PRO ILS as the primary camera, including an initial compatible lens.
 3. Acquire and integrate the Elgato Prompter as the primary hardware teleprompter.
-4. Configure the Steam Deck for immediate portable use.
+4. Acquire and integrate the portable Elgato Green Screen XL backdrop.
+5. Configure the Steam Deck for immediate portable use.
 5. Establish the Linux operating environment.
 6. Build the initial ShapelessOS configuration.
 7. Establish the command-line environment.
@@ -469,7 +469,8 @@ Stage 2 does not require:
 - Acquiring every possible lens or completing the full Stage 3 supporting production setup.
 - Acquiring a complete studio.
 - Completing every planned AI integration before working.
-- Building every automation system before publishing.\n- Hosting production services on the Steam Deck continuously when an independently available host is required.\n- Enabling unattended AI publication before approval, permissions and failure handling have been validated.
+- Building every automation system before publishing.
+- Hosting production services on the Steam Deck continuously when an independently available host is required.\n- Enabling unattended AI publication before approval, permissions and failure handling have been validated.
 
 The Steam Deck should expand practical capabilities without becoming another reason to postpone production.
 
@@ -485,6 +486,7 @@ The Steam Deck should expand practical capabilities without becoming another rea
 - [ ] The existing phone and Steam Deck work together.
 - [ ] The GoPro MISSION 1 PRO ILS is configured as the primary camera with an initial compatible lens.
 - [ ] The Elgato Prompter is integrated with the camera for scripted recording.
+- [ ] The portable Elgato Green Screen XL is acquired and integrated into the recording setup.
 - [ ] A complete camera-to-prompter recording has been tested and its limitations documented.
 - [ ] Files can be transferred and preserved reliably.
 - [ ] Backup and recovery procedures have been tested.
