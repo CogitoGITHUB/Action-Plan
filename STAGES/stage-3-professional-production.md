@@ -378,3 +378,76 @@ These are future development directions, not prerequisites for completing Stage 
 ## 16. Core Principle
 
 **Build a reliable professional recording system around the selected interchangeable-lens camera. Validate every critical component, integrate it with the existing production workflow, and preserve the phone and laptop as useful parts of the larger environment.**
+
+<!-- BEGIN AUTO-UPDATE: STAGES-stage-3-professional-production.md -->
+## 17. Next Equipment Acquisition Priority: Electric Music Production
+
+Immediately following completion of the planned Stage 3 equipment acquisitions, the first subsequent equipment acquisition priority is the electric music-production setup.
+
+Equipment reference:
+
+`../NETRUNNING-GEAR/MUSICAL-INSTRUMENTS/electric-instrument-setup.md`
+
+The planned setup consists of:
+
+- Electric Violin.
+- 8-String Electric Guitar.
+- 6-String Electric Bass Guitar.
+- Electric Cello.
+- Electric Double Bass.
+- Effects Pedalboard with distortion and other effects pedals.
+
+All instruments are electric.
+
+### Mandatory Development Requirement
+
+As soon as the necessary equipment and a functional recording and monitoring setup are available, begin:
+
+1. Learning the instruments.
+2. Developing practical music theory and composition knowledge.
+3. Learning the effects chain and sound processing.
+4. Learning live-coding music environments.
+5. Composing original musical material.
+6. Recording and producing original compositions.
+7. Developing reusable music and sound assets for SUBNET.
+
+The objective is to establish original in-house music-production capabilities.
+
+### Integration with SUBNET
+
+Original music should become a regular production resource across SUBNET.
+
+Applications include:
+
+- Video soundtracks.
+- Background music.
+- Opening and closing sequences.
+- Transitions.
+- Documentary and reporting soundtracks.
+- Educational productions.
+- Experimental and creative productions.
+- Audio-first musical publications.
+- Program-specific musical themes.
+- Original sound compositions.
+
+### Acquisition and Development Rule
+
+This is the first equipment acquisition priority after the existing stage equipment.
+
+Begin practical learning and production as soon as the minimum functional setup is available. Additional instruments, effects and supporting equipment can be integrated progressively.
+
+Music production must not become another indefinitely postponed project.
+
+### Completion Criteria
+
+- [ ] The initial electric music-production setup has been acquired.
+- [ ] A functional instrument signal chain is operational.
+- [ ] Instrument amplification and monitoring are established.
+- [ ] Recording and production equipment are integrated.
+- [ ] Initial instrument-learning routines have started.
+- [ ] Music theory and composition studies have started.
+- [ ] Live-coding environments have been explored.
+- [ ] Original compositions have been produced.
+- [ ] Original music has been integrated into an actual SUBNET production.
+- [ ] A reusable original-music asset library has been established.
+<!-- END AUTO-UPDATE: STAGES-stage-3-professional-production.md -->

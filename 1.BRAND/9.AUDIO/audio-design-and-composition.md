@@ -202,3 +202,80 @@ A creative choice should be evaluated by its contribution to the production, not
 ## 13. Core Principle
 
 **Use sound as an intentional creative element. Establish its purpose, preserve its sources and respect the distinction between production-specific expression and official brand identity.**
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-9.AUDIO-audio-design-and-composition.md -->
+## Original Instrumental Composition and Live Coding
+
+SUBNET's creative audio development includes the creation of original instrumental music.
+
+Composition methods may combine physical electric instruments, digital instruments, sound synthesis, effects processing and algorithmic music generation.
+
+### Instrument-Based Composition
+
+The planned electric instrument collection includes:
+
+- Electric Violin.
+- 8-String Electric Guitar.
+- 6-String Electric Bass Guitar.
+- Electric Cello.
+- Electric Double Bass.
+
+An effects pedalboard supports distortion and other effects processing.
+
+These instruments allow the development of original melodic, harmonic, rhythmic and textural material.
+
+### Live Coding Music
+
+Live coding is a composition and performance method in which executable code generates and manipulates music in real time.
+
+It can support:
+
+- Algorithmic composition.
+- Procedural music generation.
+- Rhythmic pattern development.
+- Melodic and harmonic generation.
+- Electronic sound synthesis.
+- Experimental compositions.
+- Classical-inspired arrangements.
+- Generative ambient music.
+
+Relevant environments:
+
+- Strudel: https://strudel.cc/
+- Sonic Pi: https://sonic-pi.net/
+- TidalCycles: https://tidalcycles.org/
+- SuperCollider: https://supercollider.github.io/
+
+Live coding should be explored alongside conventional instrument practice and digital audio production.
+
+### Music Development Workflow
+
+1. Establish the musical concept and intended application.
+2. Experiment with instruments, sounds and musical patterns.
+3. Develop melodies, harmonies and rhythms.
+4. Arrange the musical material.
+5. Record or generate the individual components.
+6. Apply effects and sound processing.
+7. Edit and arrange the composition.
+8. Mix and master where appropriate.
+9. Review the composition in its intended production context.
+10. Preserve the original material and final production assets.
+
+### Application Across SUBNET
+
+Original compositions may be developed for:
+
+- Video soundtracks.
+- Documentary and reporting productions.
+- Educational content.
+- Opening and closing sequences.
+- Transitions.
+- Program-specific themes.
+- Audio publications.
+- Experimental sound compositions.
+- Other creative productions.
+
+A musical composition should be evaluated according to its intended function.
+
+Production-specific musical identities may be established for individual programs or projects. A universal official SUBNET musical identity requires separate approval.
+<!-- END AUTO-UPDATE: 1.BRAND-9.AUDIO-audio-design-and-composition.md -->

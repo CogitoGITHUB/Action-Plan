@@ -76,3 +76,33 @@ Video production uses the shared infrastructure in `../11.PRODUCTION-STANDARDS/`
 6. Do not require an existing text or audio publication as the source of a video.
 7. Keep video-specific sound integration within the video system while respecting the independent audio system.
 8. Update this index when the architecture or documentation changes.
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-8.VIDEO-README.md -->
+## Original Music Integration
+
+SUBNET video production should incorporate original music as an available in-house production resource.
+
+Original compositions may be created specifically for a video or selected from the reusable SUBNET music library.
+
+Relevant applications include:
+
+- Background music.
+- Documentary soundtracks.
+- Reporting and field productions.
+- Opening and closing sequences.
+- Section transitions.
+- Educational productions.
+- Experimental and creative video.
+- Program-specific musical themes.
+
+Music selection and composition should serve the subject, communication objective and audiovisual direction.
+
+Original music production belongs to the independent Audio Production System. Its selection, synchronization, editing and integration into moving images belong to Video Production.
+
+See:
+
+- `../9.AUDIO/audio-design-and-composition.md`
+- `video-sound-and-audio-integration.md`
+
+The objective is to progressively establish original music as a regular component of SUBNET video production.
+<!-- END AUTO-UPDATE: 1.BRAND-8.VIDEO-README.md -->

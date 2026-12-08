@@ -89,3 +89,46 @@ Do not confuse an export with the approved source.
 ## 6. Core Principle
 
 **Maintain a traceable production lifecycle from original capture to approved publication and every authorized derivative.**
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-8.VIDEO-video-production-workflow.md -->
+## Original Music Development and Integration
+
+Original music should be considered during video development and preparation whenever the production benefits from a dedicated soundtrack or musical elements.
+
+### Development
+
+During preparation:
+
+1. Establish whether the production requires music.
+2. Identify the intended musical function.
+3. Determine whether an existing original composition is suitable.
+4. If necessary, commission or develop an original composition within SUBNET's Audio Production System.
+5. Establish the required duration, structure and timing.
+6. Identify the relationship between music, dialogue, narration, effects and ambience.
+
+### Production and Editing
+
+During editing and post-production:
+
+1. Import the approved music asset.
+2. Place it within the video timeline.
+3. Synchronize it with relevant visual events where appropriate.
+4. Establish transitions, timing and duration.
+5. Balance it against dialogue and other sound elements.
+6. Verify that it supports rather than obstructs communication.
+7. Review the complete audiovisual result.
+
+### Preservation
+
+Preserve the relationship between the video project and its musical assets.
+
+Where practical, retain:
+
+- The original music file.
+- The composition or project reference.
+- Relevant licensing or ownership information.
+- The edited video version.
+- Final audiovisual exports.
+
+Music production does not have to precede video production. A video can begin with temporary music or without music, with the final musical treatment integrated during post-production.
+<!-- END AUTO-UPDATE: 1.BRAND-8.VIDEO-video-production-workflow.md -->

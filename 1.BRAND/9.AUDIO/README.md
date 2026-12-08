@@ -80,3 +80,28 @@ Audio production uses the shared infrastructure in `../11.PRODUCTION-STANDARDS/`
 8. Do not invent an official SUBNET sound identity, musical theme or audio signature.
 9. Preserve source material and relevant rights information.
 10. Update this index when the directory structure changes.
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-9.AUDIO-README.md -->
+## Original Music Production
+
+Original instrumental music and composition are part of SUBNET's audio-production capabilities.
+
+The production system must accommodate music created through:
+
+- Electric string instruments.
+- Instrument performance and recording.
+- Effects processing.
+- Digital audio production.
+- Live coding and algorithmic composition.
+- Layered arrangements and sound design.
+
+The planned electric instrument collection is documented in:
+
+`../../NETRUNNING-GEAR/MUSICAL-INSTRUMENTS/electric-instrument-setup.md`
+
+Original compositions may serve standalone audio publications or provide musical assets for other production categories.
+
+Music production should begin as soon as the necessary equipment is operational. Learning, experimentation, composition and practical production are required development activities.
+
+The objective is to establish an original in-house music library rather than depend entirely on externally sourced music.
+<!-- END AUTO-UPDATE: 1.BRAND-9.AUDIO-README.md -->

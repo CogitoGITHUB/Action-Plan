@@ -176,3 +176,45 @@ Video production uses shared standards for workflow, brand consistency, assets, 
 ## 13. Core Principle
 
 **Develop and produce video independently. Use moving images and sound to communicate the subject. Connect with other media when useful, without creating mandatory dependencies. Preserve the source relationship of all short-form derivatives.**
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-8.VIDEO-video-production-system.md -->
+## Original Music as a Video Production Resource
+
+Original music production is an important supporting capability for SUBNET video.
+
+Video productions should be able to use original compositions created specifically for their subject, format, narrative structure and intended audience.
+
+Possible applications include:
+
+- Background music.
+- Documentary and reporting soundtracks.
+- Opening and closing sequences.
+- Musical transitions.
+- Program-specific themes.
+- Educational and explanatory productions.
+- Experimental and creative audiovisual work.
+
+### Responsibility Boundaries
+
+Audio Production owns the creation, composition, performance, recording, sound design, mixing and mastering of original music.
+
+Video Production owns the selection and integration of that music into the moving-image production.
+
+This includes:
+
+- Music placement.
+- Synchronization.
+- Timing and duration.
+- Relationship with dialogue and narration.
+- Transitions and continuity.
+- Audiovisual balance.
+- Final integration and export.
+
+### Original Music Development
+
+The planned electric instrument setup and live-coding environments are documented in the NETRUNNING-GEAR and Audio Production systems.
+
+The long-term objective is to establish a reusable original music library that can support different SUBNET production formats.
+
+Original music is a production resource, not a mandatory stylistic treatment. Its use must remain appropriate to each individual production.
+<!-- END AUTO-UPDATE: 1.BRAND-8.VIDEO-video-production-system.md -->

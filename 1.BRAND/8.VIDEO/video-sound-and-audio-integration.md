@@ -95,3 +95,48 @@ Maintain identifiable links between the video project, its audio sources and its
 ## 11. Core Principle
 
 **Integrate sound deliberately into video. Preserve intelligibility, synchronization, source traceability and intentional audiovisual balance without restricting the independence of audio production.**
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-8.VIDEO-video-sound-and-audio-integration.md -->
+## Original Music and Composition Integration
+
+Original music created within SUBNET's Audio Production System is an important potential source for video soundtracks.
+
+Video productions may use original compositions for:
+
+- Background music.
+- Documentary and reporting soundtracks.
+- Opening and closing sequences.
+- Section transitions.
+- Program-specific themes.
+- Educational and explanatory productions.
+- Experimental audiovisual compositions.
+
+### Integration Requirements
+
+When integrating original music:
+
+- Confirm that the selected composition serves the production.
+- Preserve the original music asset.
+- Establish appropriate timing and duration.
+- Synchronize music with visual events where appropriate.
+- Maintain dialogue and narration intelligibility.
+- Balance music against effects and ambience.
+- Review transitions and continuity.
+- Check the complete mix on appropriate playback systems.
+
+### Original Music Production Relationship
+
+Audio Production is responsible for musical composition, instrumental performance, recording, effects processing, sound design, mixing and mastering.
+
+Video Production is responsible for the audiovisual integration of the resulting music.
+
+The music may be developed specifically for the video or selected from the existing original music library.
+
+Maintain identifiable source and project references so that future revisions do not require reconstructing the composition from a flattened video export.
+
+### Rights and Reuse
+
+Maintain clear records of the composition's creator, source files, ownership and intended usage.
+
+Original music should be reusable across SUBNET productions where its intended usage and production context permit.
+<!-- END AUTO-UPDATE: 1.BRAND-8.VIDEO-video-sound-and-audio-integration.md -->

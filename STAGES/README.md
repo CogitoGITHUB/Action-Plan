@@ -32,3 +32,19 @@ Only stages with sufficiently established requirements should receive detailed d
 - Preserve continuity between stages.
 - Do not duplicate the production workflows maintained elsewhere in the repository.
 - Update this index when stage documentation is added or reorganized.
+
+<!-- BEGIN AUTO-UPDATE: STAGES-README.md -->
+## Next Acquisition Priority After Stage 3
+
+Once the equipment acquisitions defined in the existing stages have been completed, the first subsequent equipment acquisition priority is the electric music-production setup documented in:
+
+`../NETRUNNING-GEAR/MUSICAL-INSTRUMENTS/electric-instrument-setup.md`
+
+This is a high-priority production requirement, not an optional long-term possibility.
+
+The objective is to establish the ability to compose, perform, record and produce original music for SUBNET productions.
+
+Once the necessary equipment is available, begin learning the instruments, effects system, music theory, sound production and live-coding composition without unnecessary delay.
+
+Do not postpone music production until every possible instrument or accessory has been acquired. Begin with the operational equipment and expand the system progressively.
+<!-- END AUTO-UPDATE: STAGES-README.md -->

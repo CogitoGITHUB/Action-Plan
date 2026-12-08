@@ -247,3 +247,59 @@ Do not present a proposed sound identity, processing chain, loudness target or t
 ## 16. Core Principle
 
 **Develop the subject. Express it through sound with independence, intention and technical reliability. Connect it with other media when useful, never because it is required.**
+
+<!-- BEGIN AUTO-UPDATE: 1.BRAND-9.AUDIO-audio-production-system.md -->
+## Original Instrumental Music Production
+
+Original music composition and production are included within the independent audio-production system.
+
+This responsibility includes:
+
+- Musical concept development.
+- Instrument practice and performance.
+- Composition and arrangement.
+- Recording electric instruments.
+- Effects processing.
+- Digital sound production.
+- Live coding and algorithmic composition.
+- Editing and processing.
+- Mixing and mastering.
+- Preservation of original compositions and editable project files.
+
+The production system must support both instrument-based and computer-based composition.
+
+### Instrument-Based Production
+
+SUBNET's planned electric instrument collection includes electric violin, 8-string electric guitar, 6-string electric bass guitar, electric cello and electric double bass.
+
+The equipment configuration is documented in the NETRUNNING-GEAR musical-instruments category.
+
+### Computer-Based Composition
+
+Live-coding environments may be used to generate, manipulate and perform musical material.
+
+These environments complement physical instruments and conventional digital audio production.
+
+### Original Music Library
+
+Preserve original compositions as identifiable production assets.
+
+Where appropriate, retain:
+
+- Original recordings.
+- Individual instrument tracks.
+- Effects and processing information.
+- Editable project sessions.
+- Arrangements and notation.
+- Final mixes and masters.
+- Composition metadata.
+- Intended usage and production associations.
+
+Original compositions may be reused across multiple productions when appropriate.
+
+### Development Requirement
+
+Once the necessary equipment is operational, instrument learning, composition practice and original music production become active development priorities.
+
+Do not treat original music as an optional capability to be postponed indefinitely.
+<!-- END AUTO-UPDATE: 1.BRAND-9.AUDIO-audio-production-system.md -->
