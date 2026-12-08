@@ -1,21 +1,23 @@
-# Stage 2 — Steam Deck and Phone Environment
+# Stage 2 — Steam Deck, Phone and Camera Environment
 
 ## 1. Purpose
 
-Expand the existing phone-based working environment into a portable computing environment built around a Steam Deck and the existing smartphone.
+Expand the existing phone-based working environment into an integrated computing and production environment built around the Steam Deck, the existing smartphone, the GoPro MISSION 1 PRO ILS and a dedicated hardware teleprompter.
 
 The objective is to establish the computing infrastructure required for more advanced development, research, documentation, production, automation and AI-assisted workflows.
 
-Stage 2 builds upon Stage 1. It does not replace the phone or make professional camera equipment a prerequisite.
+Stage 2 builds upon Stage 1. The GoPro MISSION 1 PRO ILS replaces the phone as the primary camera. The smartphone remains an integrated mobile device for communication, field research, secondary angles, behind-the-scenes capture and backup recording.
 
-The Steam Deck OLED 1TB is the primary computing machine. Any need for a separate computer will be evaluated only after practical use reveals a limitation. The phone remains an integrated mobile device.
+The Steam Deck OLED 1TB is the primary computing machine. Any need for a separate computer will be evaluated only after practical use reveals a limitation. Stage 2 also introduces the Elgato Prompter as the primary dedicated hardware teleprompter, paired with the GoPro for scripted direct-to-camera production.
 
 ## 2. Starting Environment
 
 Stage 2 consists of:
 
-- The existing smartphone from Stage 1.
+- The existing smartphone from Stage 1, retained as an integrated mobile and secondary capture device.
 - A Steam Deck OLED 1TB as the primary computing machine.
+- GoPro MISSION 1 PRO ILS as the primary dedicated camera, with an initial compatible lens configuration.
+- Elgato Prompter as the primary dedicated hardware teleprompter.
 - Internet connectivity.
 - The existing Action Plan repository.
 - The software and development environment established during this stage.
@@ -162,9 +164,9 @@ The smartphone remains an independent and useful component of the environment.
 
 - Mobile communication.
 - Field research and reference access.
-- Recording photographs and video.
-- Capturing audio.
-- Mobile content production.
+- Secondary camera angles and backup video capture.
+- Behind-the-scenes and spontaneous mobile recording.
+- Capturing audio where appropriate.
 - Field observations and notes.
 - Internet connectivity and tethering when needed.
 - Access to services while away from the Steam Deck.
@@ -229,9 +231,7 @@ The Steam Deck can support:
 - Media organization and preservation.
 - Production automation.
 
-The existing phone remains available for direct recording and field capture.
-
-Professional camera equipment is not required to enter Stage 2.
+The GoPro MISSION 1 PRO ILS becomes the primary camera in Stage 2. The Elgato Prompter is introduced in the same stage so scripted recordings can use a dedicated camera and teleprompter together. The phone remains available for secondary angles, spontaneous field capture and backup recording.
 
 ### Video Production
 
@@ -242,7 +242,28 @@ Follow the existing video architecture and workflow:
 
 The Steam Deck expands editing and post-production capabilities without changing the independence of video as a medium.
 
-Continue producing and publishing with the equipment already available.
+Continue producing and publishing throughout the transition to the Stage 2 camera setup.
+
+### Camera and Teleprompter Hardware
+
+**Primary camera — GoPro MISSION 1 PRO ILS**
+
+- Introduce the interchangeable-lens camera in Stage 2 rather than postponing the primary camera until Stage 3.
+- Use it as the primary recording device for planned direct-to-camera and other controlled productions.
+- Select and validate an initial compatible lens configuration.
+- Confirm the actual mount, lens compatibility, recording formats, power requirements, thermal behavior, media requirements and supported camera-control options against the final production configuration.
+- Keep `../NETRUNNING-GEAR/VIDEOGRAPHY/CAMERA-BODIES/interchangeable-lens-action-camera.md` as the authoritative equipment specification.
+
+**Primary teleprompter — Elgato Prompter**
+
+- Introduce the Elgato Prompter hardware in Stage 2 as the primary dedicated teleprompter.
+- Integrate it with the GoPro camera setup for scripted direct-to-camera recording.
+- Establish script preparation, display, scrolling and operator-control workflows.
+- Validate physical mounting, camera alignment, viewing distance, readability, reflections and practical eye-line before relying on the setup.
+- Confirm the required camera, lens, adapter, mounting and teleprompter configuration before final assembly.
+- Keep scripts and production notes in the existing content-development workflow.
+
+Begin with the existing phone while the dedicated setup is being acquired and integrated.
 
 ## 11. Social Publishing and Workflow Automation
 
@@ -415,20 +436,23 @@ Security research and laboratory activities must remain appropriately separated 
 ## 14. Development Priorities
 
 1. Acquire and configure the Steam Deck OLED 1TB as the primary computing machine.
-2. Configure the Steam Deck for immediate portable use.
-3. Establish the Linux operating environment.
-4. Build the initial ShapelessOS configuration.
-5. Establish the command-line environment.
-6. Configure Emacs and the documentation environment.
-7. Establish Git and repository workflows.
-8. Integrate the existing phone with the Steam Deck.
-9. Establish reliable file transfer and backup procedures.
-10. Establish the Orch8 and OpenPost publishing-automation architecture.
-11. Introduce AI-assisted development and research workflows.
-12. Build and validate one complete human-approved publication workflow.
-13. Expand media editing and production capabilities.
-14. Test the complete working environment through actual projects.
-15. Document remaining limitations and requirements.
+2. Acquire and configure the GoPro MISSION 1 PRO ILS as the primary camera, including an initial compatible lens.
+3. Acquire and integrate the Elgato Prompter as the primary hardware teleprompter.
+4. Configure the Steam Deck for immediate portable use.
+5. Establish the Linux operating environment.
+6. Build the initial ShapelessOS configuration.
+7. Establish the command-line environment.
+8. Configure Emacs and the documentation environment.
+9. Establish Git and repository workflows.
+10. Integrate the existing phone with the Steam Deck.
+11. Establish reliable file transfer and backup procedures.
+12. Establish the Orch8 and OpenPost publishing-automation architecture.
+13. Introduce AI-assisted development and research workflows.
+14. Build and validate one complete human-approved publication workflow.
+15. Establish and test the GoPro-to-Elgato Prompter recording configuration.
+16. Expand media editing and production capabilities.
+17. Test the complete working environment through actual projects.
+18. Document remaining limitations and requirements.
 
 These priorities should be adjusted according to dependencies and actual hardware availability.
 
@@ -440,7 +464,7 @@ Stage 2 does not require:
 - Selecting or purchasing a new phone.
 - Migrating to GrapheneOS.
 - Establishing an intermediate mobile CLI-agent stage.
-- Acquiring the Stage 3 professional camera system.
+- Acquiring every possible lens or completing the full Stage 3 supporting production setup.
 - Acquiring a complete studio.
 - Completing every planned AI integration before working.
 - Building every automation system before publishing.\n- Hosting production services on the Steam Deck continuously when an independently available host is required.\n- Enabling unattended AI publication before approval, permissions and failure handling have been validated.
@@ -457,6 +481,9 @@ The Steam Deck should expand practical capabilities without becoming another rea
 - [ ] Emacs and the documentation environment are operational.
 - [ ] Git and repository workflows operate from the Steam Deck.
 - [ ] The existing phone and Steam Deck work together.
+- [ ] The GoPro MISSION 1 PRO ILS is configured as the primary camera with an initial compatible lens.
+- [ ] The Elgato Prompter is integrated with the camera for scripted recording.
+- [ ] A complete camera-to-prompter recording has been tested and its limitations documented.
 - [ ] Files can be transferred and preserved reliably.
 - [ ] Backup and recovery procedures have been tested.
 - [ ] AI-assisted development and research workflows are operational.
@@ -469,19 +496,13 @@ Completion is determined by demonstrated capability, not by installing a particu
 
 ## 17. Transition to Stage 3
 
-Stage 3 expands the production environment with dedicated professional recording equipment.
+Stage 3 expands the production system established in Stage 2. The GoPro MISSION 1 PRO ILS is already the primary camera, and the Elgato Prompter is already the primary dedicated teleprompter.
 
-The planned direction includes:
+Stage 3 focuses on completing and expanding the professional production environment around that foundation, including additional validated lenses, camera support and movement systems, audio, lighting, monitoring, power, storage, transport and field-production equipment. The Micro Four Thirds lens collection can be expanded after the initial Stage 2 camera-and-lens configuration has been validated.
 
-- GoPro MISSION 1 PRO ILS camera system.
-- Micro Four Thirds lens system.
-- Smart glasses used as a teleprompter.
+The Even Realities G2 smart-glasses teleprompter role remains an optional secondary or specialized workflow, subject to capability and workflow validation. It does not replace the Elgato Prompter as the primary dedicated teleprompter.
 
-These components introduce a dedicated production capability beyond the phone-based recording environment.
-
-Their equipment specifications, compatibility, accessories and configuration remain documented in their appropriate equipment categories.
-
-Stage 3 should build upon the research, development, file-management, AI-assisted workflow and publishing capabilities established in Stage 2. The Orch8 and OpenPost system remains the shared publishing infrastructure; Stage 3 adds production equipment rather than replacing that system.
+Stage 3 should build upon the research, development, file-management, AI-assisted workflow, camera, teleprompter and publishing capabilities established in Stage 2. Orch8 and OpenPost remain the shared publishing infrastructure; Stage 3 expands the production system rather than introducing the primary camera again.
 
 ## 18. Core Principle
 

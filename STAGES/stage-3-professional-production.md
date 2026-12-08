@@ -1,14 +1,14 @@
-# Stage 3 — Professional Production Environment
+# Stage 3 — Professional Production Expansion
 
 ## 1. Purpose
 
-Expand SUBNET's production capabilities through a dedicated camera and lens system, supported by the equipment and workflows required for repeatable professional recording.
+Expand the camera and teleprompter foundation established in Stage 2 into a more complete professional production system, supported by the equipment and workflows required for repeatable recording.
 
 Stage 3 builds upon the working environment established in the previous stages.
 
 The objective is not simply to acquire more equipment. It is to establish a reliable production system capable of capturing, processing, reviewing, preserving and delivering higher-quality audiovisual material.
 
-The existing smartphone and laptop remain part of the production environment.
+The GoPro MISSION 1 PRO ILS, Elgato Prompter, smartphone and Steam Deck remain part of the production environment.
 
 ## 2. Starting Environment
 
@@ -23,9 +23,9 @@ Stage 3 builds upon:
 
 The professional camera system expands the available production capabilities without making the existing equipment obsolete.
 
-## 3. Primary Camera System
+## 3. Stage 2 Camera System Continuity
 
-The selected primary camera is documented in:
+The primary camera was introduced in Stage 2 and is documented in:
 
 `../NETRUNNING-GEAR/VIDEOGRAPHY/CAMERA-BODIES/interchangeable-lens-action-camera.md`
 
@@ -35,21 +35,7 @@ Selected equipment:
 - Interchangeable-lens camera body.
 - Micro Four Thirds lens mount.
 
-The camera is intended for productions where lens selection, framing and optical characteristics provide advantages over a fixed-lens recording device.
-
-Before treating the camera as production-ready, validate:
-
-- Actual camera specifications and recording capabilities.
-- Sensor and image characteristics.
-- Supported recording formats and resolutions.
-- Frame rates and recording limitations.
-- Thermal behavior and recording duration.
-- Power requirements and runtime.
-- Physical mounting and cage compatibility.
-- Firmware and software requirements.
-- Availability and compatibility of essential accessories.
-
-The equipment record remains the reference for the selected camera.
+Stage 3 does not defer or repeat acquisition of the camera body. It builds on the Stage 2 camera and initial compatible lens configuration. Revalidate camera operation, recording formats, thermal behavior, power, media, firmware and mounting as the production setup expands.
 
 ## 4. Lens System
 
@@ -59,7 +45,7 @@ The collection is documented in:
 
 `../NETRUNNING-GEAR/VIDEOGRAPHY/LENSES/micro-four-thirds-lenses.md`
 
-Individual lens models remain to be selected.
+Stage 2 establishes the initial compatible lens configuration. Stage 3 expands the lens collection according to actual production requirements. Select and test additional lens models individually rather than acquiring an unvalidated collection.
 
 Organize the collection according to:
 
@@ -105,9 +91,9 @@ Selected product:
 
 The existing equipment record describes a transparent heads-up display, notifications, AI assistance, translation and MentraOS compatibility.
 
-The intended production direction includes using smart glasses as a teleprompter.
+The Elgato Prompter introduced in Stage 2 remains the primary dedicated hardware teleprompter. The intended production direction for the Even Realities G2 is a secondary, wearable or specialized teleprompter workflow.
 
-However, teleprompter functionality and the required software integration have not yet been established by the equipment record.
+However, teleprompter functionality and the required software integration for the smart glasses have not yet been established by the equipment record.
 
 Validate:
 
@@ -119,13 +105,13 @@ Validate:
 - Whether the required application or software integration is available.
 - Whether the intended workflow is practical for the selected recording format.
 
-Do not treat the teleprompter role as an established capability until tested.
+Do not treat the smart-glasses teleprompter role as an established capability until tested. The Elgato Prompter remains the primary teleprompter regardless of whether the wearable workflow proves practical.
 
-If the glasses cannot satisfy the production requirement, document the missing capability separately rather than assuming it exists.
+If the glasses cannot satisfy the specialized production requirement, document the missing capability separately rather than assuming it exists.
 
 ## 6. Supporting Production Equipment
 
-The camera body and lenses form the central recording system, but they do not constitute a complete production setup.
+The Stage 2 camera body, initial lens and Elgato Prompter establish the core recording configuration, but they do not constitute a complete professional production setup.
 
 Identify supporting equipment according to actual production requirements.
 
@@ -258,7 +244,7 @@ The production environment should support:
 - Publication preparation.
 - Project organization.
 
-Validate that the selected laptop configuration and software can process the actual recording formats produced by the camera.
+Validate that the Stage 2 Steam Deck configuration and software can process the actual recording formats produced by the camera. If practical workloads exceed its capabilities, document the measured limitation and define the additional workstation requirement rather than assuming a laptop is already part of the system.
 
 Establish suitable storage and backup capacity before accumulating substantial source-media libraries.
 
@@ -306,19 +292,20 @@ Document limitations and unresolved compatibility questions in their appropriate
 
 ## 12. Development Priorities
 
-1. Acquire and validate the selected camera body.
-2. Verify the camera's actual mount and recording specifications.
-3. Select and test compatible MFT lenses.
-4. Establish the initial camera configuration.
-5. Validate batteries, charging and recording media.
-6. Establish suitable mounting and stabilization.
-7. Integrate the existing audio equipment.
-8. Validate the Even Realities G2 production workflow.
-9. Establish media ingestion and backup procedures.
-10. Validate the laptop's post-production capabilities.
-11. Conduct complete recording and editing tests.
-12. Establish repeatable production configurations.
-13. Document remaining limitations and requirements.
+1. Expand and validate the MFT lens collection beyond the initial Stage 2 lens configuration.
+2. Establish suitable camera cages, mounting interfaces, tripods and stabilization.
+3. Integrate camera movement systems where required.
+4. Expand and validate the audio recording and monitoring configuration.
+5. Establish appropriate lighting and light-control equipment.
+6. Expand camera power, charging and extended-runtime options.
+7. Establish recording-media, working-storage and archival capacity.
+8. Integrate external monitoring and remote camera control where useful.
+9. Validate the Even Realities G2 as an optional specialized teleprompter workflow.
+10. Establish media ingestion, verification and backup procedures.
+11. Validate the Steam Deck's post-production capabilities against actual workloads and identify any additional workstation requirement.
+12. Conduct complete recording, editing and delivery tests.
+13. Establish repeatable professional production configurations.
+14. Document remaining limitations and requirements.
 
 Adjust priorities according to equipment availability and actual production needs.
 
@@ -339,17 +326,18 @@ The purpose is to expand production capabilities in a controlled and practical m
 
 ## 14. Completion Criteria
 
-- [ ] The selected camera body has been acquired and validated.
-- [ ] Camera specifications and limitations are documented.
+- [ ] The Stage 2 camera body remains operational and its specifications and limitations are documented.
 - [ ] The selected lens mount and compatibility are verified.
-- [ ] At least one suitable lens has been tested successfully.
+- [ ] The initial Stage 2 lens configuration has been validated.
+- [ ] Additional suitable lenses have been selected and tested according to production requirements.
 - [ ] Camera power and charging workflows are operational.
 - [ ] Recording media and storage workflows are reliable.
 - [ ] Audio capture and synchronization are operational.
 - [ ] Suitable mounting and stabilization are available.
-- [ ] The smart-glasses production role has been validated or its limitations documented.
+- [ ] The Elgato Prompter remains integrated as the primary dedicated teleprompter.
+- [ ] The smart-glasses production role has been validated as an optional workflow or its limitations documented.
 - [ ] Camera recordings can be transferred and preserved reliably.
-- [ ] The laptop can process the selected recording formats.
+- [ ] The Steam Deck's post-production capability has been validated, and any additional workstation requirement is documented.
 - [ ] A complete production can be recorded, edited, reviewed and exported.
 - [ ] Original recordings and approved outputs are preserved.
 - [ ] Repeatable production configurations are documented.
@@ -377,7 +365,7 @@ These are future development directions, not prerequisites for completing Stage 
 
 ## 16. Core Principle
 
-**Build a reliable professional recording system around the selected interchangeable-lens camera. Validate every critical component, integrate it with the existing production workflow, and preserve the phone and laptop as useful parts of the larger environment.**
+**Build on the GoPro MISSION 1 PRO ILS and Elgato Prompter introduced in Stage 2. Expand the supporting camera, lens, audio, lighting, monitoring, power and storage systems, validate every critical component, and integrate the complete setup with the existing production workflow.**
 
 <!-- BEGIN AUTO-UPDATE: STAGES-stage-3-professional-production.md -->
 ## 17. Next Equipment Acquisition Priority: Electric Music Production
